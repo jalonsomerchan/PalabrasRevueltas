@@ -1,0 +1,345 @@
+[
+  {
+    "id": "fútbol",
+    "word": "FÚTBOL",
+    "clue": "Deporte de once contra once en el que se marca con los pies o la cabeza.",
+    "category": "Deportes",
+    "difficulty": 1
+  },
+  {
+    "id": "baloncesto",
+    "word": "BALONCESTO",
+    "clue": "Deporte de cinco contra cinco que consiste en encestar un balón.",
+    "category": "Deportes",
+    "difficulty": 3
+  },
+  {
+    "id": "tenis",
+    "word": "TENIS",
+    "clue": "Deporte de raqueta con una red y puntuación de quince, treinta y cuarenta.",
+    "category": "Deportes",
+    "difficulty": 1
+  },
+  {
+    "id": "pádel",
+    "word": "PÁDEL",
+    "clue": "Deporte de pala por parejas en una pista con paredes que entran en juego.",
+    "category": "Deportes",
+    "difficulty": 1
+  },
+  {
+    "id": "voleibol",
+    "word": "VOLEIBOL",
+    "clue": "Deporte en que seis jugadores por equipo pasan el balón sobre una red alta.",
+    "category": "Deportes",
+    "difficulty": 2
+  },
+  {
+    "id": "balonmano",
+    "word": "BALONMANO",
+    "clue": "Deporte de siete contra siete que se juega lanzando con la mano a portería.",
+    "category": "Deportes",
+    "difficulty": 2
+  },
+  {
+    "id": "rugby",
+    "word": "RUGBY",
+    "clue": "Deporte de balón ovalado con pases hacia atrás y ensayos.",
+    "category": "Deportes",
+    "difficulty": 1
+  },
+  {
+    "id": "béisbol",
+    "word": "BÉISBOL",
+    "clue": "Deporte de bate y guante en el que se recorren cuatro bases.",
+    "category": "Deportes",
+    "difficulty": 2
+  },
+  {
+    "id": "golf",
+    "word": "GOLF",
+    "clue": "Deporte que busca meter una bola en hoyos con el menor número de golpes.",
+    "category": "Deportes",
+    "difficulty": 1
+  },
+  {
+    "id": "boxeo",
+    "word": "BOXEO",
+    "clue": "Combate con guantes en un cuadrilátero.",
+    "category": "Deportes",
+    "difficulty": 1
+  },
+  {
+    "id": "judo",
+    "word": "JUDO",
+    "clue": "Arte marcial japonés basado en proyecciones e inmovilizaciones.",
+    "category": "Deportes",
+    "difficulty": 1
+  },
+  {
+    "id": "karate",
+    "word": "KARATE",
+    "clue": "Arte marcial de origen japonés con golpes de manos y pies al aire o al rival.",
+    "category": "Deportes",
+    "difficulty": 1
+  },
+  {
+    "id": "esgrima",
+    "word": "ESGRIMA",
+    "clue": "Deporte de combate con florete, espada o sable.",
+    "category": "Deportes",
+    "difficulty": 2
+  },
+  {
+    "id": "natación",
+    "word": "NATACIÓN",
+    "clue": "Disciplina de piscina que incluye braza y mariposa.",
+    "category": "Deportes",
+    "difficulty": 2
+  },
+  {
+    "id": "waterpolo",
+    "word": "WATERPOLO",
+    "clue": "Deporte de piscina con balón y dos porterías.",
+    "category": "Deportes",
+    "difficulty": 2
+  },
+  {
+    "id": "ciclismo",
+    "word": "CICLISMO",
+    "clue": "Disciplina en la que se disputa el Tour de Francia.",
+    "category": "Deportes",
+    "difficulty": 2
+  },
+  {
+    "id": "atletismo",
+    "word": "ATLETISMO",
+    "clue": "Conjunto de pruebas de carreras, saltos y lanzamientos.",
+    "category": "Deportes",
+    "difficulty": 2
+  },
+  {
+    "id": "maratón",
+    "word": "MARATÓN",
+    "clue": "Carrera de 42 kilómetros y 195 metros.",
+    "category": "Deportes",
+    "difficulty": 2
+  },
+  {
+    "id": "triatlón",
+    "word": "TRIATLÓN",
+    "clue": "Prueba que combina natación, ciclismo y carrera a pie.",
+    "category": "Deportes",
+    "difficulty": 2
+  },
+  {
+    "id": "decatlón",
+    "word": "DECATLÓN",
+    "clue": "Competición de diez pruebas atléticas.",
+    "category": "Deportes",
+    "difficulty": 2
+  },
+  {
+    "id": "relevo",
+    "word": "RELEVO",
+    "clue": "Entrega del testigo al siguiente corredor.",
+    "category": "Deportes",
+    "difficulty": 1
+  },
+  {
+    "id": "pértiga",
+    "word": "PÉRTIGA",
+    "clue": "Vara flexible para saltar sobre un listón alto.",
+    "category": "Deportes",
+    "difficulty": 2
+  },
+  {
+    "id": "jabalina",
+    "word": "JABALINA",
+    "clue": "Lanza que se arroja a distancia en atletismo.",
+    "category": "Deportes",
+    "difficulty": 2
+  },
+  {
+    "id": "disco",
+    "word": "DISCO",
+    "clue": "Objeto circular y plano que se lanza en una prueba atlética.",
+    "category": "Deportes",
+    "difficulty": 1
+  },
+  {
+    "id": "raqueta",
+    "word": "RAQUETA",
+    "clue": "Utensilio con mango y cuerdas tensas para golpear una pelota.",
+    "category": "Deportes",
+    "difficulty": 2
+  },
+  {
+    "id": "balón",
+    "word": "BALÓN",
+    "clue": "Pelota grande que se usa en deportes de equipo.",
+    "category": "Deportes",
+    "difficulty": 1
+  },
+  {
+    "id": "portería",
+    "word": "PORTERÍA",
+    "clue": "Marco con dos postes y un larguero donde se marca gol.",
+    "category": "Deportes",
+    "difficulty": 2
+  },
+  {
+    "id": "portero",
+    "word": "PORTERO",
+    "clue": "Jugador que protege la meta y puede usar las manos en su área.",
+    "category": "Deportes",
+    "difficulty": 2
+  },
+  {
+    "id": "árbitro",
+    "word": "ÁRBITRO",
+    "clue": "Persona que aplica las reglas durante un partido.",
+    "category": "Deportes",
+    "difficulty": 2
+  },
+  {
+    "id": "entrenador",
+    "word": "ENTRENADOR",
+    "clue": "Persona que prepara al equipo y decide su estrategia.",
+    "category": "Deportes",
+    "difficulty": 3
+  },
+  {
+    "id": "estadio",
+    "word": "ESTADIO",
+    "clue": "Recinto deportivo con gradas alrededor del terreno de juego.",
+    "category": "Deportes",
+    "difficulty": 2
+  },
+  {
+    "id": "podio",
+    "word": "PODIO",
+    "clue": "Plataforma de tres alturas para premiar a los primeros clasificados.",
+    "category": "Deportes",
+    "difficulty": 1
+  },
+  {
+    "id": "medalla",
+    "word": "MEDALLA",
+    "clue": "Disco de metal que se cuelga al cuello del ganador.",
+    "category": "Deportes",
+    "difficulty": 2
+  },
+  {
+    "id": "trofeo",
+    "word": "TROFEO",
+    "clue": "Objeto que se entrega como recuerdo de una victoria.",
+    "category": "Deportes",
+    "difficulty": 1
+  },
+  {
+    "id": "empate",
+    "word": "EMPATE",
+    "clue": "Resultado con la misma puntuación para ambos rivales.",
+    "category": "Deportes",
+    "difficulty": 1
+  },
+  {
+    "id": "penalti",
+    "word": "PENALTI",
+    "clue": "Lanzamiento directo desde once metros en fútbol.",
+    "category": "Deportes",
+    "difficulty": 2
+  },
+  {
+    "id": "córner",
+    "word": "CÓRNER",
+    "clue": "Saque desde una esquina del campo de fútbol.",
+    "category": "Deportes",
+    "difficulty": 1
+  },
+  {
+    "id": "regate",
+    "word": "REGATE",
+    "clue": "Maniobra para superar a un rival sin perder el balón.",
+    "category": "Deportes",
+    "difficulty": 1
+  },
+  {
+    "id": "gol",
+    "word": "GOL",
+    "clue": "Tanto que se consigue cuando el balón cruza por completo la línea de meta.",
+    "category": "Deportes",
+    "difficulty": 1
+  },
+  {
+    "id": "mate",
+    "word": "MATE",
+    "clue": "Enceste que se hace empujando el balón hacia abajo por el aro.",
+    "category": "Deportes",
+    "difficulty": 1
+  },
+  {
+    "id": "triple",
+    "word": "TRIPLE",
+    "clue": "Canasta conseguida desde más allá del arco de tres puntos.",
+    "category": "Deportes",
+    "difficulty": 1
+  },
+  {
+    "id": "saque",
+    "word": "SAQUE",
+    "clue": "Golpe que inicia un punto de tenis.",
+    "category": "Deportes",
+    "difficulty": 1
+  },
+  {
+    "id": "ajedrez",
+    "word": "AJEDREZ",
+    "clue": "Juego de estrategia de 64 casillas con reyes y peones.",
+    "category": "Deportes",
+    "difficulty": 2
+  },
+  {
+    "id": "alfil",
+    "word": "ALFIL",
+    "clue": "Pieza que se desplaza en diagonal en el tablero de ajedrez.",
+    "category": "Deportes",
+    "difficulty": 1
+  },
+  {
+    "id": "peón",
+    "word": "PEÓN",
+    "clue": "Pieza de ajedrez que avanza de frente y captura en diagonal.",
+    "category": "Deportes",
+    "difficulty": 1
+  },
+  {
+    "id": "enroque",
+    "word": "ENROQUE",
+    "clue": "Jugada que mueve a la vez el rey y una torre.",
+    "category": "Deportes",
+    "difficulty": 2
+  },
+  {
+    "id": "esquí",
+    "word": "ESQUÍ",
+    "clue": "Tabla larga y estrecha para deslizarse por la nieve.",
+    "category": "Deportes",
+    "difficulty": 1
+  },
+  {
+    "id": "surf",
+    "word": "SURF",
+    "clue": "Deporte de cabalgar olas sobre una tabla.",
+    "category": "Deportes",
+    "difficulty": 1
+  },
+  {
+    "id": "remo",
+    "word": "REMO",
+    "clue": "Pala larga que impulsa una embarcación.",
+    "category": "Deportes",
+    "difficulty": 1
+  }
+]

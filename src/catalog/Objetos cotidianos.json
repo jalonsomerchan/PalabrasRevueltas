@@ -1,0 +1,513 @@
+[
+  {
+    "id": "brújula",
+    "word": "BRÚJULA",
+    "clue": "Instrumento que sirve para orientarse indicando el norte.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "reloj",
+    "word": "RELOJ",
+    "clue": "Aparato con agujas o cifras que muestra la hora.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "paraguas",
+    "word": "PARAGUAS",
+    "clue": "Cubierta plegable con mango que protege de la lluvia.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "espejo",
+    "word": "ESPEJO",
+    "clue": "Superficie pulida en la que ves tu reflejo.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "tijeras",
+    "word": "TIJERAS",
+    "clue": "Dos hojas cruzadas que cortan al cerrar sus mangos.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "lápiz",
+    "word": "LÁPIZ",
+    "clue": "Varilla con una mina de grafito para escribir.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "bolígrafo",
+    "word": "BOLÍGRAFO",
+    "clue": "Útil de escritura con una pequeña bola que reparte tinta.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "goma",
+    "word": "GOMA",
+    "clue": "Sirve para borrar trazos de grafito.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "libreta",
+    "word": "LIBRETA",
+    "clue": "Conjunto de hojas unidas para tomar apuntes.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "regla",
+    "word": "REGLA",
+    "clue": "Tira graduada para medir y trazar rectas.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "compás",
+    "word": "COMPÁS",
+    "clue": "Instrumento de dos brazos para trazar circunferencias.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "grapadora",
+    "word": "GRAPADORA",
+    "clue": "Une hojas con pequeños alambres doblados.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "sobre",
+    "word": "SOBRE",
+    "clue": "Envoltorio de papel para enviar una carta.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "sello",
+    "word": "SELLO",
+    "clue": "Comprobante de franqueo que se pega en una carta.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "mochila",
+    "word": "MOCHILA",
+    "clue": "Bolsa con dos correas que se lleva a la espalda.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "cartera",
+    "word": "CARTERA",
+    "clue": "Accesorio de bolsillo para billetes y tarjetas.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "llave",
+    "word": "LLAVE",
+    "clue": "Pieza que gira dentro de una cerradura.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "candado",
+    "word": "CANDADO",
+    "clue": "Cierre portátil con un arco metálico.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "martillo",
+    "word": "MARTILLO",
+    "clue": "Herramienta para clavar con golpes.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "clavo",
+    "word": "CLAVO",
+    "clue": "Punta metálica que se introduce a golpes.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "tornillo",
+    "word": "TORNILLO",
+    "clue": "Pieza con rosca que se fija al girarla.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "tuerca",
+    "word": "TUERCA",
+    "clue": "Pieza con rosca interior que se ajusta a un perno.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "sierra",
+    "word": "SIERRA",
+    "clue": "Hoja dentada para cortar madera.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "taladro",
+    "word": "TALADRO",
+    "clue": "Herramienta que perfora con una broca giratoria.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "escalera",
+    "word": "ESCALERA",
+    "clue": "Serie de peldaños para cambiar de altura.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "linterna",
+    "word": "LINTERNA",
+    "clue": "Lámpara portátil que dirige un haz de luz.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "bombilla",
+    "word": "BOMBILLA",
+    "clue": "Pieza que se enrosca en una lámpara para dar luz.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "vela",
+    "word": "VELA",
+    "clue": "Cilindro de cera con una mecha.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "cerilla",
+    "word": "CERILLA",
+    "clue": "Palito que prende al frotarlo.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "mechero",
+    "word": "MECHERO",
+    "clue": "Utensilio de bolsillo que produce una llama.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "abanico",
+    "word": "ABANICO",
+    "clue": "Varillas plegables que mueves para darte aire.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "ventilador",
+    "word": "VENTILADOR",
+    "clue": "Aparato con aspas que mueve el aire.",
+    "category": "Objetos cotidianos",
+    "difficulty": 3
+  },
+  {
+    "id": "plancha",
+    "word": "PLANCHA",
+    "clue": "Alisa las arrugas de la ropa con calor.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "lavadora",
+    "word": "LAVADORA",
+    "clue": "Limpia la ropa en un tambor giratorio.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "nevera",
+    "word": "NEVERA",
+    "clue": "Mantiene fríos los alimentos.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "aspiradora",
+    "word": "ASPIRADORA",
+    "clue": "Recoge el polvo por succión.",
+    "category": "Objetos cotidianos",
+    "difficulty": 3
+  },
+  {
+    "id": "escoba",
+    "word": "ESCOBA",
+    "clue": "Utensilio de mango largo y cerdas para barrer.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "fregona",
+    "word": "FREGONA",
+    "clue": "Limpia el suelo con tiras húmedas sujetas a un palo.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "cubo",
+    "word": "CUBO",
+    "clue": "Recipiente con asa para transportar agua.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "jabón",
+    "word": "JABÓN",
+    "clue": "Producto que hace espuma al lavarte las manos.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "toalla",
+    "word": "TOALLA",
+    "clue": "Tejido absorbente para secarte al salir de la ducha.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "peine",
+    "word": "PEINE",
+    "clue": "Utensilio con púas en fila para desenredar el pelo.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "champú",
+    "word": "CHAMPÚ",
+    "clue": "Producto líquido para lavar el cabello.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "esponja",
+    "word": "ESPONJA",
+    "clue": "Cuerpo poroso que absorbe agua al bañarte.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "cepillo",
+    "word": "CEPILLO",
+    "clue": "Utensilio con cerdas para limpiar los dientes.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "almohada",
+    "word": "ALMOHADA",
+    "clue": "Apoyo blando para la cabeza al dormir.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "colchón",
+    "word": "COLCHÓN",
+    "clue": "Base acolchada sobre la que duermes.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "sábana",
+    "word": "SÁBANA",
+    "clue": "Tela fina que cubre la cama.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "manta",
+    "word": "MANTA",
+    "clue": "Prenda de abrigo que se extiende sobre la cama.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "cortina",
+    "word": "CORTINA",
+    "clue": "Tela que se corre ante una ventana.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "alfombra",
+    "word": "ALFOMBRA",
+    "clue": "Tejido que cubre parte del suelo.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "silla",
+    "word": "SILLA",
+    "clue": "Asiento individual con respaldo.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "sofá",
+    "word": "SOFÁ",
+    "clue": "Asiento acolchado para varias personas.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "mesa",
+    "word": "MESA",
+    "clue": "Tablero con patas para comer o trabajar.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "armario",
+    "word": "ARMARIO",
+    "clue": "Mueble con puertas para guardar ropa.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "cajón",
+    "word": "CAJÓN",
+    "clue": "Compartimento de un mueble que se abre tirando.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "percha",
+    "word": "PERCHA",
+    "clue": "Soporte con gancho para colgar camisas.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "botón",
+    "word": "BOTÓN",
+    "clue": "Pieza que se pasa por un ojal.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "cremallera",
+    "word": "CREMALLERA",
+    "clue": "Cierre con dos filas de dientes y un cursor.",
+    "category": "Objetos cotidianos",
+    "difficulty": 3
+  },
+  {
+    "id": "aguja",
+    "word": "AGUJA",
+    "clue": "Varilla fina con un ojo para pasar hilo.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "dedal",
+    "word": "DEDAL",
+    "clue": "Protector que se coloca en el dedo para coser.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "bufanda",
+    "word": "BUFANDA",
+    "clue": "Tira de tela que abriga el cuello.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "guante",
+    "word": "GUANTE",
+    "clue": "Prenda que cubre la mano y separa los dedos.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "calcetín",
+    "word": "CALCETÍN",
+    "clue": "Prenda que va entre el pie y el zapato.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "cinturón",
+    "word": "CINTURÓN",
+    "clue": "Tira con hebilla que sujeta el pantalón.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "sombrero",
+    "word": "SOMBRERO",
+    "clue": "Prenda con copa y ala para la cabeza.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "bota",
+    "word": "BOTA",
+    "clue": "Calzado que cubre el tobillo o parte de la pierna.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "anillo",
+    "word": "ANILLO",
+    "clue": "Aro que se lleva en un dedo.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "pulsera",
+    "word": "PULSERA",
+    "clue": "Adorno que rodea la muñeca.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "collar",
+    "word": "COLLAR",
+    "clue": "Joya que rodea el cuello.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  },
+  {
+    "id": "pendiente",
+    "word": "PENDIENTE",
+    "clue": "Joya que se lleva en el lóbulo de la oreja.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "maletín",
+    "word": "MALETÍN",
+    "clue": "Pequeño equipaje rígido para documentos.",
+    "category": "Objetos cotidianos",
+    "difficulty": 2
+  },
+  {
+    "id": "casco",
+    "word": "CASCO",
+    "clue": "Protección rígida para la cabeza.",
+    "category": "Objetos cotidianos",
+    "difficulty": 1
+  }
+]

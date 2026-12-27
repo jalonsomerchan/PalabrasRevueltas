@@ -1,0 +1,352 @@
+[
+  {
+    "id": "faraón",
+    "word": "FARAÓN",
+    "clue": "Título de los soberanos del antiguo Egipto.",
+    "category": "Historia",
+    "difficulty": 1
+  },
+  {
+    "id": "pirámide",
+    "word": "PIRÁMIDE",
+    "clue": "Monumento funerario egipcio con caras triangulares que convergen en una cima.",
+    "category": "Historia",
+    "difficulty": 2
+  },
+  {
+    "id": "momia",
+    "word": "MOMIA",
+    "clue": "Cuerpo conservado por desecación o embalsamamiento.",
+    "category": "Historia",
+    "difficulty": 1
+  },
+  {
+    "id": "jeroglífico",
+    "word": "JEROGLÍFICO",
+    "clue": "Signo de la escritura figurativa del antiguo Egipto.",
+    "category": "Historia",
+    "difficulty": 3
+  },
+  {
+    "id": "papiro",
+    "word": "PAPIRO",
+    "clue": "Soporte de escritura egipcio hecho con tallos vegetales.",
+    "category": "Historia",
+    "difficulty": 1
+  },
+  {
+    "id": "escriba",
+    "word": "ESCRIBA",
+    "clue": "Profesional de la escritura en las cortes antiguas.",
+    "category": "Historia",
+    "difficulty": 2
+  },
+  {
+    "id": "gladiador",
+    "word": "GLADIADOR",
+    "clue": "Combatiente de los espectáculos de la antigua Roma.",
+    "category": "Historia",
+    "difficulty": 2
+  },
+  {
+    "id": "legión",
+    "word": "LEGIÓN",
+    "clue": "Gran unidad militar de la antigua Roma.",
+    "category": "Historia",
+    "difficulty": 1
+  },
+  {
+    "id": "centurión",
+    "word": "CENTURIÓN",
+    "clue": "Oficial romano al mando de una centuria.",
+    "category": "Historia",
+    "difficulty": 2
+  },
+  {
+    "id": "cónsul",
+    "word": "CÓNSUL",
+    "clue": "Cada uno de los dos magistrados supremos anuales de la República romana.",
+    "category": "Historia",
+    "difficulty": 1
+  },
+  {
+    "id": "senado",
+    "word": "SENADO",
+    "clue": "Consejo de notables que asesoraba a los magistrados romanos.",
+    "category": "Historia",
+    "difficulty": 1
+  },
+  {
+    "id": "acueducto",
+    "word": "ACUEDUCTO",
+    "clue": "Obra de ingeniería que llevaba agua hasta las ciudades romanas.",
+    "category": "Historia",
+    "difficulty": 2
+  },
+  {
+    "id": "anfiteatro",
+    "word": "ANFITEATRO",
+    "clue": "Edificio romano de graderío ovalado para espectáculos de lucha.",
+    "category": "Historia",
+    "difficulty": 3
+  },
+  {
+    "id": "coliseo",
+    "word": "COLISEO",
+    "clue": "Nombre popular del anfiteatro Flavio de Roma.",
+    "category": "Historia",
+    "difficulty": 2
+  },
+  {
+    "id": "ágora",
+    "word": "ÁGORA",
+    "clue": "Plaza pública de las ciudades griegas antiguas.",
+    "category": "Historia",
+    "difficulty": 1
+  },
+  {
+    "id": "polis",
+    "word": "POLIS",
+    "clue": "Ciudad estado de la antigua Grecia.",
+    "category": "Historia",
+    "difficulty": 1
+  },
+  {
+    "id": "espartano",
+    "word": "ESPARTANO",
+    "clue": "Ciudadano de la antigua ciudad griega famosa por su educación militar en Laconia.",
+    "category": "Historia",
+    "difficulty": 2
+  },
+  {
+    "id": "vikingo",
+    "word": "VIKINGO",
+    "clue": "Navegante escandinavo de las incursiones medievales en Europa.",
+    "category": "Historia",
+    "difficulty": 2
+  },
+  {
+    "id": "castillo",
+    "word": "CASTILLO",
+    "clue": "Residencia fortificada medieval con torres y murallas.",
+    "category": "Historia",
+    "difficulty": 2
+  },
+  {
+    "id": "foso",
+    "word": "FOSO",
+    "clue": "Zanja defensiva que rodea una fortaleza.",
+    "category": "Historia",
+    "difficulty": 1
+  },
+  {
+    "id": "almena",
+    "word": "ALMENA",
+    "clue": "Cada bloque elevado en la parte superior de una muralla defensiva.",
+    "category": "Historia",
+    "difficulty": 1
+  },
+  {
+    "id": "armadura",
+    "word": "ARMADURA",
+    "clue": "Conjunto de piezas metálicas que protegía al caballero medieval.",
+    "category": "Historia",
+    "difficulty": 2
+  },
+  {
+    "id": "yelmo",
+    "word": "YELMO",
+    "clue": "Pieza de la armadura que cubría la cabeza.",
+    "category": "Historia",
+    "difficulty": 1
+  },
+  {
+    "id": "escudo",
+    "word": "ESCUDO",
+    "clue": "Protección que el guerrero sujetaba ante el cuerpo.",
+    "category": "Historia",
+    "difficulty": 1
+  },
+  {
+    "id": "espada",
+    "word": "ESPADA",
+    "clue": "Arma blanca de hoja larga y empuñadura.",
+    "category": "Historia",
+    "difficulty": 1
+  },
+  {
+    "id": "lanza",
+    "word": "LANZA",
+    "clue": "Arma de asta larga y punta afilada.",
+    "category": "Historia",
+    "difficulty": 1
+  },
+  {
+    "id": "catapulta",
+    "word": "CATAPULTA",
+    "clue": "Máquina de asedio que arrojaba piedras a distancia.",
+    "category": "Historia",
+    "difficulty": 2
+  },
+  {
+    "id": "feudo",
+    "word": "FEUDO",
+    "clue": "Dominio que un señor concedía a un vasallo a cambio de servicios.",
+    "category": "Historia",
+    "difficulty": 1
+  },
+  {
+    "id": "vasallo",
+    "word": "VASALLO",
+    "clue": "Persona que juraba fidelidad a un señor medieval.",
+    "category": "Historia",
+    "difficulty": 2
+  },
+  {
+    "id": "siervo",
+    "word": "SIERVO",
+    "clue": "Campesino medieval ligado a la tierra de un señor.",
+    "category": "Historia",
+    "difficulty": 1
+  },
+  {
+    "id": "juglar",
+    "word": "JUGLAR",
+    "clue": "Artista ambulante medieval que recitaba poemas y divertía al público.",
+    "category": "Historia",
+    "difficulty": 1
+  },
+  {
+    "id": "trovador",
+    "word": "TROVADOR",
+    "clue": "Poeta medieval que componía canciones de amor cortés.",
+    "category": "Historia",
+    "difficulty": 2
+  },
+  {
+    "id": "monasterio",
+    "word": "MONASTERIO",
+    "clue": "Lugar donde vive una comunidad de monjes.",
+    "category": "Historia",
+    "difficulty": 3
+  },
+  {
+    "id": "pergamino",
+    "word": "PERGAMINO",
+    "clue": "Piel preparada para escribir manuscritos.",
+    "category": "Historia",
+    "difficulty": 2
+  },
+  {
+    "id": "imprenta",
+    "word": "IMPRENTA",
+    "clue": "Técnica de reproducción de textos asociada en Europa a Gutenberg.",
+    "category": "Historia",
+    "difficulty": 2
+  },
+  {
+    "id": "carabela",
+    "word": "CARABELA",
+    "clue": "Barco ligero de vela usado en los viajes ibéricos del siglo XV.",
+    "category": "Historia",
+    "difficulty": 2
+  },
+  {
+    "id": "galeón",
+    "word": "GALEÓN",
+    "clue": "Gran nave de vela armada que cruzaba el Atlántico en la Edad Moderna.",
+    "category": "Historia",
+    "difficulty": 1
+  },
+  {
+    "id": "colonia",
+    "word": "COLONIA",
+    "clue": "Territorio sometido al gobierno de una metrópoli lejana.",
+    "category": "Historia",
+    "difficulty": 2
+  },
+  {
+    "id": "imperio",
+    "word": "IMPERIO",
+    "clue": "Conjunto de territorios bajo la autoridad de un emperador.",
+    "category": "Historia",
+    "difficulty": 2
+  },
+  {
+    "id": "dinastía",
+    "word": "DINASTÍA",
+    "clue": "Sucesión de soberanos de una misma familia.",
+    "category": "Historia",
+    "difficulty": 2
+  },
+  {
+    "id": "república",
+    "word": "REPÚBLICA",
+    "clue": "Forma de gobierno en la que la jefatura del Estado no es monárquica.",
+    "category": "Historia",
+    "difficulty": 2
+  },
+  {
+    "id": "democracia",
+    "word": "DEMOCRACIA",
+    "clue": "Sistema político donde el poder emana del pueblo.",
+    "category": "Historia",
+    "difficulty": 3
+  },
+  {
+    "id": "revolución",
+    "word": "REVOLUCIÓN",
+    "clue": "Cambio profundo y rápido del orden político o social.",
+    "category": "Historia",
+    "difficulty": 3
+  },
+  {
+    "id": "armisticio",
+    "word": "ARMISTICIO",
+    "clue": "Acuerdo entre bandos para suspender las hostilidades.",
+    "category": "Historia",
+    "difficulty": 3
+  },
+  {
+    "id": "tratado",
+    "word": "TRATADO",
+    "clue": "Acuerdo formal entre Estados.",
+    "category": "Historia",
+    "difficulty": 2
+  },
+  {
+    "id": "arqueología",
+    "word": "ARQUEOLOGÍA",
+    "clue": "Disciplina que estudia sociedades del pasado a partir de restos materiales.",
+    "category": "Historia",
+    "difficulty": 3
+  },
+  {
+    "id": "prehistoria",
+    "word": "PREHISTORIA",
+    "clue": "Periodo humano anterior a la aparición de la escritura.",
+    "category": "Historia",
+    "difficulty": 3
+  },
+  {
+    "id": "neolítico",
+    "word": "NEOLÍTICO",
+    "clue": "Etapa prehistórica marcada por la expansión de la agricultura y la ganadería.",
+    "category": "Historia",
+    "difficulty": 2
+  },
+  {
+    "id": "paleolítico",
+    "word": "PALEOLÍTICO",
+    "clue": "Etapa más antigua de la piedra tallada.",
+    "category": "Historia",
+    "difficulty": 3
+  },
+  {
+    "id": "renacimiento",
+    "word": "RENACIMIENTO",
+    "clue": "Movimiento europeo que recuperó modelos artísticos de la Antigüedad clásica.",
+    "category": "Historia",
+    "difficulty": 3
+  }
+]

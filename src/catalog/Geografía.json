@@ -1,0 +1,2795 @@
+[
+  {
+    "id": "españa",
+    "word": "ESPAÑA",
+    "clue": "País cuya capital es Madrid.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "madrid",
+    "word": "MADRID",
+    "clue": "Capital de España.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "español",
+    "word": "ESPAÑOL",
+    "clue": "Gentilicio masculino de quien nació en España.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "portugal",
+    "word": "PORTUGAL",
+    "clue": "País cuya capital es Lisboa.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "lisboa",
+    "word": "LISBOA",
+    "clue": "Capital de Portugal.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "portugués",
+    "word": "PORTUGUÉS",
+    "clue": "Gentilicio masculino de quien nació en Portugal.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "francia",
+    "word": "FRANCIA",
+    "clue": "País cuya capital es París.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "parís",
+    "word": "PARÍS",
+    "clue": "Capital de Francia.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "francés",
+    "word": "FRANCÉS",
+    "clue": "Gentilicio masculino de quien nació en Francia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "italia",
+    "word": "ITALIA",
+    "clue": "País cuya capital es Roma.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "roma",
+    "word": "ROMA",
+    "clue": "Capital de Italia.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "italiano",
+    "word": "ITALIANO",
+    "clue": "Gentilicio masculino de quien nació en Italia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "alemania",
+    "word": "ALEMANIA",
+    "clue": "País cuya capital es Berlín.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "berlín",
+    "word": "BERLÍN",
+    "clue": "Capital de Alemania.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "alemán",
+    "word": "ALEMÁN",
+    "clue": "Gentilicio masculino de quien nació en Alemania.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "austria",
+    "word": "AUSTRIA",
+    "clue": "País cuya capital es Viena.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "viena",
+    "word": "VIENA",
+    "clue": "Capital de Austria.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "austriaco",
+    "word": "AUSTRIACO",
+    "clue": "Gentilicio masculino de quien nació en Austria.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "suiza",
+    "word": "SUIZA",
+    "clue": "País cuya capital es Berna.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "berna",
+    "word": "BERNA",
+    "clue": "Capital de Suiza.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "suizo",
+    "word": "SUIZO",
+    "clue": "Gentilicio masculino de quien nació en Suiza.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "bélgica",
+    "word": "BÉLGICA",
+    "clue": "País cuya capital es Bruselas.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "bruselas",
+    "word": "BRUSELAS",
+    "clue": "Capital de Bélgica.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "belga",
+    "word": "BELGA",
+    "clue": "Gentilicio masculino de quien nació en Bélgica.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "ámsterdam",
+    "word": "ÁMSTERDAM",
+    "clue": "Capital de Países Bajos.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "neerlandés",
+    "word": "NEERLANDÉS",
+    "clue": "Gentilicio masculino de quien nació en Países Bajos.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "luxemburgués",
+    "word": "LUXEMBURGUÉS",
+    "clue": "Gentilicio masculino de quien nació en Luxemburgo.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "polonia",
+    "word": "POLONIA",
+    "clue": "País cuya capital es Varsovia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "varsovia",
+    "word": "VARSOVIA",
+    "clue": "Capital de Polonia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "polaco",
+    "word": "POLACO",
+    "clue": "Gentilicio masculino de quien nació en Polonia.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "chequia",
+    "word": "CHEQUIA",
+    "clue": "País cuya capital es Praga.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "praga",
+    "word": "PRAGA",
+    "clue": "Capital de Chequia.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "checo",
+    "word": "CHECO",
+    "clue": "Gentilicio masculino de quien nació en Chequia.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "eslovaquia",
+    "word": "ESLOVAQUIA",
+    "clue": "País cuya capital es Bratislava.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "bratislava",
+    "word": "BRATISLAVA",
+    "clue": "Capital de Eslovaquia.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "eslovaco",
+    "word": "ESLOVACO",
+    "clue": "Gentilicio masculino de quien nació en Eslovaquia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "hungría",
+    "word": "HUNGRÍA",
+    "clue": "País cuya capital es Budapest.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "budapest",
+    "word": "BUDAPEST",
+    "clue": "Capital de Hungría.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "húngaro",
+    "word": "HÚNGARO",
+    "clue": "Gentilicio masculino de quien nació en Hungría.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "rumanía",
+    "word": "RUMANÍA",
+    "clue": "País cuya capital es Bucarest.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "bucarest",
+    "word": "BUCAREST",
+    "clue": "Capital de Rumanía.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "rumano",
+    "word": "RUMANO",
+    "clue": "Gentilicio masculino de quien nació en Rumanía.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "bulgaria",
+    "word": "BULGARIA",
+    "clue": "País cuya capital es Sofía.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "sofía",
+    "word": "SOFÍA",
+    "clue": "Capital de Bulgaria.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "búlgaro",
+    "word": "BÚLGARO",
+    "clue": "Gentilicio masculino de quien nació en Bulgaria.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "grecia",
+    "word": "GRECIA",
+    "clue": "País cuya capital es Atenas.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "atenas",
+    "word": "ATENAS",
+    "clue": "Capital de Grecia.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "griego",
+    "word": "GRIEGO",
+    "clue": "Gentilicio masculino de quien nació en Grecia.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "albania",
+    "word": "ALBANIA",
+    "clue": "País cuya capital es Tirana.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "tirana",
+    "word": "TIRANA",
+    "clue": "Capital de Albania.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "albanés",
+    "word": "ALBANÉS",
+    "clue": "Gentilicio masculino de quien nació en Albania.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "serbia",
+    "word": "SERBIA",
+    "clue": "País cuya capital es Belgrado.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "belgrado",
+    "word": "BELGRADO",
+    "clue": "Capital de Serbia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "serbio",
+    "word": "SERBIO",
+    "clue": "Gentilicio masculino de quien nació en Serbia.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "croacia",
+    "word": "CROACIA",
+    "clue": "País cuya capital es Zagreb.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "zagreb",
+    "word": "ZAGREB",
+    "clue": "Capital de Croacia.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "croata",
+    "word": "CROATA",
+    "clue": "Gentilicio masculino de quien nació en Croacia.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "eslovenia",
+    "word": "ESLOVENIA",
+    "clue": "País cuya capital es Liubliana.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "liubliana",
+    "word": "LIUBLIANA",
+    "clue": "Capital de Eslovenia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "esloveno",
+    "word": "ESLOVENO",
+    "clue": "Gentilicio masculino de quien nació en Eslovenia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "montenegro",
+    "word": "MONTENEGRO",
+    "clue": "País cuya capital es Podgorica.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "podgorica",
+    "word": "PODGORICA",
+    "clue": "Capital de Montenegro.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "montenegrino",
+    "word": "MONTENEGRINO",
+    "clue": "Gentilicio masculino de quien nació en Montenegro.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "sarajevo",
+    "word": "SARAJEVO",
+    "clue": "Capital de Bosnia y Herzegovina.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "bosnio",
+    "word": "BOSNIO",
+    "clue": "Gentilicio masculino de quien nació en Bosnia y Herzegovina.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "skopie",
+    "word": "SKOPIE",
+    "clue": "Capital de Macedonia del Norte.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "macedonio",
+    "word": "MACEDONIO",
+    "clue": "Gentilicio masculino de quien nació en Macedonia del Norte.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "malta",
+    "word": "MALTA",
+    "clue": "País cuya capital es La Valeta.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "maltés",
+    "word": "MALTÉS",
+    "clue": "Gentilicio masculino de quien nació en Malta.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "chipre",
+    "word": "CHIPRE",
+    "clue": "País cuya capital es Nicosia.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "nicosia",
+    "word": "NICOSIA",
+    "clue": "Capital de Chipre.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "chipriota",
+    "word": "CHIPRIOTA",
+    "clue": "Gentilicio masculino de quien nació en Chipre.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "dinamarca",
+    "word": "DINAMARCA",
+    "clue": "País cuya capital es Copenhague.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "copenhague",
+    "word": "COPENHAGUE",
+    "clue": "Capital de Dinamarca.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "danés",
+    "word": "DANÉS",
+    "clue": "Gentilicio masculino de quien nació en Dinamarca.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "islandia",
+    "word": "ISLANDIA",
+    "clue": "País cuya capital es Reikiavik.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "reikiavik",
+    "word": "REIKIAVIK",
+    "clue": "Capital de Islandia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "islandés",
+    "word": "ISLANDÉS",
+    "clue": "Gentilicio masculino de quien nació en Islandia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "noruega",
+    "word": "NORUEGA",
+    "clue": "País cuya capital es Oslo.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "oslo",
+    "word": "OSLO",
+    "clue": "Capital de Noruega.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "noruego",
+    "word": "NORUEGO",
+    "clue": "Gentilicio masculino de quien nació en Noruega.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "suecia",
+    "word": "SUECIA",
+    "clue": "País cuya capital es Estocolmo.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "estocolmo",
+    "word": "ESTOCOLMO",
+    "clue": "Capital de Suecia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "sueco",
+    "word": "SUECO",
+    "clue": "Gentilicio masculino de quien nació en Suecia.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "finlandia",
+    "word": "FINLANDIA",
+    "clue": "País cuya capital es Helsinki.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "helsinki",
+    "word": "HELSINKI",
+    "clue": "Capital de Finlandia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "finlandés",
+    "word": "FINLANDÉS",
+    "clue": "Gentilicio masculino de quien nació en Finlandia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "estonia",
+    "word": "ESTONIA",
+    "clue": "País cuya capital es Tallin.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "tallin",
+    "word": "TALLIN",
+    "clue": "Capital de Estonia.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "estonio",
+    "word": "ESTONIO",
+    "clue": "Gentilicio masculino de quien nació en Estonia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "letonia",
+    "word": "LETONIA",
+    "clue": "País cuya capital es Riga.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "riga",
+    "word": "RIGA",
+    "clue": "Capital de Letonia.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "letón",
+    "word": "LETÓN",
+    "clue": "Gentilicio masculino de quien nació en Letonia.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "lituania",
+    "word": "LITUANIA",
+    "clue": "País cuya capital es Vilna.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "vilna",
+    "word": "VILNA",
+    "clue": "Capital de Lituania.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "lituano",
+    "word": "LITUANO",
+    "clue": "Gentilicio masculino de quien nació en Lituania.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "ucrania",
+    "word": "UCRANIA",
+    "clue": "País cuya capital es Kiev.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "kiev",
+    "word": "KIEV",
+    "clue": "Capital de Ucrania.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "ucraniano",
+    "word": "UCRANIANO",
+    "clue": "Gentilicio masculino de quien nació en Ucrania.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "rusia",
+    "word": "RUSIA",
+    "clue": "País cuya capital es Moscú.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "moscú",
+    "word": "MOSCÚ",
+    "clue": "Capital de Rusia.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "ruso",
+    "word": "RUSO",
+    "clue": "Gentilicio masculino de quien nació en Rusia.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "bielorrusia",
+    "word": "BIELORRUSIA",
+    "clue": "País cuya capital es Minsk.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "minsk",
+    "word": "MINSK",
+    "clue": "Capital de Bielorrusia.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "bielorruso",
+    "word": "BIELORRUSO",
+    "clue": "Gentilicio masculino de quien nació en Bielorrusia.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "moldavia",
+    "word": "MOLDAVIA",
+    "clue": "País cuya capital es Chisináu.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "chisináu",
+    "word": "CHISINÁU",
+    "clue": "Capital de Moldavia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "moldavo",
+    "word": "MOLDAVO",
+    "clue": "Gentilicio masculino de quien nació en Moldavia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "irlanda",
+    "word": "IRLANDA",
+    "clue": "País cuya capital es Dublín.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "dublín",
+    "word": "DUBLÍN",
+    "clue": "Capital de Irlanda.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "irlandés",
+    "word": "IRLANDÉS",
+    "clue": "Gentilicio masculino de quien nació en Irlanda.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "londres",
+    "word": "LONDRES",
+    "clue": "Capital de Reino Unido.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "británico",
+    "word": "BRITÁNICO",
+    "clue": "Gentilicio masculino de quien nació en Reino Unido.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "andorrano",
+    "word": "ANDORRANO",
+    "clue": "Gentilicio masculino de quien nació en Andorra.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "monegasco",
+    "word": "MONEGASCO",
+    "clue": "Gentilicio masculino de quien nació en Mónaco.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "liechtenstein",
+    "word": "LIECHTENSTEIN",
+    "clue": "País cuya capital es Vaduz.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "vaduz",
+    "word": "VADUZ",
+    "clue": "Capital de Liechtenstein.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "liechtensteiniano",
+    "word": "LIECHTENSTEINIANO",
+    "clue": "Gentilicio masculino de quien nació en Liechtenstein.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "canadá",
+    "word": "CANADÁ",
+    "clue": "País cuya capital es Ottawa.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "ottawa",
+    "word": "OTTAWA",
+    "clue": "Capital de Canadá.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "canadiense",
+    "word": "CANADIENSE",
+    "clue": "Gentilicio masculino de quien nació en Canadá.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "washington",
+    "word": "WASHINGTON",
+    "clue": "Capital de Estados Unidos.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "estadounidense",
+    "word": "ESTADOUNIDENSE",
+    "clue": "Gentilicio masculino de quien nació en Estados Unidos.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "mexicano",
+    "word": "MEXICANO",
+    "clue": "Gentilicio masculino de quien nació en México.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "honduras",
+    "word": "HONDURAS",
+    "clue": "País cuya capital es Tegucigalpa.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "tegucigalpa",
+    "word": "TEGUCIGALPA",
+    "clue": "Capital de Honduras.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "hondureño",
+    "word": "HONDUREÑO",
+    "clue": "Gentilicio masculino de quien nació en Honduras.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "nicaragua",
+    "word": "NICARAGUA",
+    "clue": "País cuya capital es Managua.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "managua",
+    "word": "MANAGUA",
+    "clue": "Capital de Nicaragua.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "nicaragüense",
+    "word": "NICARAGÜENSE",
+    "clue": "Gentilicio masculino de quien nació en Nicaragua.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "costarricense",
+    "word": "COSTARRICENSE",
+    "clue": "Gentilicio masculino de quien nació en Costa Rica.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "panameño",
+    "word": "PANAMEÑO",
+    "clue": "Gentilicio masculino de quien nació en Panamá.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "guatemalteco",
+    "word": "GUATEMALTECO",
+    "clue": "Gentilicio masculino de quien nació en Guatemala.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "belice",
+    "word": "BELICE",
+    "clue": "País cuya capital es Belmopán.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "belmopán",
+    "word": "BELMOPÁN",
+    "clue": "Capital de Belice.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "beliceño",
+    "word": "BELICEÑO",
+    "clue": "Gentilicio masculino de quien nació en Belice.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "cuba",
+    "word": "CUBA",
+    "clue": "País cuya capital es La Habana.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "cubano",
+    "word": "CUBANO",
+    "clue": "Gentilicio masculino de quien nació en Cuba.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "jamaica",
+    "word": "JAMAICA",
+    "clue": "País cuya capital es Kingston.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "kingston",
+    "word": "KINGSTON",
+    "clue": "Capital de Jamaica.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "jamaicano",
+    "word": "JAMAICANO",
+    "clue": "Gentilicio masculino de quien nació en Jamaica.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "haití",
+    "word": "HAITÍ",
+    "clue": "País cuya capital es Puerto Príncipe.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "haitiano",
+    "word": "HAITIANO",
+    "clue": "Gentilicio masculino de quien nació en Haití.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "dominicano",
+    "word": "DOMINICANO",
+    "clue": "Gentilicio masculino de quien nació en República Dominicana.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "bahamas",
+    "word": "BAHAMAS",
+    "clue": "País cuya capital es Nasáu.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "nasáu",
+    "word": "NASÁU",
+    "clue": "Capital de Bahamas.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "bahameño",
+    "word": "BAHAMEÑO",
+    "clue": "Gentilicio masculino de quien nació en Bahamas.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "barbados",
+    "word": "BARBADOS",
+    "clue": "País cuya capital es Bridgetown.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "bridgetown",
+    "word": "BRIDGETOWN",
+    "clue": "Capital de Barbados.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "barbadense",
+    "word": "BARBADENSE",
+    "clue": "Gentilicio masculino de quien nació en Barbados.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "venezuela",
+    "word": "VENEZUELA",
+    "clue": "País cuya capital es Caracas.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "caracas",
+    "word": "CARACAS",
+    "clue": "Capital de Venezuela.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "venezolano",
+    "word": "VENEZOLANO",
+    "clue": "Gentilicio masculino de quien nació en Venezuela.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "colombia",
+    "word": "COLOMBIA",
+    "clue": "País cuya capital es Bogotá.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "bogotá",
+    "word": "BOGOTÁ",
+    "clue": "Capital de Colombia.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "colombiano",
+    "word": "COLOMBIANO",
+    "clue": "Gentilicio masculino de quien nació en Colombia.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "ecuador",
+    "word": "ECUADOR",
+    "clue": "País cuya capital es Quito.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "quito",
+    "word": "QUITO",
+    "clue": "Capital de Ecuador.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "ecuatoriano",
+    "word": "ECUATORIANO",
+    "clue": "Gentilicio masculino de quien nació en Ecuador.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "perú",
+    "word": "PERÚ",
+    "clue": "País cuya capital es Lima.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "lima",
+    "word": "LIMA",
+    "clue": "Capital de Perú.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "peruano",
+    "word": "PERUANO",
+    "clue": "Gentilicio masculino de quien nació en Perú.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "bolivia",
+    "word": "BOLIVIA",
+    "clue": "País cuya capital es Sucre.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "sucre",
+    "word": "SUCRE",
+    "clue": "Capital de Bolivia.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "boliviano",
+    "word": "BOLIVIANO",
+    "clue": "Gentilicio masculino de quien nació en Bolivia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "chile",
+    "word": "CHILE",
+    "clue": "País cuya capital es Santiago.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "santiago",
+    "word": "SANTIAGO",
+    "clue": "Capital de Chile.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "chileno",
+    "word": "CHILENO",
+    "clue": "Gentilicio masculino de quien nació en Chile.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "argentina",
+    "word": "ARGENTINA",
+    "clue": "País cuya capital es Buenos Aires.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "argentino",
+    "word": "ARGENTINO",
+    "clue": "Gentilicio masculino de quien nació en Argentina.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "paraguay",
+    "word": "PARAGUAY",
+    "clue": "País cuya capital es Asunción.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "asunción",
+    "word": "ASUNCIÓN",
+    "clue": "Capital de Paraguay.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "paraguayo",
+    "word": "PARAGUAYO",
+    "clue": "Gentilicio masculino de quien nació en Paraguay.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "uruguay",
+    "word": "URUGUAY",
+    "clue": "País cuya capital es Montevideo.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "montevideo",
+    "word": "MONTEVIDEO",
+    "clue": "Capital de Uruguay.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "uruguayo",
+    "word": "URUGUAYO",
+    "clue": "Gentilicio masculino de quien nació en Uruguay.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "brasilia",
+    "word": "BRASILIA",
+    "clue": "Capital de Brasil.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "brasileño",
+    "word": "BRASILEÑO",
+    "clue": "Gentilicio masculino de quien nació en Brasil.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "guyana",
+    "word": "GUYANA",
+    "clue": "País cuya capital es Georgetown.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "georgetown",
+    "word": "GEORGETOWN",
+    "clue": "Capital de Guyana.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "guyanés",
+    "word": "GUYANÉS",
+    "clue": "Gentilicio masculino de quien nació en Guyana.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "surinam",
+    "word": "SURINAM",
+    "clue": "País cuya capital es Paramaribo.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "paramaribo",
+    "word": "PARAMARIBO",
+    "clue": "Capital de Surinam.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "surinamés",
+    "word": "SURINAMÉS",
+    "clue": "Gentilicio masculino de quien nació en Surinam.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "china",
+    "word": "CHINA",
+    "clue": "País cuya capital es Pekín.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "pekín",
+    "word": "PEKÍN",
+    "clue": "Capital de China.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "chino",
+    "word": "CHINO",
+    "clue": "Gentilicio masculino de quien nació en China.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "japón",
+    "word": "JAPÓN",
+    "clue": "País cuya capital es Tokio.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "tokio",
+    "word": "TOKIO",
+    "clue": "Capital de Japón.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "japonés",
+    "word": "JAPONÉS",
+    "clue": "Gentilicio masculino de quien nació en Japón.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "seúl",
+    "word": "SEÚL",
+    "clue": "Capital de Corea del Sur.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "surcoreano",
+    "word": "SURCOREANO",
+    "clue": "Gentilicio masculino de quien nació en Corea del Sur.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "pionyang",
+    "word": "PIONYANG",
+    "clue": "Capital de Corea del Norte.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "norcoreano",
+    "word": "NORCOREANO",
+    "clue": "Gentilicio masculino de quien nació en Corea del Norte.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "mongolia",
+    "word": "MONGOLIA",
+    "clue": "País cuya capital es Ulán Bator.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "mongol",
+    "word": "MONGOL",
+    "clue": "Gentilicio masculino de quien nació en Mongolia.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "india",
+    "word": "INDIA",
+    "clue": "País cuya capital es Nueva Delhi.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "nepal",
+    "word": "NEPAL",
+    "clue": "País cuya capital es Katmandú.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "katmandú",
+    "word": "KATMANDÚ",
+    "clue": "Capital de Nepal.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "nepalí",
+    "word": "NEPALÍ",
+    "clue": "Gentilicio masculino de quien nació en Nepal.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "bután",
+    "word": "BUTÁN",
+    "clue": "País cuya capital es Timbu.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "timbu",
+    "word": "TIMBU",
+    "clue": "Capital de Bután.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "butanés",
+    "word": "BUTANÉS",
+    "clue": "Gentilicio masculino de quien nació en Bután.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "pakistán",
+    "word": "PAKISTÁN",
+    "clue": "País cuya capital es Islamabad.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "islamabad",
+    "word": "ISLAMABAD",
+    "clue": "Capital de Pakistán.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "paquistaní",
+    "word": "PAQUISTANÍ",
+    "clue": "Gentilicio masculino de quien nació en Pakistán.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "afganistán",
+    "word": "AFGANISTÁN",
+    "clue": "País cuya capital es Kabul.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "kabul",
+    "word": "KABUL",
+    "clue": "Capital de Afganistán.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "afgano",
+    "word": "AFGANO",
+    "clue": "Gentilicio masculino de quien nació en Afganistán.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "bangladés",
+    "word": "BANGLADÉS",
+    "clue": "País cuya capital es Daca.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "daca",
+    "word": "DACA",
+    "clue": "Capital de Bangladés.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "bangladesí",
+    "word": "BANGLADESÍ",
+    "clue": "Gentilicio masculino de quien nació en Bangladés.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "vietnam",
+    "word": "VIETNAM",
+    "clue": "País cuya capital es Hanói.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "hanói",
+    "word": "HANÓI",
+    "clue": "Capital de Vietnam.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "vietnamita",
+    "word": "VIETNAMITA",
+    "clue": "Gentilicio masculino de quien nació en Vietnam.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "laos",
+    "word": "LAOS",
+    "clue": "País cuya capital es Vientián.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "vientián",
+    "word": "VIENTIÁN",
+    "clue": "Capital de Laos.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "laosiano",
+    "word": "LAOSIANO",
+    "clue": "Gentilicio masculino de quien nació en Laos.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "tailandia",
+    "word": "TAILANDIA",
+    "clue": "País cuya capital es Bangkok.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "bangkok",
+    "word": "BANGKOK",
+    "clue": "Capital de Tailandia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "tailandés",
+    "word": "TAILANDÉS",
+    "clue": "Gentilicio masculino de quien nació en Tailandia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "camboya",
+    "word": "CAMBOYA",
+    "clue": "País cuya capital es Nom Pen.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "camboyano",
+    "word": "CAMBOYANO",
+    "clue": "Gentilicio masculino de quien nació en Camboya.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "malasia",
+    "word": "MALASIA",
+    "clue": "País cuya capital es Kuala Lumpur.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "malasio",
+    "word": "MALASIO",
+    "clue": "Gentilicio masculino de quien nació en Malasia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "singapurense",
+    "word": "SINGAPURENSE",
+    "clue": "Gentilicio masculino de quien nació en Singapur.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "filipinas",
+    "word": "FILIPINAS",
+    "clue": "País cuya capital es Manila.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "manila",
+    "word": "MANILA",
+    "clue": "Capital de Filipinas.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "filipino",
+    "word": "FILIPINO",
+    "clue": "Gentilicio masculino de quien nació en Filipinas.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "maldivas",
+    "word": "MALDIVAS",
+    "clue": "País cuya capital es Malé.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "malé",
+    "word": "MALÉ",
+    "clue": "Capital de Maldivas.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "maldivo",
+    "word": "MALDIVO",
+    "clue": "Gentilicio masculino de quien nació en Maldivas.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "turquía",
+    "word": "TURQUÍA",
+    "clue": "País cuya capital es Ankara.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "ankara",
+    "word": "ANKARA",
+    "clue": "Capital de Turquía.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "turco",
+    "word": "TURCO",
+    "clue": "Gentilicio masculino de quien nació en Turquía.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "irán",
+    "word": "IRÁN",
+    "clue": "País cuya capital es Teherán.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "teherán",
+    "word": "TEHERÁN",
+    "clue": "Capital de Irán.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "iraní",
+    "word": "IRANÍ",
+    "clue": "Gentilicio masculino de quien nació en Irán.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "irak",
+    "word": "IRAK",
+    "clue": "País cuya capital es Bagdad.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "bagdad",
+    "word": "BAGDAD",
+    "clue": "Capital de Irak.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "iraquí",
+    "word": "IRAQUÍ",
+    "clue": "Gentilicio masculino de quien nació en Irak.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "siria",
+    "word": "SIRIA",
+    "clue": "País cuya capital es Damasco.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "damasco",
+    "word": "DAMASCO",
+    "clue": "Capital de Siria.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "sirio",
+    "word": "SIRIO",
+    "clue": "Gentilicio masculino de quien nació en Siria.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "líbano",
+    "word": "LÍBANO",
+    "clue": "País cuya capital es Beirut.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "beirut",
+    "word": "BEIRUT",
+    "clue": "Capital de Líbano.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "libanés",
+    "word": "LIBANÉS",
+    "clue": "Gentilicio masculino de quien nació en Líbano.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "jordania",
+    "word": "JORDANIA",
+    "clue": "País cuya capital es Amán.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "amán",
+    "word": "AMÁN",
+    "clue": "Capital de Jordania.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "jordano",
+    "word": "JORDANO",
+    "clue": "Gentilicio masculino de quien nació en Jordania.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "riad",
+    "word": "RIAD",
+    "clue": "Capital de Arabia Saudí.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "catar",
+    "word": "CATAR",
+    "clue": "País cuya capital es Doha.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "doha",
+    "word": "DOHA",
+    "clue": "Capital de Catar.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "catarí",
+    "word": "CATARÍ",
+    "clue": "Gentilicio masculino de quien nació en Catar.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "omán",
+    "word": "OMÁN",
+    "clue": "País cuya capital es Mascate.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "mascate",
+    "word": "MASCATE",
+    "clue": "Capital de Omán.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "omaní",
+    "word": "OMANÍ",
+    "clue": "Gentilicio masculino de quien nació en Omán.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "kuwaití",
+    "word": "KUWAITÍ",
+    "clue": "Gentilicio masculino de quien nació en Kuwait.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "emiratí",
+    "word": "EMIRATÍ",
+    "clue": "Gentilicio masculino de quien nació en Emiratos Árabes Unidos.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "georgia",
+    "word": "GEORGIA",
+    "clue": "País cuya capital es Tiflis.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "tiflis",
+    "word": "TIFLIS",
+    "clue": "Capital de Georgia.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "georgiano",
+    "word": "GEORGIANO",
+    "clue": "Gentilicio masculino de quien nació en Georgia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "armenia",
+    "word": "ARMENIA",
+    "clue": "País cuya capital es Ereván.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "ereván",
+    "word": "EREVÁN",
+    "clue": "Capital de Armenia.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "armenio",
+    "word": "ARMENIO",
+    "clue": "Gentilicio masculino de quien nació en Armenia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "azerbaiyán",
+    "word": "AZERBAIYÁN",
+    "clue": "País cuya capital es Bakú.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "bakú",
+    "word": "BAKÚ",
+    "clue": "Capital de Azerbaiyán.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "azerbaiyano",
+    "word": "AZERBAIYANO",
+    "clue": "Gentilicio masculino de quien nació en Azerbaiyán.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "kazajistán",
+    "word": "KAZAJISTÁN",
+    "clue": "País cuya capital es Astaná.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "astaná",
+    "word": "ASTANÁ",
+    "clue": "Capital de Kazajistán.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "kazajo",
+    "word": "KAZAJO",
+    "clue": "Gentilicio masculino de quien nació en Kazajistán.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "uzbekistán",
+    "word": "UZBEKISTÁN",
+    "clue": "País cuya capital es Taskent.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "taskent",
+    "word": "TASKENT",
+    "clue": "Capital de Uzbekistán.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "uzbeko",
+    "word": "UZBEKO",
+    "clue": "Gentilicio masculino de quien nació en Uzbekistán.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "kirguistán",
+    "word": "KIRGUISTÁN",
+    "clue": "País cuya capital es Biskek.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "biskek",
+    "word": "BISKEK",
+    "clue": "Capital de Kirguistán.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "kirguís",
+    "word": "KIRGUÍS",
+    "clue": "Gentilicio masculino de quien nació en Kirguistán.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "tayikistán",
+    "word": "TAYIKISTÁN",
+    "clue": "País cuya capital es Dusambé.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "dusambé",
+    "word": "DUSAMBÉ",
+    "clue": "Capital de Tayikistán.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "tayiko",
+    "word": "TAYIKO",
+    "clue": "Gentilicio masculino de quien nació en Tayikistán.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "turkmenistán",
+    "word": "TURKMENISTÁN",
+    "clue": "País cuya capital es Asjabad.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "asjabad",
+    "word": "ASJABAD",
+    "clue": "Capital de Turkmenistán.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "turcomano",
+    "word": "TURCOMANO",
+    "clue": "Gentilicio masculino de quien nació en Turkmenistán.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "marruecos",
+    "word": "MARRUECOS",
+    "clue": "País cuya capital es Rabat.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "rabat",
+    "word": "RABAT",
+    "clue": "Capital de Marruecos.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "marroquí",
+    "word": "MARROQUÍ",
+    "clue": "Gentilicio masculino de quien nació en Marruecos.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "argelia",
+    "word": "ARGELIA",
+    "clue": "País cuya capital es Argel.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "argelino",
+    "word": "ARGELINO",
+    "clue": "Gentilicio masculino de quien nació en Argelia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "tunecino",
+    "word": "TUNECINO",
+    "clue": "Gentilicio masculino de quien nació en Túnez.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "libia",
+    "word": "LIBIA",
+    "clue": "País cuya capital es Trípoli.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "trípoli",
+    "word": "TRÍPOLI",
+    "clue": "Capital de Libia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "libio",
+    "word": "LIBIO",
+    "clue": "Gentilicio masculino de quien nació en Libia.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "egipto",
+    "word": "EGIPTO",
+    "clue": "País cuya capital es El Cairo.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "egipcio",
+    "word": "EGIPCIO",
+    "clue": "Gentilicio masculino de quien nació en Egipto.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "mauritania",
+    "word": "MAURITANIA",
+    "clue": "País cuya capital es Nuakchot.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "nuakchot",
+    "word": "NUAKCHOT",
+    "clue": "Capital de Mauritania.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "mauritano",
+    "word": "MAURITANO",
+    "clue": "Gentilicio masculino de quien nació en Mauritania.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "senegal",
+    "word": "SENEGAL",
+    "clue": "País cuya capital es Dakar.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "dakar",
+    "word": "DAKAR",
+    "clue": "Capital de Senegal.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "senegalés",
+    "word": "SENEGALÉS",
+    "clue": "Gentilicio masculino de quien nació en Senegal.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "gambia",
+    "word": "GAMBIA",
+    "clue": "País cuya capital es Banjul.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "banjul",
+    "word": "BANJUL",
+    "clue": "Capital de Gambia.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "gambiano",
+    "word": "GAMBIANO",
+    "clue": "Gentilicio masculino de quien nació en Gambia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "guinea",
+    "word": "GUINEA",
+    "clue": "País cuya capital es Conakri.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "conakri",
+    "word": "CONAKRI",
+    "clue": "Capital de Guinea.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "guineano",
+    "word": "GUINEANO",
+    "clue": "Gentilicio masculino de quien nació en Guinea.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "liberia",
+    "word": "LIBERIA",
+    "clue": "País cuya capital es Monrovia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "monrovia",
+    "word": "MONROVIA",
+    "clue": "Capital de Liberia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "liberiano",
+    "word": "LIBERIANO",
+    "clue": "Gentilicio masculino de quien nació en Liberia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "freetown",
+    "word": "FREETOWN",
+    "clue": "Capital de Sierra Leona.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "sierraleonés",
+    "word": "SIERRALEONÉS",
+    "clue": "Gentilicio masculino de quien nació en Sierra Leona.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "ghana",
+    "word": "GHANA",
+    "clue": "País cuya capital es Acra.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "acra",
+    "word": "ACRA",
+    "clue": "Capital de Ghana.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "ghanés",
+    "word": "GHANÉS",
+    "clue": "Gentilicio masculino de quien nació en Ghana.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "togo",
+    "word": "TOGO",
+    "clue": "País cuya capital es Lomé.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "lomé",
+    "word": "LOMÉ",
+    "clue": "Capital de Togo.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "togolés",
+    "word": "TOGOLÉS",
+    "clue": "Gentilicio masculino de quien nació en Togo.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "nigeria",
+    "word": "NIGERIA",
+    "clue": "País cuya capital es Abuya.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "abuya",
+    "word": "ABUYA",
+    "clue": "Capital de Nigeria.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "nigeriano",
+    "word": "NIGERIANO",
+    "clue": "Gentilicio masculino de quien nació en Nigeria.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "níger",
+    "word": "NÍGER",
+    "clue": "País cuya capital es Niamey.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "niamey",
+    "word": "NIAMEY",
+    "clue": "Capital de Níger.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "nigerino",
+    "word": "NIGERINO",
+    "clue": "Gentilicio masculino de quien nació en Níger.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "malí",
+    "word": "MALÍ",
+    "clue": "País cuya capital es Bamako.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "bamako",
+    "word": "BAMAKO",
+    "clue": "Capital de Malí.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "maliense",
+    "word": "MALIENSE",
+    "clue": "Gentilicio masculino de quien nació en Malí.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "chad",
+    "word": "CHAD",
+    "clue": "País cuya capital es Yamena.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "yamena",
+    "word": "YAMENA",
+    "clue": "Capital de Chad.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "chadiano",
+    "word": "CHADIANO",
+    "clue": "Gentilicio masculino de quien nació en Chad.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "camerún",
+    "word": "CAMERÚN",
+    "clue": "País cuya capital es Yaundé.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "yaundé",
+    "word": "YAUNDÉ",
+    "clue": "Capital de Camerún.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "camerunés",
+    "word": "CAMERUNÉS",
+    "clue": "Gentilicio masculino de quien nació en Camerún.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "gabón",
+    "word": "GABÓN",
+    "clue": "País cuya capital es Libreville.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "libreville",
+    "word": "LIBREVILLE",
+    "clue": "Capital de Gabón.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "gabonés",
+    "word": "GABONÉS",
+    "clue": "Gentilicio masculino de quien nació en Gabón.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "angola",
+    "word": "ANGOLA",
+    "clue": "País cuya capital es Luanda.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "luanda",
+    "word": "LUANDA",
+    "clue": "Capital de Angola.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "angoleño",
+    "word": "ANGOLEÑO",
+    "clue": "Gentilicio masculino de quien nació en Angola.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "namibia",
+    "word": "NAMIBIA",
+    "clue": "País cuya capital es Windhoek.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "windhoek",
+    "word": "WINDHOEK",
+    "clue": "Capital de Namibia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "namibio",
+    "word": "NAMIBIO",
+    "clue": "Gentilicio masculino de quien nació en Namibia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "botsuana",
+    "word": "BOTSUANA",
+    "clue": "País cuya capital es Gaborone.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "gaborone",
+    "word": "GABORONE",
+    "clue": "Capital de Botsuana.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "botsuano",
+    "word": "BOTSUANO",
+    "clue": "Gentilicio masculino de quien nació en Botsuana.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "zambia",
+    "word": "ZAMBIA",
+    "clue": "País cuya capital es Lusaka.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "lusaka",
+    "word": "LUSAKA",
+    "clue": "Capital de Zambia.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "zambiano",
+    "word": "ZAMBIANO",
+    "clue": "Gentilicio masculino de quien nació en Zambia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "zimbabue",
+    "word": "ZIMBABUE",
+    "clue": "País cuya capital es Harare.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "harare",
+    "word": "HARARE",
+    "clue": "Capital de Zimbabue.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "zimbabuense",
+    "word": "ZIMBABUENSE",
+    "clue": "Gentilicio masculino de quien nació en Zimbabue.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "mozambique",
+    "word": "MOZAMBIQUE",
+    "clue": "País cuya capital es Maputo.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "maputo",
+    "word": "MAPUTO",
+    "clue": "Capital de Mozambique.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "mozambiqueño",
+    "word": "MOZAMBIQUEÑO",
+    "clue": "Gentilicio masculino de quien nació en Mozambique.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "madagascar",
+    "word": "MADAGASCAR",
+    "clue": "País cuya capital es Antananarivo.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "antananarivo",
+    "word": "ANTANANARIVO",
+    "clue": "Capital de Madagascar.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "malgache",
+    "word": "MALGACHE",
+    "clue": "Gentilicio masculino de quien nació en Madagascar.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "kenia",
+    "word": "KENIA",
+    "clue": "País cuya capital es Nairobi.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "nairobi",
+    "word": "NAIROBI",
+    "clue": "Capital de Kenia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "keniano",
+    "word": "KENIANO",
+    "clue": "Gentilicio masculino de quien nació en Kenia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "tanzania",
+    "word": "TANZANIA",
+    "clue": "País cuya capital es Dodoma.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "dodoma",
+    "word": "DODOMA",
+    "clue": "Capital de Tanzania.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "tanzano",
+    "word": "TANZANO",
+    "clue": "Gentilicio masculino de quien nació en Tanzania.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "uganda",
+    "word": "UGANDA",
+    "clue": "País cuya capital es Kampala.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "kampala",
+    "word": "KAMPALA",
+    "clue": "Capital de Uganda.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "ugandés",
+    "word": "UGANDÉS",
+    "clue": "Gentilicio masculino de quien nació en Uganda.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "ruanda",
+    "word": "RUANDA",
+    "clue": "País cuya capital es Kigali.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "kigali",
+    "word": "KIGALI",
+    "clue": "Capital de Ruanda.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "ruandés",
+    "word": "RUANDÉS",
+    "clue": "Gentilicio masculino de quien nació en Ruanda.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "etiopía",
+    "word": "ETIOPÍA",
+    "clue": "País cuya capital es Adís Abeba.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "etíope",
+    "word": "ETÍOPE",
+    "clue": "Gentilicio masculino de quien nació en Etiopía.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "eritrea",
+    "word": "ERITREA",
+    "clue": "País cuya capital es Asmara.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "asmara",
+    "word": "ASMARA",
+    "clue": "Capital de Eritrea.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "eritreo",
+    "word": "ERITREO",
+    "clue": "Gentilicio masculino de quien nació en Eritrea.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "somalia",
+    "word": "SOMALIA",
+    "clue": "País cuya capital es Mogadiscio.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "mogadiscio",
+    "word": "MOGADISCIO",
+    "clue": "Capital de Somalia.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "somalí",
+    "word": "SOMALÍ",
+    "clue": "Gentilicio masculino de quien nació en Somalia.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "sudán",
+    "word": "SUDÁN",
+    "clue": "País cuya capital es Jartum.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "jartum",
+    "word": "JARTUM",
+    "clue": "Capital de Sudán.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "sudanés",
+    "word": "SUDANÉS",
+    "clue": "Gentilicio masculino de quien nació en Sudán.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "yuba",
+    "word": "YUBA",
+    "clue": "Capital de Sudán del Sur.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "sursudanés",
+    "word": "SURSUDANÉS",
+    "clue": "Gentilicio masculino de quien nació en Sudán del Sur.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "praia",
+    "word": "PRAIA",
+    "clue": "Capital de Cabo Verde.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "caboverdiano",
+    "word": "CABOVERDIANO",
+    "clue": "Gentilicio masculino de quien nació en Cabo Verde.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "seychelles",
+    "word": "SEYCHELLES",
+    "clue": "País cuya capital es Victoria.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "victoria",
+    "word": "VICTORIA",
+    "clue": "Capital de Seychelles.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "seychellense",
+    "word": "SEYCHELLENSE",
+    "clue": "Gentilicio masculino de quien nació en Seychelles.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "australia",
+    "word": "AUSTRALIA",
+    "clue": "País cuya capital es Canberra.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "canberra",
+    "word": "CANBERRA",
+    "clue": "Capital de Australia.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "australiano",
+    "word": "AUSTRALIANO",
+    "clue": "Gentilicio masculino de quien nació en Australia.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "wellington",
+    "word": "WELLINGTON",
+    "clue": "Capital de Nueva Zelanda.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "neozelandés",
+    "word": "NEOZELANDÉS",
+    "clue": "Gentilicio masculino de quien nació en Nueva Zelanda.",
+    "category": "Geografía",
+    "difficulty": 3
+  },
+  {
+    "id": "fiyi",
+    "word": "FIYI",
+    "clue": "País cuya capital es Suva.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "suva",
+    "word": "SUVA",
+    "clue": "Capital de Fiyi.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "fiyiano",
+    "word": "FIYIANO",
+    "clue": "Gentilicio masculino de quien nació en Fiyi.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "samoa",
+    "word": "SAMOA",
+    "clue": "País cuya capital es Apia.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "apia",
+    "word": "APIA",
+    "clue": "Capital de Samoa.",
+    "category": "Geografía",
+    "difficulty": 1
+  },
+  {
+    "id": "samoano",
+    "word": "SAMOANO",
+    "clue": "Gentilicio masculino de quien nació en Samoa.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "vanuatu",
+    "word": "VANUATU",
+    "clue": "País cuya capital es Port Vila.",
+    "category": "Geografía",
+    "difficulty": 2
+  },
+  {
+    "id": "vanuatuense",
+    "word": "VANUATUENSE",
+    "clue": "Gentilicio masculino de quien nació en Vanuatu.",
+    "category": "Geografía",
+    "difficulty": 3
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "pincel",
+    "word": "PINCEL",
+    "clue": "Utensilio de mango y pelo para extender pintura.",
+    "category": "Arte",
+    "difficulty": 1
+  },
+  {
+    "id": "lienzo",
+    "word": "LIENZO",
+    "clue": "Tela tensada sobre un bastidor para pintar.",
+    "category": "Arte",
+    "difficulty": 1
+  },
+  {
+    "id": "paleta",
+    "word": "PALETA",
+    "clue": "Superficie donde un pintor mezcla colores.",
+    "category": "Arte",
+    "difficulty": 1
+  },
+  {
+    "id": "caballete",
+    "word": "CABALLETE",
+    "clue": "Soporte de patas que sostiene el cuadro mientras se pinta.",
+    "category": "Arte",
+    "difficulty": 2
+  },
+  {
+    "id": "acuarela",
+    "word": "ACUARELA",
+    "clue": "Pintura transparente cuyos pigmentos se diluyen en agua.",
+    "category": "Arte",
+    "difficulty": 2
+  },
+  {
+    "id": "óleo",
+    "word": "ÓLEO",
+    "clue": "Técnica pictórica que mezcla pigmentos con aceite.",
+    "category": "Arte",
+    "difficulty": 1
+  },
+  {
+    "id": "fresco",
+    "word": "FRESCO",
+    "clue": "Pintura aplicada sobre enlucido de cal aún húmedo.",
+    "category": "Arte",
+    "difficulty": 1
+  },
+  {
+    "id": "mural",
+    "word": "MURAL",
+    "clue": "Obra pictórica realizada sobre una pared.",
+    "category": "Arte",
+    "difficulty": 1
+  },
+  {
+    "id": "retrato",
+    "word": "RETRATO",
+    "clue": "Representación artística de una persona concreta.",
+    "category": "Arte",
+    "difficulty": 2
+  },
+  {
+    "id": "paisaje",
+    "word": "PAISAJE",
+    "clue": "Representación artística de una vista del campo o la ciudad.",
+    "category": "Arte",
+    "difficulty": 2
+  },
+  {
+    "id": "bodegón",
+    "word": "BODEGÓN",
+    "clue": "Pintura de objetos inanimados como frutas y vasijas.",
+    "category": "Arte",
+    "difficulty": 2
+  },
+  {
+    "id": "escultura",
+    "word": "ESCULTURA",
+    "clue": "Arte de crear formas tridimensionales tallando o modelando.",
+    "category": "Arte",
+    "difficulty": 2
+  },
+  {
+    "id": "busto",
+    "word": "BUSTO",
+    "clue": "Representación de la cabeza y la parte superior del torso.",
+    "category": "Arte",
+    "difficulty": 1
+  },
+  {
+    "id": "mosaico",
+    "word": "MOSAICO",
+    "clue": "Imagen compuesta con pequeñas piezas llamadas teselas.",
+    "category": "Arte",
+    "difficulty": 2
+  },
+  {
+    "id": "cerámica",
+    "word": "CERÁMICA",
+    "clue": "Arte de modelar arcilla y endurecerla al fuego.",
+    "category": "Arte",
+    "difficulty": 2
+  },
+  {
+    "id": "museo",
+    "word": "MUSEO",
+    "clue": "Institución que conserva y expone colecciones al público.",
+    "category": "Arte",
+    "difficulty": 1
+  },
+  {
+    "id": "galería",
+    "word": "GALERÍA",
+    "clue": "Sala dedicada a exhibir y vender obras de arte.",
+    "category": "Arte",
+    "difficulty": 2
+  },
+  {
+    "id": "teatro",
+    "word": "TEATRO",
+    "clue": "Arte de representar historias en vivo ante un público.",
+    "category": "Arte",
+    "difficulty": 1
+  },
+  {
+    "id": "escenario",
+    "word": "ESCENARIO",
+    "clue": "Espacio donde actúan los intérpretes ante el público.",
+    "category": "Arte",
+    "difficulty": 2
+  },
+  {
+    "id": "telón",
+    "word": "TELÓN",
+    "clue": "Gran cortina que se abre al comenzar una función.",
+    "category": "Arte",
+    "difficulty": 1
+  },
+  {
+    "id": "actor",
+    "word": "ACTOR",
+    "clue": "Intérprete masculino de un personaje en escena.",
+    "category": "Arte",
+    "difficulty": 1
+  },
+  {
+    "id": "guion",
+    "word": "GUION",
+    "clue": "Texto con diálogos e indicaciones para rodar una película.",
+    "category": "Arte",
+    "difficulty": 1
+  },
+  {
+    "id": "cine",
+    "word": "CINE",
+    "clue": "Arte de contar historias mediante imágenes en movimiento.",
+    "category": "Arte",
+    "difficulty": 1
+  },
+  {
+    "id": "director",
+    "word": "DIRECTOR",
+    "clue": "Persona que guía la interpretación y el rodaje de una película.",
+    "category": "Arte",
+    "difficulty": 2
+  },
+  {
+    "id": "poema",
+    "word": "POEMA",
+    "clue": "Obra literaria escrita habitualmente en versos.",
+    "category": "Arte",
+    "difficulty": 1
+  },
+  {
+    "id": "verso",
+    "word": "VERSO",
+    "clue": "Cada línea de una composición poética.",
+    "category": "Arte",
+    "difficulty": 1
+  },
+  {
+    "id": "estrofa",
+    "word": "ESTROFA",
+    "clue": "Grupo de versos que forma una unidad.",
+    "category": "Arte",
+    "difficulty": 2
+  },
+  {
+    "id": "rima",
+    "word": "RIMA",
+    "clue": "Coincidencia de sonidos al final de varios versos.",
+    "category": "Arte",
+    "difficulty": 1
+  },
+  {
+    "id": "soneto",
+    "word": "SONETO",
+    "clue": "Composición de dos cuartetos y dos tercetos en su forma clásica.",
+    "category": "Arte",
+    "difficulty": 1
+  },
+  {
+    "id": "novela",
+    "word": "NOVELA",
+    "clue": "Narración literaria extensa en prosa.",
+    "category": "Arte",
+    "difficulty": 1
+  },
+  {
+    "id": "fábula",
+    "word": "FÁBULA",
+    "clue": "Relato breve con moraleja y a menudo animales que hablan.",
+    "category": "Arte",
+    "difficulty": 1
+  },
+  {
+    "id": "metáfora",
+    "word": "METÁFORA",
+    "clue": "Recurso que identifica una realidad con otra por semejanza.",
+    "category": "Arte",
+    "difficulty": 2
+  },
+  {
+    "id": "orquesta",
+    "word": "ORQUESTA",
+    "clue": "Conjunto instrumental que suele reunir cuerda, viento y percusión.",
+    "category": "Arte",
+    "difficulty": 2
+  },
+  {
+    "id": "coro",
+    "word": "CORO",
+    "clue": "Grupo de voces que cantan juntas.",
+    "category": "Arte",
+    "difficulty": 1
+  },
+  {
+    "id": "ópera",
+    "word": "ÓPERA",
+    "clue": "Obra teatral cantada con acompañamiento instrumental.",
+    "category": "Arte",
+    "difficulty": 1
+  },
+  {
+    "id": "ballet",
+    "word": "BALLET",
+    "clue": "Danza clásica que puede ejecutarse sobre las puntas de los pies.",
+    "category": "Arte",
+    "difficulty": 1
+  },
+  {
+    "id": "piano",
+    "word": "PIANO",
+    "clue": "Instrumento de teclado con macillos que golpean cuerdas.",
+    "category": "Arte",
+    "difficulty": 1
+  },
+  {
+    "id": "guitarra",
+    "word": "GUITARRA",
+    "clue": "Instrumento de seis cuerdas típico del flamenco.",
+    "category": "Arte",
+    "difficulty": 2
+  },
+  {
+    "id": "violín",
+    "word": "VIOLÍN",
+    "clue": "Instrumento agudo de cuatro cuerdas que se toca con arco bajo la barbilla.",
+    "category": "Arte",
+    "difficulty": 1
+  },
+  {
+    "id": "flauta",
+    "word": "FLAUTA",
+    "clue": "Instrumento de viento que suena al soplar contra un borde.",
+    "category": "Arte",
+    "difficulty": 1
+  },
+  {
+    "id": "trompeta",
+    "word": "TROMPETA",
+    "clue": "Instrumento de viento metal agudo con tres pistones en su forma habitual.",
+    "category": "Arte",
+    "difficulty": 2
+  },
+  {
+    "id": "tambor",
+    "word": "TAMBOR",
+    "clue": "Instrumento de percusión con una membrana tensada.",
+    "category": "Arte",
+    "difficulty": 1
+  },
+  {
+    "id": "arpa",
+    "word": "ARPA",
+    "clue": "Instrumento triangular con cuerdas de distinta longitud que se pulsan con los dedos.",
+    "category": "Arte",
+    "difficulty": 1
+  },
+  {
+    "id": "partitura",
+    "word": "PARTITURA",
+    "clue": "Documento en el que se escribe una obra musical con signos.",
+    "category": "Arte",
+    "difficulty": 2
+  },
+  {
+    "id": "pentagrama",
+    "word": "PENTAGRAMA",
+    "clue": "Conjunto de cinco líneas donde se escriben notas musicales.",
+    "category": "Arte",
+    "difficulty": 3
+  }
+]

@@ -1,0 +1,55 @@
+@import '@fontsource/fredoka/latin-700.css';
+@import '@fontsource/nunito/latin-800.css';
+@import '@fontsource/nunito/latin-900.css';
+* {
+  box-sizing: border-box;
+}
+body {
+  background: #071653;
+  color: white;
+  font:
+    800 18px Nunito,
+    sans-serif;
+}
+button {
+  color: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font: inherit;
+  padding: 0;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    transform 0.15s,
+    filter 0.15s;
+}
+button:disabled {
+  cursor: auto;
+}
+button:focus-visible {
+  outline: 4px solid #ffeb68;
+  outline-offset: 3px;
+}
+@media (hover: hover) {
+  button:enabled:hover {
+    filter: brightness(1.13);
+    transform: translateY(-2px);
+  }
+}
+button:enabled:active {
+  transform: translateY(3px) scale(0.98);
+}
+svg {
+  stroke-width: 2.7;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}

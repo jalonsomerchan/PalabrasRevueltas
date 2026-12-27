@@ -1,0 +1,828 @@
+[
+  {
+    "id": "hidrógeno",
+    "word": "HIDRÓGENO",
+    "clue": "Elemento químico de símbolo H y número atómico 1.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "helio",
+    "word": "HELIO",
+    "clue": "Elemento químico de símbolo He y número atómico 2.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "litio",
+    "word": "LITIO",
+    "clue": "Elemento químico de símbolo Li y número atómico 3.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "berilio",
+    "word": "BERILIO",
+    "clue": "Elemento químico de símbolo Be y número atómico 4.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "boro",
+    "word": "BORO",
+    "clue": "Elemento químico de símbolo B y número atómico 5.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "carbono",
+    "word": "CARBONO",
+    "clue": "Elemento químico de símbolo C y número atómico 6.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "nitrógeno",
+    "word": "NITRÓGENO",
+    "clue": "Elemento químico de símbolo N y número atómico 7.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "oxígeno",
+    "word": "OXÍGENO",
+    "clue": "Elemento químico de símbolo O y número atómico 8.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "flúor",
+    "word": "FLÚOR",
+    "clue": "Elemento químico de símbolo F y número atómico 9.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "neón",
+    "word": "NEÓN",
+    "clue": "Elemento químico de símbolo Ne y número atómico 10.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "sodio",
+    "word": "SODIO",
+    "clue": "Elemento químico de símbolo Na y número atómico 11.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "magnesio",
+    "word": "MAGNESIO",
+    "clue": "Elemento químico de símbolo Mg y número atómico 12.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "aluminio",
+    "word": "ALUMINIO",
+    "clue": "Elemento químico de símbolo Al y número atómico 13.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "silicio",
+    "word": "SILICIO",
+    "clue": "Elemento químico de símbolo Si y número atómico 14.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "fósforo",
+    "word": "FÓSFORO",
+    "clue": "Elemento químico de símbolo P y número atómico 15.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "azufre",
+    "word": "AZUFRE",
+    "clue": "Elemento químico de símbolo S y número atómico 16.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "cloro",
+    "word": "CLORO",
+    "clue": "Elemento químico de símbolo Cl y número atómico 17.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "argón",
+    "word": "ARGÓN",
+    "clue": "Elemento químico de símbolo Ar y número atómico 18.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "potasio",
+    "word": "POTASIO",
+    "clue": "Elemento químico de símbolo K y número atómico 19.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "calcio",
+    "word": "CALCIO",
+    "clue": "Elemento químico de símbolo Ca y número atómico 20.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "escandio",
+    "word": "ESCANDIO",
+    "clue": "Elemento químico de símbolo Sc y número atómico 21.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "titanio",
+    "word": "TITANIO",
+    "clue": "Elemento químico de símbolo Ti y número atómico 22.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "vanadio",
+    "word": "VANADIO",
+    "clue": "Elemento químico de símbolo V y número atómico 23.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "cromo",
+    "word": "CROMO",
+    "clue": "Elemento químico de símbolo Cr y número atómico 24.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "manganeso",
+    "word": "MANGANESO",
+    "clue": "Elemento químico de símbolo Mn y número atómico 25.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "hierro",
+    "word": "HIERRO",
+    "clue": "Elemento químico de símbolo Fe y número atómico 26.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "cobalto",
+    "word": "COBALTO",
+    "clue": "Elemento químico de símbolo Co y número atómico 27.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "níquel",
+    "word": "NÍQUEL",
+    "clue": "Elemento químico de símbolo Ni y número atómico 28.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "cobre",
+    "word": "COBRE",
+    "clue": "Elemento químico de símbolo Cu y número atómico 29.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "zinc",
+    "word": "ZINC",
+    "clue": "Elemento químico de símbolo Zn y número atómico 30.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "galio",
+    "word": "GALIO",
+    "clue": "Elemento químico de símbolo Ga y número atómico 31.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "germanio",
+    "word": "GERMANIO",
+    "clue": "Elemento químico de símbolo Ge y número atómico 32.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "arsénico",
+    "word": "ARSÉNICO",
+    "clue": "Elemento químico de símbolo As y número atómico 33.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "selenio",
+    "word": "SELENIO",
+    "clue": "Elemento químico de símbolo Se y número atómico 34.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "bromo",
+    "word": "BROMO",
+    "clue": "Elemento químico de símbolo Br y número atómico 35.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "criptón",
+    "word": "CRIPTÓN",
+    "clue": "Elemento químico de símbolo Kr y número atómico 36.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "rubidio",
+    "word": "RUBIDIO",
+    "clue": "Elemento químico de símbolo Rb y número atómico 37.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "estroncio",
+    "word": "ESTRONCIO",
+    "clue": "Elemento químico de símbolo Sr y número atómico 38.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "itrio",
+    "word": "ITRIO",
+    "clue": "Elemento químico de símbolo Y y número atómico 39.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "circonio",
+    "word": "CIRCONIO",
+    "clue": "Elemento químico de símbolo Zr y número atómico 40.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "niobio",
+    "word": "NIOBIO",
+    "clue": "Elemento químico de símbolo Nb y número atómico 41.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "molibdeno",
+    "word": "MOLIBDENO",
+    "clue": "Elemento químico de símbolo Mo y número atómico 42.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "tecnecio",
+    "word": "TECNECIO",
+    "clue": "Elemento químico de símbolo Tc y número atómico 43.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "rutenio",
+    "word": "RUTENIO",
+    "clue": "Elemento químico de símbolo Ru y número atómico 44.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "rodio",
+    "word": "RODIO",
+    "clue": "Elemento químico de símbolo Rh y número atómico 45.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "paladio",
+    "word": "PALADIO",
+    "clue": "Elemento químico de símbolo Pd y número atómico 46.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "plata",
+    "word": "PLATA",
+    "clue": "Elemento químico de símbolo Ag y número atómico 47.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "cadmio",
+    "word": "CADMIO",
+    "clue": "Elemento químico de símbolo Cd y número atómico 48.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "indio",
+    "word": "INDIO",
+    "clue": "Elemento químico de símbolo In y número atómico 49.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "estaño",
+    "word": "ESTAÑO",
+    "clue": "Elemento químico de símbolo Sn y número atómico 50.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "antimonio",
+    "word": "ANTIMONIO",
+    "clue": "Elemento químico de símbolo Sb y número atómico 51.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "telurio",
+    "word": "TELURIO",
+    "clue": "Elemento químico de símbolo Te y número atómico 52.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "yodo",
+    "word": "YODO",
+    "clue": "Elemento químico de símbolo I y número atómico 53.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "xenón",
+    "word": "XENÓN",
+    "clue": "Elemento químico de símbolo Xe y número atómico 54.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "cesio",
+    "word": "CESIO",
+    "clue": "Elemento químico de símbolo Cs y número atómico 55.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "bario",
+    "word": "BARIO",
+    "clue": "Elemento químico de símbolo Ba y número atómico 56.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "lantano",
+    "word": "LANTANO",
+    "clue": "Elemento químico de símbolo La y número atómico 57.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "cerio",
+    "word": "CERIO",
+    "clue": "Elemento químico de símbolo Ce y número atómico 58.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "praseodimio",
+    "word": "PRASEODIMIO",
+    "clue": "Elemento químico de símbolo Pr y número atómico 59.",
+    "category": "Ciencia",
+    "difficulty": 3
+  },
+  {
+    "id": "neodimio",
+    "word": "NEODIMIO",
+    "clue": "Elemento químico de símbolo Nd y número atómico 60.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "prometio",
+    "word": "PROMETIO",
+    "clue": "Elemento químico de símbolo Pm y número atómico 61.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "samario",
+    "word": "SAMARIO",
+    "clue": "Elemento químico de símbolo Sm y número atómico 62.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "europio",
+    "word": "EUROPIO",
+    "clue": "Elemento químico de símbolo Eu y número atómico 63.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "gadolinio",
+    "word": "GADOLINIO",
+    "clue": "Elemento químico de símbolo Gd y número atómico 64.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "terbio",
+    "word": "TERBIO",
+    "clue": "Elemento químico de símbolo Tb y número atómico 65.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "disprosio",
+    "word": "DISPROSIO",
+    "clue": "Elemento químico de símbolo Dy y número atómico 66.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "holmio",
+    "word": "HOLMIO",
+    "clue": "Elemento químico de símbolo Ho y número atómico 67.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "erbio",
+    "word": "ERBIO",
+    "clue": "Elemento químico de símbolo Er y número atómico 68.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "tulio",
+    "word": "TULIO",
+    "clue": "Elemento químico de símbolo Tm y número atómico 69.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "iterbio",
+    "word": "ITERBIO",
+    "clue": "Elemento químico de símbolo Yb y número atómico 70.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "lutecio",
+    "word": "LUTECIO",
+    "clue": "Elemento químico de símbolo Lu y número atómico 71.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "hafnio",
+    "word": "HAFNIO",
+    "clue": "Elemento químico de símbolo Hf y número atómico 72.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "tantalio",
+    "word": "TANTALIO",
+    "clue": "Elemento químico de símbolo Ta y número atómico 73.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "wolframio",
+    "word": "WOLFRAMIO",
+    "clue": "Elemento químico de símbolo W y número atómico 74.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "renio",
+    "word": "RENIO",
+    "clue": "Elemento químico de símbolo Re y número atómico 75.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "osmio",
+    "word": "OSMIO",
+    "clue": "Elemento químico de símbolo Os y número atómico 76.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "iridio",
+    "word": "IRIDIO",
+    "clue": "Elemento químico de símbolo Ir y número atómico 77.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "platino",
+    "word": "PLATINO",
+    "clue": "Elemento químico de símbolo Pt y número atómico 78.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "oro",
+    "word": "ORO",
+    "clue": "Elemento químico de símbolo Au y número atómico 79.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "mercurio",
+    "word": "MERCURIO",
+    "clue": "Elemento químico de símbolo Hg y número atómico 80.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "talio",
+    "word": "TALIO",
+    "clue": "Elemento químico de símbolo Tl y número atómico 81.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "plomo",
+    "word": "PLOMO",
+    "clue": "Elemento químico de símbolo Pb y número atómico 82.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "bismuto",
+    "word": "BISMUTO",
+    "clue": "Elemento químico de símbolo Bi y número atómico 83.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "polonio",
+    "word": "POLONIO",
+    "clue": "Elemento químico de símbolo Po y número atómico 84.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "astato",
+    "word": "ASTATO",
+    "clue": "Elemento químico de símbolo At y número atómico 85.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "radón",
+    "word": "RADÓN",
+    "clue": "Elemento químico de símbolo Rn y número atómico 86.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "francio",
+    "word": "FRANCIO",
+    "clue": "Elemento químico de símbolo Fr y número atómico 87.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "radio",
+    "word": "RADIO",
+    "clue": "Elemento químico de símbolo Ra y número atómico 88.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "actinio",
+    "word": "ACTINIO",
+    "clue": "Elemento químico de símbolo Ac y número atómico 89.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "torio",
+    "word": "TORIO",
+    "clue": "Elemento químico de símbolo Th y número atómico 90.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "protactinio",
+    "word": "PROTACTINIO",
+    "clue": "Elemento químico de símbolo Pa y número atómico 91.",
+    "category": "Ciencia",
+    "difficulty": 3
+  },
+  {
+    "id": "uranio",
+    "word": "URANIO",
+    "clue": "Elemento químico de símbolo U y número atómico 92.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "neptunio",
+    "word": "NEPTUNIO",
+    "clue": "Elemento químico de símbolo Np y número atómico 93.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "plutonio",
+    "word": "PLUTONIO",
+    "clue": "Elemento químico de símbolo Pu y número atómico 94.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "americio",
+    "word": "AMERICIO",
+    "clue": "Elemento químico de símbolo Am y número atómico 95.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "curio",
+    "word": "CURIO",
+    "clue": "Elemento químico de símbolo Cm y número atómico 96.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "berkelio",
+    "word": "BERKELIO",
+    "clue": "Elemento químico de símbolo Bk y número atómico 97.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "californio",
+    "word": "CALIFORNIO",
+    "clue": "Elemento químico de símbolo Cf y número atómico 98.",
+    "category": "Ciencia",
+    "difficulty": 3
+  },
+  {
+    "id": "einstenio",
+    "word": "EINSTENIO",
+    "clue": "Elemento químico de símbolo Es y número atómico 99.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "fermio",
+    "word": "FERMIO",
+    "clue": "Elemento químico de símbolo Fm y número atómico 100.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "mendelevio",
+    "word": "MENDELEVIO",
+    "clue": "Elemento químico de símbolo Md y número atómico 101.",
+    "category": "Ciencia",
+    "difficulty": 3
+  },
+  {
+    "id": "nobelio",
+    "word": "NOBELIO",
+    "clue": "Elemento químico de símbolo No y número atómico 102.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "lawrencio",
+    "word": "LAWRENCIO",
+    "clue": "Elemento químico de símbolo Lr y número atómico 103.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "rutherfordio",
+    "word": "RUTHERFORDIO",
+    "clue": "Elemento químico de símbolo Rf y número atómico 104.",
+    "category": "Ciencia",
+    "difficulty": 3
+  },
+  {
+    "id": "dubnio",
+    "word": "DUBNIO",
+    "clue": "Elemento químico de símbolo Db y número atómico 105.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "seaborgio",
+    "word": "SEABORGIO",
+    "clue": "Elemento químico de símbolo Sg y número atómico 106.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "bohrio",
+    "word": "BOHRIO",
+    "clue": "Elemento químico de símbolo Bh y número atómico 107.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "hasio",
+    "word": "HASIO",
+    "clue": "Elemento químico de símbolo Hs y número atómico 108.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "meitnerio",
+    "word": "MEITNERIO",
+    "clue": "Elemento químico de símbolo Mt y número atómico 109.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "darmstatio",
+    "word": "DARMSTATIO",
+    "clue": "Elemento químico de símbolo Ds y número atómico 110.",
+    "category": "Ciencia",
+    "difficulty": 3
+  },
+  {
+    "id": "roentgenio",
+    "word": "ROENTGENIO",
+    "clue": "Elemento químico de símbolo Rg y número atómico 111.",
+    "category": "Ciencia",
+    "difficulty": 3
+  },
+  {
+    "id": "copernicio",
+    "word": "COPERNICIO",
+    "clue": "Elemento químico de símbolo Cn y número atómico 112.",
+    "category": "Ciencia",
+    "difficulty": 3
+  },
+  {
+    "id": "nihonio",
+    "word": "NIHONIO",
+    "clue": "Elemento químico de símbolo Nh y número atómico 113.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "flerovio",
+    "word": "FLEROVIO",
+    "clue": "Elemento químico de símbolo Fl y número atómico 114.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "moscovio",
+    "word": "MOSCOVIO",
+    "clue": "Elemento químico de símbolo Mc y número atómico 115.",
+    "category": "Ciencia",
+    "difficulty": 2
+  },
+  {
+    "id": "livermorio",
+    "word": "LIVERMORIO",
+    "clue": "Elemento químico de símbolo Lv y número atómico 116.",
+    "category": "Ciencia",
+    "difficulty": 3
+  },
+  {
+    "id": "teneso",
+    "word": "TENESO",
+    "clue": "Elemento químico de símbolo Ts y número atómico 117.",
+    "category": "Ciencia",
+    "difficulty": 1
+  },
+  {
+    "id": "oganesón",
+    "word": "OGANESÓN",
+    "clue": "Elemento químico de símbolo Og y número atómico 118.",
+    "category": "Ciencia",
+    "difficulty": 2
+  }
+]

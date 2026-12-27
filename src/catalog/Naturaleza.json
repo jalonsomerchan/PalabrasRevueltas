@@ -1,0 +1,856 @@
+[
+  {
+    "id": "jirafa",
+    "word": "JIRAFA",
+    "clue": "Mamífero africano de cuello muy largo y piel manchada.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "elefante",
+    "word": "ELEFANTE",
+    "clue": "Mamífero terrestre de gran tamaño con trompa.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "cebra",
+    "word": "CEBRA",
+    "clue": "Équido africano de rayas blancas y negras.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "león",
+    "word": "LEÓN",
+    "clue": "Felino africano cuyo macho suele tener melena.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "tigre",
+    "word": "TIGRE",
+    "clue": "Gran felino asiático de pelaje anaranjado con rayas negras.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "leopardo",
+    "word": "LEOPARDO",
+    "clue": "Felino de rosetas oscuras que suele subir sus presas a los árboles.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "guepardo",
+    "word": "GUEPARDO",
+    "clue": "Felino que alcanza la mayor velocidad en tierra.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "rinoceronte",
+    "word": "RINOCERONTE",
+    "clue": "Gran herbívoro con uno o dos cuernos sobre el hocico.",
+    "category": "Naturaleza",
+    "difficulty": 3
+  },
+  {
+    "id": "hipopótamo",
+    "word": "HIPOPÓTAMO",
+    "clue": "Enorme mamífero africano que pasa el día en el agua.",
+    "category": "Naturaleza",
+    "difficulty": 3
+  },
+  {
+    "id": "gorila",
+    "word": "GORILA",
+    "clue": "El mayor de los primates vivos.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "chimpancé",
+    "word": "CHIMPANCÉ",
+    "clue": "Gran simio africano que usa ramitas para extraer termitas.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "orangután",
+    "word": "ORANGUTÁN",
+    "clue": "Gran simio de pelo rojizo de Sumatra y Borneo.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "canguro",
+    "word": "CANGURO",
+    "clue": "Marsupial que se desplaza a grandes saltos.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "koala",
+    "word": "KOALA",
+    "clue": "Marsupial arborícola que se alimenta de eucalipto.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "panda",
+    "word": "PANDA",
+    "clue": "Oso blanco y negro que come bambú.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "camello",
+    "word": "CAMELLO",
+    "clue": "Animal de carga asiático con dos jorobas.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "dromedario",
+    "word": "DROMEDARIO",
+    "clue": "Pariente del camello con una sola joroba.",
+    "category": "Naturaleza",
+    "difficulty": 3
+  },
+  {
+    "id": "caballo",
+    "word": "CABALLO",
+    "clue": "Animal que relincha y se monta con silla.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "burro",
+    "word": "BURRO",
+    "clue": "Animal de largas orejas que rebuzna.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "vaca",
+    "word": "VACA",
+    "clue": "Hembra del toro.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "oveja",
+    "word": "OVEJA",
+    "clue": "Animal que bala y se esquila para obtener lana.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "cabra",
+    "word": "CABRA",
+    "clue": "Rumiante de cuernos curvos cuya cría es el cabrito.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "cerdo",
+    "word": "CERDO",
+    "clue": "Animal de granja que gruñe y tiene hocico en forma de disco.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "conejo",
+    "word": "CONEJO",
+    "clue": "Mamífero de largas orejas que vive en madrigueras.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "ardilla",
+    "word": "ARDILLA",
+    "clue": "Roedor de cola tupida que almacena nueces.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "castor",
+    "word": "CASTOR",
+    "clue": "Roedor que construye presas con ramas.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "erizo",
+    "word": "ERIZO",
+    "clue": "Pequeño mamífero que se enrolla y muestra sus púas.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "topo",
+    "word": "TOPO",
+    "clue": "Mamífero excavador de vista muy reducida.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "murciélago",
+    "word": "MURCIÉLAGO",
+    "clue": "Único tipo de mamífero capaz de volar activamente.",
+    "category": "Naturaleza",
+    "difficulty": 3
+  },
+  {
+    "id": "lobo",
+    "word": "LOBO",
+    "clue": "Cánido salvaje que aúlla en manada.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "zorro",
+    "word": "ZORRO",
+    "clue": "Cánido de hocico fino y cola espesa con punta a menudo blanca.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "perro",
+    "word": "PERRO",
+    "clue": "Animal doméstico que ladra.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "gato",
+    "word": "GATO",
+    "clue": "Felino doméstico que maúlla.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "ballena",
+    "word": "BALLENA",
+    "clue": "Gran cetáceo que expulsa aire por un espiráculo.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "delfín",
+    "word": "DELFÍN",
+    "clue": "Cetáceo de hocico alargado que se orienta mediante ecos.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "orca",
+    "word": "ORCA",
+    "clue": "Cetáceo blanco y negro con gran aleta dorsal.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "foca",
+    "word": "FOCA",
+    "clue": "Mamífero marino sin orejas externas que descansa sobre el hielo.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "morsa",
+    "word": "MORSA",
+    "clue": "Mamífero marino de largos colmillos y bigotes.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "tiburón",
+    "word": "TIBURÓN",
+    "clue": "Pez cartilaginoso de varias filas de dientes renovables.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "pulpo",
+    "word": "PULPO",
+    "clue": "Molusco de ocho brazos con ventosas.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "calamar",
+    "word": "CALAMAR",
+    "clue": "Molusco con ocho brazos y dos tentáculos largos que expulsa tinta.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "medusa",
+    "word": "MEDUSA",
+    "clue": "Animal gelatinoso con forma de sombrilla y tentáculos urticantes.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "cangrejo",
+    "word": "CANGREJO",
+    "clue": "Crustáceo con pinzas que suele caminar de lado.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "caracol",
+    "word": "CARACOL",
+    "clue": "Molusco que lleva una concha en espiral sobre el dorso.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "babosa",
+    "word": "BABOSA",
+    "clue": "Molusco terrestre parecido al caracol sin concha externa visible.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "tortuga",
+    "word": "TORTUGA",
+    "clue": "Reptil con caparazón que protege el tronco.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "cocodrilo",
+    "word": "COCODRILO",
+    "clue": "Gran reptil de mandíbula alargada que acecha en los ríos.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "camaleón",
+    "word": "CAMALEÓN",
+    "clue": "Reptil que mueve los ojos de forma independiente y cambia de color.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "serpiente",
+    "word": "SERPIENTE",
+    "clue": "Reptil sin patas que saca una lengua bífida.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "rana",
+    "word": "RANA",
+    "clue": "Anfibio saltador que croa en las charcas.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "renacuajo",
+    "word": "RENACUAJO",
+    "clue": "Larva acuática de la rana.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "pingüino",
+    "word": "PINGÜINO",
+    "clue": "Ave marina no voladora del hemisferio sur que nada con las alas.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "avestruz",
+    "word": "AVESTRUZ",
+    "clue": "La mayor ave viva, corredora y no voladora.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "colibrí",
+    "word": "COLIBRÍ",
+    "clue": "Ave diminuta que puede volar hacia atrás al libar néctar.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "águila",
+    "word": "ÁGUILA",
+    "clue": "Gran rapaz diurna de pico curvo y vista aguda.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "búho",
+    "word": "BÚHO",
+    "clue": "Rapaz nocturna con penachos que parecen orejas.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "buitre",
+    "word": "BUITRE",
+    "clue": "Gran ave planeadora que se alimenta de carroña.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "loro",
+    "word": "LORO",
+    "clue": "Ave de pico curvo capaz de imitar el habla.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "flamenco",
+    "word": "FLAMENCO",
+    "clue": "Ave rosada de patas largas y pico curvado hacia abajo.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "cisne",
+    "word": "CISNE",
+    "clue": "Ave acuática de cuello largo y arqueado.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "pavo",
+    "word": "PAVO",
+    "clue": "Ave cuyo macho hincha el pecho y abre la cola en abanico al gluglutear.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "gallo",
+    "word": "GALLO",
+    "clue": "Ave de corral que canta al amanecer.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "gallina",
+    "word": "GALLINA",
+    "clue": "Hembra del gallo.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "pollo",
+    "word": "POLLO",
+    "clue": "Cría de la gallina.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "abeja",
+    "word": "ABEJA",
+    "clue": "Insecto que produce miel y cera.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "hormiga",
+    "word": "HORMIGA",
+    "clue": "Insecto social que suele transportar comida en fila.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "mariposa",
+    "word": "MARIPOSA",
+    "clue": "Insecto de alas con escamas que antes fue oruga.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "libélula",
+    "word": "LIBÉLULA",
+    "clue": "Insecto de cuatro alas alargadas que vuela sobre estanques.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "mosquito",
+    "word": "MOSQUITO",
+    "clue": "Insecto zumbador cuya hembra suele picar para obtener sangre.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "grillo",
+    "word": "GRILLO",
+    "clue": "Insecto que canta al frotar sus alas.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "araña",
+    "word": "ARAÑA",
+    "clue": "Arácnido que fabrica seda y tiene ocho patas.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "escorpión",
+    "word": "ESCORPIÓN",
+    "clue": "Arácnido con pinzas y aguijón al final de la cola.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "luciérnaga",
+    "word": "LUCIÉRNAGA",
+    "clue": "Escarabajo que emite luz en la oscuridad.",
+    "category": "Naturaleza",
+    "difficulty": 3
+  },
+  {
+    "id": "raíz",
+    "word": "RAÍZ",
+    "clue": "Parte de la planta que la fija al suelo y absorbe agua.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "tallo",
+    "word": "TALLO",
+    "clue": "Eje vegetal que sostiene hojas y flores.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "pétalo",
+    "word": "PÉTALO",
+    "clue": "Cada una de las piezas de la corola.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "polen",
+    "word": "POLEN",
+    "clue": "Polvo que contiene las células reproductoras masculinas de las plantas con semilla.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "semilla",
+    "word": "SEMILLA",
+    "clue": "Estructura que contiene el embrión de una futura planta.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "espina",
+    "word": "ESPINA",
+    "clue": "Punta rígida y afilada de algunas plantas.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "cactus",
+    "word": "CACTUS",
+    "clue": "Planta suculenta americana que suele tener espinas.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "girasol",
+    "word": "GIRASOL",
+    "clue": "Planta de grandes flores amarillas que produce pipas.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "roble",
+    "word": "ROBLE",
+    "clue": "Árbol de madera dura que da bellotas y tiene hojas lobuladas.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "pino",
+    "word": "PINO",
+    "clue": "Conífera de hojas como agujas que produce piñones.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "olivo",
+    "word": "OLIVO",
+    "clue": "Árbol del que se cosechan aceitunas.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "vid",
+    "word": "VID",
+    "clue": "Planta trepadora que da uvas.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "palmera",
+    "word": "PALMERA",
+    "clue": "Árbol tropical de tronco generalmente sin ramas y grandes hojas en la copa.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "musgo",
+    "word": "MUSGO",
+    "clue": "Planta pequeña sin flores que forma tapices en zonas húmedas.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "helecho",
+    "word": "HELECHO",
+    "clue": "Planta de grandes frondes que se reproduce por esporas.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "hongo",
+    "word": "HONGO",
+    "clue": "Organismo del reino al que pertenecen las setas y levaduras.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "volcán",
+    "word": "VOLCÁN",
+    "clue": "Abertura de la corteza por la que pueden salir lava y gases.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "lava",
+    "word": "LAVA",
+    "clue": "Roca fundida que sale a la superficie.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "magma",
+    "word": "MAGMA",
+    "clue": "Roca fundida que permanece bajo la superficie terrestre.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "terremoto",
+    "word": "TERREMOTO",
+    "clue": "Sacudida del terreno por liberación súbita de energía.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "tsunami",
+    "word": "TSUNAMI",
+    "clue": "Serie de grandes olas causada por un desplazamiento brusco del agua.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "huracán",
+    "word": "HURACÁN",
+    "clue": "Ciclón tropical muy intenso del Atlántico.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "tornado",
+    "word": "TORNADO",
+    "clue": "Columna de aire en rotación que conecta una nube con el suelo.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "rayo",
+    "word": "RAYO",
+    "clue": "Descarga eléctrica de una tormenta.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "trueno",
+    "word": "TRUENO",
+    "clue": "Sonido producido por una descarga eléctrica atmosférica.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "relámpago",
+    "word": "RELÁMPAGO",
+    "clue": "Resplandor de una descarga eléctrica en el cielo.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "arcoíris",
+    "word": "ARCOÍRIS",
+    "clue": "Arco de colores que aparece cuando la luz solar atraviesa gotas de agua.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "nieve",
+    "word": "NIEVE",
+    "clue": "Precipitación de cristales de hielo en copos.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "granizo",
+    "word": "GRANIZO",
+    "clue": "Precipitación de bolas de hielo.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "rocío",
+    "word": "ROCÍO",
+    "clue": "Gotas que se condensan sobre la hierba durante la noche.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "escarcha",
+    "word": "ESCARCHA",
+    "clue": "Cristales de hielo que se depositan sobre superficies frías.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "nube",
+    "word": "NUBE",
+    "clue": "Conjunto visible de gotitas o cristales suspendidos en la atmósfera.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "glaciar",
+    "word": "GLACIAR",
+    "clue": "Masa de hielo que fluye lentamente por su propio peso.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "isla",
+    "word": "ISLA",
+    "clue": "Tierra rodeada de agua por todas partes.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "península",
+    "word": "PENÍNSULA",
+    "clue": "Tierra rodeada de agua salvo por una franja que la une al continente.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "istmo",
+    "word": "ISTMO",
+    "clue": "Franja estrecha de tierra que une dos extensiones mayores.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "archipiélago",
+    "word": "ARCHIPIÉLAGO",
+    "clue": "Conjunto de islas próximas.",
+    "category": "Naturaleza",
+    "difficulty": 3
+  },
+  {
+    "id": "valle",
+    "word": "VALLE",
+    "clue": "Terreno bajo entre montañas.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "cordillera",
+    "word": "CORDILLERA",
+    "clue": "Cadena extensa de montañas.",
+    "category": "Naturaleza",
+    "difficulty": 3
+  },
+  {
+    "id": "desierto",
+    "word": "DESIERTO",
+    "clue": "Región de precipitaciones extremadamente escasas.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "oasis",
+    "word": "OASIS",
+    "clue": "Lugar con agua y vegetación en pleno desierto.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "duna",
+    "word": "DUNA",
+    "clue": "Montículo de arena modelado por el viento.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "acantilado",
+    "word": "ACANTILADO",
+    "clue": "Pared rocosa alta y abrupta junto al mar.",
+    "category": "Naturaleza",
+    "difficulty": 3
+  },
+  {
+    "id": "cascada",
+    "word": "CASCADA",
+    "clue": "Caída de agua por un desnivel del terreno.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "lago",
+    "word": "LAGO",
+    "clue": "Masa de agua permanente rodeada de tierra.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "río",
+    "word": "RÍO",
+    "clue": "Corriente natural de agua que sigue un cauce.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "afluente",
+    "word": "AFLUENTE",
+    "clue": "Corriente que desemboca en otro río.",
+    "category": "Naturaleza",
+    "difficulty": 2
+  },
+  {
+    "id": "delta",
+    "word": "DELTA",
+    "clue": "Depósito de sedimentos en una desembocadura con varios brazos.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  },
+  {
+    "id": "marea",
+    "word": "MAREA",
+    "clue": "Subida y bajada periódica del nivel del mar.",
+    "category": "Naturaleza",
+    "difficulty": 1
+  }
+]

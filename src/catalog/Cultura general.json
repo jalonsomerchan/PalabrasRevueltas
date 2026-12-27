@@ -1,0 +1,7394 @@
+[
+  {
+    "id": "calor",
+    "word": "CALOR",
+    "clue": "Energía que pasa de un cuerpo a otro por diferencia de temperatura.",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "robusto",
+    "word": "ROBUSTO",
+    "clue": "De constitución fuerte y vigorosa.",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "salado",
+    "word": "SALADO",
+    "clue": "De sabor parecido al del agua del mar.",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "húmedo",
+    "word": "HÚMEDO",
+    "clue": "Que contiene algo de agua sin estar empapado.",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "repleto",
+    "word": "REPLETO",
+    "clue": "Tan lleno que apenas queda espacio.",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "costoso",
+    "word": "COSTOSO",
+    "clue": "Que exige mucho dinero o esfuerzo.",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "auténtico",
+    "word": "AUTÉNTICO",
+    "clue": "Genuino, cuya procedencia es la que se afirma.",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "principio",
+    "word": "PRINCIPIO",
+    "clue": "Primer momento de un proceso.",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "progreso",
+    "word": "PROGRESO",
+    "clue": "Avance hacia una situación mejor.",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "levantar",
+    "word": "LEVANTAR",
+    "clue": "Poner de pie o elevar algo.",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "llamas",
+    "word": "LLAMAS",
+    "clue": "Lenguas luminosas que se elevan de una hoguera.",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "beber",
+    "word": "BEBER",
+    "clue": "Ingerir un líquido.",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "precioso",
+    "word": "PRECIOSO",
+    "clue": "De gran belleza o valor.",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "portal",
+    "word": "PORTAL",
+    "clue": "Entrada principal de un edificio.",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "velocidad",
+    "word": "VELOCIDAD",
+    "clue": "Distancia recorrida por unidad de tiempo en un movimiento uniforme.",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "tren",
+    "word": "TREN",
+    "clue": "Serie de vagones que circula por raíles.",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "ferrocarril",
+    "word": "FERROCARRIL",
+    "clue": "Sistema de transporte terrestre sobre raíles.",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "líquido",
+    "word": "LÍQUIDO",
+    "clue": "Estado de la materia que conserva el volumen pero adopta la forma del recipiente.",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "sólido",
+    "word": "SÓLIDO",
+    "clue": "Estado de la materia con forma y volumen definidos.",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "terrestre",
+    "word": "TERRESTRE",
+    "clue": "Que vive o se desplaza sobre tierra firme.",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "marítimo",
+    "word": "MARÍTIMO",
+    "clue": "Relativo al mar o a la navegación por él.",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "físico",
+    "word": "FÍSICO",
+    "clue": "Relativo al cuerpo humano frente a lo mental.",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "mental",
+    "word": "MENTAL",
+    "clue": "Relativo al pensamiento o a la actividad de la mente.",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "esposa",
+    "word": "ESPOSA",
+    "clue": "Mujer unida a otra persona por matrimonio.",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "cónyuge",
+    "word": "CÓNYUGE",
+    "clue": "Cada integrante de un matrimonio.",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "astro",
+    "word": "ASTRO",
+    "clue": "Cuerpo celeste, como un planeta o una estrella.",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "estrella",
+    "word": "ESTRELLA",
+    "clue": "Esfera de plasma que emite luz propia, como el Sol.",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "dedicar",
+    "word": "DEDICAR",
+    "clue": "Destinar tiempo o esfuerzo a una actividad.",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "alto",
+    "word": "ALTO",
+    "clue": "De sentido opuesto a «bajo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "bajo",
+    "word": "BAJO",
+    "clue": "De sentido opuesto a «alto».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "ancho",
+    "word": "ANCHO",
+    "clue": "De sentido opuesto a «estrecho».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "estrecho",
+    "word": "ESTRECHO",
+    "clue": "De sentido opuesto a «ancho».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "largo",
+    "word": "LARGO",
+    "clue": "De sentido opuesto a «corto».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "corto",
+    "word": "CORTO",
+    "clue": "De sentido opuesto a «largo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "grande",
+    "word": "GRANDE",
+    "clue": "De sentido opuesto a «pequeño».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "pequeño",
+    "word": "PEQUEÑO",
+    "clue": "De sentido opuesto a «grande».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "frío",
+    "word": "FRÍO",
+    "clue": "De sentido opuesto a «caliente».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "caliente",
+    "word": "CALIENTE",
+    "clue": "De sentido opuesto a «frío».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "claro",
+    "word": "CLARO",
+    "clue": "De sentido opuesto a «oscuro».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "oscuro",
+    "word": "OSCURO",
+    "clue": "De sentido opuesto a «claro».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "nuevo",
+    "word": "NUEVO",
+    "clue": "De sentido opuesto a «viejo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "viejo",
+    "word": "VIEJO",
+    "clue": "De sentido opuesto a «nuevo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "joven",
+    "word": "JOVEN",
+    "clue": "De sentido opuesto a «anciano».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "anciano",
+    "word": "ANCIANO",
+    "clue": "De sentido opuesto a «joven».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "rápido",
+    "word": "RÁPIDO",
+    "clue": "De sentido opuesto a «lento».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "lento",
+    "word": "LENTO",
+    "clue": "De sentido opuesto a «rápido».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "fuerte",
+    "word": "FUERTE",
+    "clue": "De sentido opuesto a «débil».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "débil",
+    "word": "DÉBIL",
+    "clue": "De sentido opuesto a «fuerte».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "duro",
+    "word": "DURO",
+    "clue": "De sentido opuesto a «blando».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "blando",
+    "word": "BLANDO",
+    "clue": "De sentido opuesto a «duro».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "dulce",
+    "word": "DULCE",
+    "clue": "De sentido opuesto a «amargo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "amargo",
+    "word": "AMARGO",
+    "clue": "De sentido opuesto a «dulce».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "limpio",
+    "word": "LIMPIO",
+    "clue": "De sentido opuesto a «sucio».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "sucio",
+    "word": "SUCIO",
+    "clue": "De sentido opuesto a «limpio».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "seco",
+    "word": "SECO",
+    "clue": "De sentido opuesto a «mojado».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "mojado",
+    "word": "MOJADO",
+    "clue": "De sentido opuesto a «seco».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "lleno",
+    "word": "LLENO",
+    "clue": "De sentido opuesto a «vacío».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "vacío",
+    "word": "VACÍO",
+    "clue": "De sentido opuesto a «lleno».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "abierto",
+    "word": "ABIERTO",
+    "clue": "De sentido opuesto a «cerrado».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "cerrado",
+    "word": "CERRADO",
+    "clue": "De sentido opuesto a «abierto».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "vivo",
+    "word": "VIVO",
+    "clue": "De sentido opuesto a «muerto».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "muerto",
+    "word": "MUERTO",
+    "clue": "De sentido opuesto a «vivo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "caro",
+    "word": "CARO",
+    "clue": "De sentido opuesto a «barato».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "barato",
+    "word": "BARATO",
+    "clue": "De sentido opuesto a «caro».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "rico",
+    "word": "RICO",
+    "clue": "De sentido opuesto a «pobre».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "pobre",
+    "word": "POBRE",
+    "clue": "De sentido opuesto a «rico».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "fácil",
+    "word": "FÁCIL",
+    "clue": "De sentido opuesto a «difícil».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "difícil",
+    "word": "DIFÍCIL",
+    "clue": "De sentido opuesto a «fácil».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "feliz",
+    "word": "FELIZ",
+    "clue": "De sentido opuesto a «triste».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "triste",
+    "word": "TRISTE",
+    "clue": "De sentido opuesto a «feliz».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "sano",
+    "word": "SANO",
+    "clue": "De sentido opuesto a «enfermo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "enfermo",
+    "word": "ENFERMO",
+    "clue": "De sentido opuesto a «sano».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "bueno",
+    "word": "BUENO",
+    "clue": "De sentido opuesto a «malo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "malo",
+    "word": "MALO",
+    "clue": "De sentido opuesto a «bueno».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "guapo",
+    "word": "GUAPO",
+    "clue": "De sentido opuesto a «feo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "feo",
+    "word": "FEO",
+    "clue": "De sentido opuesto a «guapo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "gordo",
+    "word": "GORDO",
+    "clue": "De sentido opuesto a «delgado».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "delgado",
+    "word": "DELGADO",
+    "clue": "De sentido opuesto a «gordo».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "pesado",
+    "word": "PESADO",
+    "clue": "De sentido opuesto a «ligero».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "ligero",
+    "word": "LIGERO",
+    "clue": "De sentido opuesto a «pesado».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "profundo",
+    "word": "PROFUNDO",
+    "clue": "De sentido opuesto a «superficial».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "superficial",
+    "word": "SUPERFICIAL",
+    "clue": "De sentido opuesto a «profundo».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "liso",
+    "word": "LISO",
+    "clue": "De sentido opuesto a «rugoso».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "rugoso",
+    "word": "RUGOSO",
+    "clue": "De sentido opuesto a «liso».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "recto",
+    "word": "RECTO",
+    "clue": "De sentido opuesto a «curvo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "curvo",
+    "word": "CURVO",
+    "clue": "De sentido opuesto a «recto».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "justo",
+    "word": "JUSTO",
+    "clue": "De sentido opuesto a «injusto».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "injusto",
+    "word": "INJUSTO",
+    "clue": "De sentido opuesto a «justo».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "valiente",
+    "word": "VALIENTE",
+    "clue": "De sentido opuesto a «cobarde».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "cobarde",
+    "word": "COBARDE",
+    "clue": "De sentido opuesto a «valiente».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "humilde",
+    "word": "HUMILDE",
+    "clue": "De sentido opuesto a «soberbio».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "soberbio",
+    "word": "SOBERBIO",
+    "clue": "De sentido opuesto a «humilde».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "generoso",
+    "word": "GENEROSO",
+    "clue": "De sentido opuesto a «tacaño».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "tacaño",
+    "word": "TACAÑO",
+    "clue": "De sentido opuesto a «generoso».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "sincero",
+    "word": "SINCERO",
+    "clue": "De sentido opuesto a «mentiroso».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "mentiroso",
+    "word": "MENTIROSO",
+    "clue": "De sentido opuesto a «sincero».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "amable",
+    "word": "AMABLE",
+    "clue": "De sentido opuesto a «grosero».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "grosero",
+    "word": "GROSERO",
+    "clue": "De sentido opuesto a «amable».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "listo",
+    "word": "LISTO",
+    "clue": "De sentido opuesto a «tonto».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "tonto",
+    "word": "TONTO",
+    "clue": "De sentido opuesto a «listo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "sabio",
+    "word": "SABIO",
+    "clue": "De sentido opuesto a «ignorante».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "ignorante",
+    "word": "IGNORANTE",
+    "clue": "De sentido opuesto a «sabio».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "alegre",
+    "word": "ALEGRE",
+    "clue": "De sentido opuesto a «apenado».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "apenado",
+    "word": "APENADO",
+    "clue": "De sentido opuesto a «alegre».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "tranquilo",
+    "word": "TRANQUILO",
+    "clue": "De sentido opuesto a «nervioso».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "nervioso",
+    "word": "NERVIOSO",
+    "clue": "De sentido opuesto a «tranquilo».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "trabajador",
+    "word": "TRABAJADOR",
+    "clue": "De sentido opuesto a «perezoso».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "perezoso",
+    "word": "PEREZOSO",
+    "clue": "De sentido opuesto a «trabajador».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "paciente",
+    "word": "PACIENTE",
+    "clue": "De sentido opuesto a «impaciente».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "impaciente",
+    "word": "IMPACIENTE",
+    "clue": "De sentido opuesto a «paciente».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "prudente",
+    "word": "PRUDENTE",
+    "clue": "De sentido opuesto a «imprudente».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "imprudente",
+    "word": "IMPRUDENTE",
+    "clue": "De sentido opuesto a «prudente».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "atento",
+    "word": "ATENTO",
+    "clue": "De sentido opuesto a «distraído».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "distraído",
+    "word": "DISTRAÍDO",
+    "clue": "De sentido opuesto a «atento».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "ordenado",
+    "word": "ORDENADO",
+    "clue": "De sentido opuesto a «desordenado».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "desordenado",
+    "word": "DESORDENADO",
+    "clue": "De sentido opuesto a «ordenado».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "puntual",
+    "word": "PUNTUAL",
+    "clue": "De sentido opuesto a «impuntual».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "impuntual",
+    "word": "IMPUNTUAL",
+    "clue": "De sentido opuesto a «puntual».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "optimista",
+    "word": "OPTIMISTA",
+    "clue": "De sentido opuesto a «pesimista».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "pesimista",
+    "word": "PESIMISTA",
+    "clue": "De sentido opuesto a «optimista».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "divertido",
+    "word": "DIVERTIDO",
+    "clue": "De sentido opuesto a «aburrido».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "aburrido",
+    "word": "ABURRIDO",
+    "clue": "De sentido opuesto a «divertido».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "útil",
+    "word": "ÚTIL",
+    "clue": "De sentido opuesto a «inservible».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "inservible",
+    "word": "INSERVIBLE",
+    "clue": "De sentido opuesto a «útil».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "falso",
+    "word": "FALSO",
+    "clue": "De sentido opuesto a «auténtico».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "verdadero",
+    "word": "VERDADERO",
+    "clue": "De sentido opuesto a «falso».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "posible",
+    "word": "POSIBLE",
+    "clue": "De sentido opuesto a «imposible».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "imposible",
+    "word": "IMPOSIBLE",
+    "clue": "De sentido opuesto a «posible».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "probable",
+    "word": "PROBABLE",
+    "clue": "De sentido opuesto a «improbable».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "improbable",
+    "word": "IMPROBABLE",
+    "clue": "De sentido opuesto a «probable».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "legal",
+    "word": "LEGAL",
+    "clue": "De sentido opuesto a «ilegal».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "ilegal",
+    "word": "ILEGAL",
+    "clue": "De sentido opuesto a «legal».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "normal",
+    "word": "NORMAL",
+    "clue": "De sentido opuesto a «anormal».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "anormal",
+    "word": "ANORMAL",
+    "clue": "De sentido opuesto a «normal».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "natural",
+    "word": "NATURAL",
+    "clue": "De sentido opuesto a «artificial».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "artificial",
+    "word": "ARTIFICIAL",
+    "clue": "De sentido opuesto a «natural».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "público",
+    "word": "PÚBLICO",
+    "clue": "De sentido opuesto a «privado».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "privado",
+    "word": "PRIVADO",
+    "clue": "De sentido opuesto a «público».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "común",
+    "word": "COMÚN",
+    "clue": "De sentido opuesto a «raro».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "raro",
+    "word": "RARO",
+    "clue": "De sentido opuesto a «común».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "simple",
+    "word": "SIMPLE",
+    "clue": "De sentido opuesto a «complejo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "complejo",
+    "word": "COMPLEJO",
+    "clue": "De sentido opuesto a «simple».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "correcto",
+    "word": "CORRECTO",
+    "clue": "De sentido opuesto a «incorrecto».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "incorrecto",
+    "word": "INCORRECTO",
+    "clue": "De sentido opuesto a «correcto».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "perfecto",
+    "word": "PERFECTO",
+    "clue": "De sentido opuesto a «imperfecto».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "imperfecto",
+    "word": "IMPERFECTO",
+    "clue": "De sentido opuesto a «perfecto».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "visible",
+    "word": "VISIBLE",
+    "clue": "De sentido opuesto a «invisible».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "invisible",
+    "word": "INVISIBLE",
+    "clue": "De sentido opuesto a «visible».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "igual",
+    "word": "IGUAL",
+    "clue": "De sentido opuesto a «diferente».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "diferente",
+    "word": "DIFERENTE",
+    "clue": "De sentido opuesto a «igual».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "similar",
+    "word": "SIMILAR",
+    "clue": "De sentido opuesto a «distinto».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "distinto",
+    "word": "DISTINTO",
+    "clue": "De sentido opuesto a «similar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "idéntico",
+    "word": "IDÉNTICO",
+    "clue": "De sentido opuesto a «desigual».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "desigual",
+    "word": "DESIGUAL",
+    "clue": "De sentido opuesto a «idéntico».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "par",
+    "word": "PAR",
+    "clue": "De sentido opuesto a «impar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "impar",
+    "word": "IMPAR",
+    "clue": "De sentido opuesto a «par».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "positivo",
+    "word": "POSITIVO",
+    "clue": "De sentido opuesto a «negativo».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "negativo",
+    "word": "NEGATIVO",
+    "clue": "De sentido opuesto a «positivo».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "activo",
+    "word": "ACTIVO",
+    "clue": "De sentido opuesto a «pasivo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "pasivo",
+    "word": "PASIVO",
+    "clue": "De sentido opuesto a «activo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "presente",
+    "word": "PRESENTE",
+    "clue": "De sentido opuesto a «ausente».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "ausente",
+    "word": "AUSENTE",
+    "clue": "De sentido opuesto a «presente».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "cercano",
+    "word": "CERCANO",
+    "clue": "De sentido opuesto a «lejano».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "lejano",
+    "word": "LEJANO",
+    "clue": "De sentido opuesto a «cercano».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "interior",
+    "word": "INTERIOR",
+    "clue": "De sentido opuesto a «exterior».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "exterior",
+    "word": "EXTERIOR",
+    "clue": "De sentido opuesto a «interior».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "superior",
+    "word": "SUPERIOR",
+    "clue": "De sentido opuesto a «inferior».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "inferior",
+    "word": "INFERIOR",
+    "clue": "De sentido opuesto a «superior».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "mayor",
+    "word": "MAYOR",
+    "clue": "De sentido opuesto a «menor».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "menor",
+    "word": "MENOR",
+    "clue": "De sentido opuesto a «mayor».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "primero",
+    "word": "PRIMERO",
+    "clue": "De sentido opuesto a «último».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "último",
+    "word": "ÚLTIMO",
+    "clue": "De sentido opuesto a «primero».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "anterior",
+    "word": "ANTERIOR",
+    "clue": "De sentido opuesto a «posterior».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "posterior",
+    "word": "POSTERIOR",
+    "clue": "De sentido opuesto a «anterior».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "inicial",
+    "word": "INICIAL",
+    "clue": "De sentido opuesto a «final».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "final",
+    "word": "FINAL",
+    "clue": "De sentido opuesto a «inicial».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "máximo",
+    "word": "MÁXIMO",
+    "clue": "De sentido opuesto a «mínimo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "mínimo",
+    "word": "MÍNIMO",
+    "clue": "De sentido opuesto a «máximo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "abundante",
+    "word": "ABUNDANTE",
+    "clue": "De sentido opuesto a «escaso».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "escaso",
+    "word": "ESCASO",
+    "clue": "De sentido opuesto a «abundante».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "antiguo",
+    "word": "ANTIGUO",
+    "clue": "De sentido opuesto a «moderno».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "moderno",
+    "word": "MODERNO",
+    "clue": "De sentido opuesto a «antiguo».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "temprano",
+    "word": "TEMPRANO",
+    "clue": "De sentido opuesto a «tarde».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "tarde",
+    "word": "TARDE",
+    "clue": "De sentido opuesto a «temprano».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "siempre",
+    "word": "SIEMPRE",
+    "clue": "De sentido opuesto a «nunca».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "nunca",
+    "word": "NUNCA",
+    "clue": "De sentido opuesto a «siempre».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "mucho",
+    "word": "MUCHO",
+    "clue": "De sentido opuesto a «poco».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "poco",
+    "word": "POCO",
+    "clue": "De sentido opuesto a «mucho».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "todo",
+    "word": "TODO",
+    "clue": "De sentido opuesto a «nada».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "nada",
+    "word": "NADA",
+    "clue": "De sentido opuesto a «todo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "nadie",
+    "word": "NADIE",
+    "clue": "De sentido opuesto a «alguien».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "alguien",
+    "word": "ALGUIEN",
+    "clue": "De sentido opuesto a «nadie».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "dentro",
+    "word": "DENTRO",
+    "clue": "De sentido opuesto a «fuera».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "fuera",
+    "word": "FUERA",
+    "clue": "De sentido opuesto a «dentro».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "arriba",
+    "word": "ARRIBA",
+    "clue": "De sentido opuesto a «abajo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "abajo",
+    "word": "ABAJO",
+    "clue": "De sentido opuesto a «arriba».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "delante",
+    "word": "DELANTE",
+    "clue": "De sentido opuesto a «detrás».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "detrás",
+    "word": "DETRÁS",
+    "clue": "De sentido opuesto a «delante».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "antes",
+    "word": "ANTES",
+    "clue": "De sentido opuesto a «después».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "después",
+    "word": "DESPUÉS",
+    "clue": "De sentido opuesto a «antes».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "cerca",
+    "word": "CERCA",
+    "clue": "De sentido opuesto a «lejos».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "lejos",
+    "word": "LEJOS",
+    "clue": "De sentido opuesto a «cerca».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "mejor",
+    "word": "MEJOR",
+    "clue": "De sentido opuesto a «peor».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "peor",
+    "word": "PEOR",
+    "clue": "De sentido opuesto a «mejor».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "más",
+    "word": "MÁS",
+    "clue": "De sentido opuesto a «menos».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "menos",
+    "word": "MENOS",
+    "clue": "De sentido opuesto a «más».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "bien",
+    "word": "BIEN",
+    "clue": "De sentido opuesto a «mal».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "mal",
+    "word": "MAL",
+    "clue": "De sentido opuesto a «bien».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "juntos",
+    "word": "JUNTOS",
+    "clue": "De sentido opuesto a «separados».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "separados",
+    "word": "SEPARADOS",
+    "clue": "De sentido opuesto a «juntos».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "día",
+    "word": "DÍA",
+    "clue": "De sentido opuesto a «noche».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "noche",
+    "word": "NOCHE",
+    "clue": "De sentido opuesto a «día».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "luz",
+    "word": "LUZ",
+    "clue": "De sentido opuesto a «oscuridad».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "oscuridad",
+    "word": "OSCURIDAD",
+    "clue": "De sentido opuesto a «luz».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "amor",
+    "word": "AMOR",
+    "clue": "De sentido opuesto a «odio».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "odio",
+    "word": "ODIO",
+    "clue": "De sentido opuesto a «amor».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "paz",
+    "word": "PAZ",
+    "clue": "De sentido opuesto a «guerra».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "guerra",
+    "word": "GUERRA",
+    "clue": "De sentido opuesto a «paz».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "vida",
+    "word": "VIDA",
+    "clue": "De sentido opuesto a «muerte».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "muerte",
+    "word": "MUERTE",
+    "clue": "De sentido opuesto a «vida».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "alegría",
+    "word": "ALEGRÍA",
+    "clue": "De sentido opuesto a «tristeza».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "tristeza",
+    "word": "TRISTEZA",
+    "clue": "De sentido opuesto a «alegría».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "éxito",
+    "word": "ÉXITO",
+    "clue": "De sentido opuesto a «fracaso».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "fracaso",
+    "word": "FRACASO",
+    "clue": "De sentido opuesto a «éxito».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "derrota",
+    "word": "DERROTA",
+    "clue": "De sentido opuesto a «victoria».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "inicio",
+    "word": "INICIO",
+    "clue": "De sentido opuesto a «fin».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "fin",
+    "word": "FIN",
+    "clue": "De sentido opuesto a «inicio».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "entrada",
+    "word": "ENTRADA",
+    "clue": "De sentido opuesto a «salida».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "salida",
+    "word": "SALIDA",
+    "clue": "De sentido opuesto a «entrada».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "subida",
+    "word": "SUBIDA",
+    "clue": "De sentido opuesto a «bajada».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "bajada",
+    "word": "BAJADA",
+    "clue": "De sentido opuesto a «subida».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "comienzo",
+    "word": "COMIENZO",
+    "clue": "De sentido opuesto a «término».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "término",
+    "word": "TÉRMINO",
+    "clue": "De sentido opuesto a «comienzo».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "nacimiento",
+    "word": "NACIMIENTO",
+    "clue": "De sentido opuesto a «fallecimiento».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "fallecimiento",
+    "word": "FALLECIMIENTO",
+    "clue": "De sentido opuesto a «nacimiento».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "riqueza",
+    "word": "RIQUEZA",
+    "clue": "De sentido opuesto a «pobreza».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "pobreza",
+    "word": "POBREZA",
+    "clue": "De sentido opuesto a «riqueza».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "salud",
+    "word": "SALUD",
+    "clue": "De sentido opuesto a «enfermedad».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "enfermedad",
+    "word": "ENFERMEDAD",
+    "clue": "De sentido opuesto a «salud».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "fuerza",
+    "word": "FUERZA",
+    "clue": "De sentido opuesto a «debilidad».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "debilidad",
+    "word": "DEBILIDAD",
+    "clue": "De sentido opuesto a «fuerza».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "belleza",
+    "word": "BELLEZA",
+    "clue": "De sentido opuesto a «fealdad».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "fealdad",
+    "word": "FEALDAD",
+    "clue": "De sentido opuesto a «belleza».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "verdad",
+    "word": "VERDAD",
+    "clue": "De sentido opuesto a «mentira».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "mentira",
+    "word": "MENTIRA",
+    "clue": "De sentido opuesto a «verdad».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "orden",
+    "word": "ORDEN",
+    "clue": "De sentido opuesto a «caos».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "caos",
+    "word": "CAOS",
+    "clue": "De sentido opuesto a «orden».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "ruido",
+    "word": "RUIDO",
+    "clue": "De sentido opuesto a «silencio».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "silencio",
+    "word": "SILENCIO",
+    "clue": "De sentido opuesto a «ruido».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "verano",
+    "word": "VERANO",
+    "clue": "De sentido opuesto a «invierno».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "invierno",
+    "word": "INVIERNO",
+    "clue": "De sentido opuesto a «verano».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "norte",
+    "word": "NORTE",
+    "clue": "De sentido opuesto a «sur».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "sur",
+    "word": "SUR",
+    "clue": "De sentido opuesto a «norte».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "este",
+    "word": "ESTE",
+    "clue": "De sentido opuesto a «oeste».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "oeste",
+    "word": "OESTE",
+    "clue": "De sentido opuesto a «este».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "izquierda",
+    "word": "IZQUIERDA",
+    "clue": "De sentido opuesto a «derecha».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "derecha",
+    "word": "DERECHA",
+    "clue": "De sentido opuesto a «izquierda».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "ventaja",
+    "word": "VENTAJA",
+    "clue": "De sentido opuesto a «desventaja».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "desventaja",
+    "word": "DESVENTAJA",
+    "clue": "De sentido opuesto a «ventaja».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "premio",
+    "word": "PREMIO",
+    "clue": "De sentido opuesto a «castigo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "castigo",
+    "word": "CASTIGO",
+    "clue": "De sentido opuesto a «premio».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "ganancia",
+    "word": "GANANCIA",
+    "clue": "De sentido opuesto a «pérdida».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "pérdida",
+    "word": "PÉRDIDA",
+    "clue": "De sentido opuesto a «ganancia».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "oferta",
+    "word": "OFERTA",
+    "clue": "De sentido opuesto a «demanda».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "demanda",
+    "word": "DEMANDA",
+    "clue": "De sentido opuesto a «oferta».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "compra",
+    "word": "COMPRA",
+    "clue": "De sentido opuesto a «venta».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "venta",
+    "word": "VENTA",
+    "clue": "De sentido opuesto a «compra».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "ida",
+    "word": "IDA",
+    "clue": "De sentido opuesto a «vuelta».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "vuelta",
+    "word": "VUELTA",
+    "clue": "De sentido opuesto a «ida».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "pregunta",
+    "word": "PREGUNTA",
+    "clue": "De sentido opuesto a «respuesta».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "respuesta",
+    "word": "RESPUESTA",
+    "clue": "De sentido opuesto a «pregunta».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "unión",
+    "word": "UNIÓN",
+    "clue": "De sentido opuesto a «separación».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "separación",
+    "word": "SEPARACIÓN",
+    "clue": "De sentido opuesto a «unión».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "mayoría",
+    "word": "MAYORÍA",
+    "clue": "De sentido opuesto a «minoría».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "minoría",
+    "word": "MINORÍA",
+    "clue": "De sentido opuesto a «mayoría».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "amigo",
+    "word": "AMIGO",
+    "clue": "De sentido opuesto a «enemigo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "enemigo",
+    "word": "ENEMIGO",
+    "clue": "De sentido opuesto a «amigo».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "libertad",
+    "word": "LIBERTAD",
+    "clue": "De sentido opuesto a «cautiverio».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "cautiverio",
+    "word": "CAUTIVERIO",
+    "clue": "De sentido opuesto a «libertad».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "esperanza",
+    "word": "ESPERANZA",
+    "clue": "De sentido opuesto a «desesperación».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "desesperación",
+    "word": "DESESPERACIÓN",
+    "clue": "De sentido opuesto a «esperanza».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "confianza",
+    "word": "CONFIANZA",
+    "clue": "De sentido opuesto a «desconfianza».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "desconfianza",
+    "word": "DESCONFIANZA",
+    "clue": "De sentido opuesto a «confianza».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "valor",
+    "word": "VALOR",
+    "clue": "De sentido opuesto a «cobardía».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "cobardía",
+    "word": "COBARDÍA",
+    "clue": "De sentido opuesto a «valor».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "virtud",
+    "word": "VIRTUD",
+    "clue": "De sentido opuesto a «defecto».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "defecto",
+    "word": "DEFECTO",
+    "clue": "De sentido opuesto a «virtud».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "suerte",
+    "word": "SUERTE",
+    "clue": "De sentido opuesto a «desgracia».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "desgracia",
+    "word": "DESGRACIA",
+    "clue": "De sentido opuesto a «suerte».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "placer",
+    "word": "PLACER",
+    "clue": "De sentido opuesto a «dolor».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "dolor",
+    "word": "DOLOR",
+    "clue": "De sentido opuesto a «placer».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "risa",
+    "word": "RISA",
+    "clue": "De sentido opuesto a «llanto».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "llanto",
+    "word": "LLANTO",
+    "clue": "De sentido opuesto a «risa».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "calma",
+    "word": "CALMA",
+    "clue": "De sentido opuesto a «agitación».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "agitación",
+    "word": "AGITACIÓN",
+    "clue": "De sentido opuesto a «calma».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "bondad",
+    "word": "BONDAD",
+    "clue": "De sentido opuesto a «maldad».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "maldad",
+    "word": "MALDAD",
+    "clue": "De sentido opuesto a «bondad».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "inocencia",
+    "word": "INOCENCIA",
+    "clue": "De sentido opuesto a «culpabilidad».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "culpabilidad",
+    "word": "CULPABILIDAD",
+    "clue": "De sentido opuesto a «inocencia».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "acierto",
+    "word": "ACIERTO",
+    "clue": "De sentido opuesto a «error».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "error",
+    "word": "ERROR",
+    "clue": "De sentido opuesto a «acierto».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "abundancia",
+    "word": "ABUNDANCIA",
+    "clue": "De sentido opuesto a «escasez».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "escasez",
+    "word": "ESCASEZ",
+    "clue": "De sentido opuesto a «abundancia».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "presencia",
+    "word": "PRESENCIA",
+    "clue": "De sentido opuesto a «ausencia».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "ausencia",
+    "word": "AUSENCIA",
+    "clue": "De sentido opuesto a «presencia».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "defensa",
+    "word": "DEFENSA",
+    "clue": "De sentido opuesto a «ataque».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "ataque",
+    "word": "ATAQUE",
+    "clue": "De sentido opuesto a «defensa».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "avance",
+    "word": "AVANCE",
+    "clue": "De sentido opuesto a «retroceso».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "retroceso",
+    "word": "RETROCESO",
+    "clue": "De sentido opuesto a «avance».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "aprobación",
+    "word": "APROBACIÓN",
+    "clue": "De sentido opuesto a «rechazo».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "rechazo",
+    "word": "RECHAZO",
+    "clue": "De sentido opuesto a «aprobación».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "permiso",
+    "word": "PERMISO",
+    "clue": "De sentido opuesto a «prohibición».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "prohibición",
+    "word": "PROHIBICIÓN",
+    "clue": "De sentido opuesto a «permiso».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "acuerdo",
+    "word": "ACUERDO",
+    "clue": "De sentido opuesto a «desacuerdo».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "desacuerdo",
+    "word": "DESACUERDO",
+    "clue": "De sentido opuesto a «acuerdo».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "recuerdo",
+    "word": "RECUERDO",
+    "clue": "De sentido opuesto a «olvido».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "olvido",
+    "word": "OLVIDO",
+    "clue": "De sentido opuesto a «recuerdo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "construcción",
+    "word": "CONSTRUCCIÓN",
+    "clue": "De sentido opuesto a «destrucción».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "destrucción",
+    "word": "DESTRUCCIÓN",
+    "clue": "De sentido opuesto a «construcción».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "ahorro",
+    "word": "AHORRO",
+    "clue": "De sentido opuesto a «despilfarro».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "despilfarro",
+    "word": "DESPILFARRO",
+    "clue": "De sentido opuesto a «ahorro».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "igualdad",
+    "word": "IGUALDAD",
+    "clue": "De sentido opuesto a «desigualdad».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "desigualdad",
+    "word": "DESIGUALDAD",
+    "clue": "De sentido opuesto a «igualdad».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "amanecer",
+    "word": "AMANECER",
+    "clue": "De sentido opuesto a «anochecer».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "anochecer",
+    "word": "ANOCHECER",
+    "clue": "De sentido opuesto a «amanecer».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "ascenso",
+    "word": "ASCENSO",
+    "clue": "De sentido opuesto a «descenso».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "descenso",
+    "word": "DESCENSO",
+    "clue": "De sentido opuesto a «ascenso».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "apertura",
+    "word": "APERTURA",
+    "clue": "De sentido opuesto a «cierre».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "cierre",
+    "word": "CIERRE",
+    "clue": "De sentido opuesto a «apertura».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "abrir",
+    "word": "ABRIR",
+    "clue": "De sentido opuesto a «cerrar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "cerrar",
+    "word": "CERRAR",
+    "clue": "De sentido opuesto a «abrir».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "subir",
+    "word": "SUBIR",
+    "clue": "De sentido opuesto a «bajar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "bajar",
+    "word": "BAJAR",
+    "clue": "De sentido opuesto a «subir».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "entrar",
+    "word": "ENTRAR",
+    "clue": "De sentido opuesto a «salir».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "salir",
+    "word": "SALIR",
+    "clue": "De sentido opuesto a «entrar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "venir",
+    "word": "VENIR",
+    "clue": "De sentido opuesto a «ir».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "llegar",
+    "word": "LLEGAR",
+    "clue": "De sentido opuesto a «partir».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "partir",
+    "word": "PARTIR",
+    "clue": "De sentido opuesto a «llegar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "empezar",
+    "word": "EMPEZAR",
+    "clue": "De sentido opuesto a «terminar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "terminar",
+    "word": "TERMINAR",
+    "clue": "De sentido opuesto a «empezar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "nacer",
+    "word": "NACER",
+    "clue": "De sentido opuesto a «morir».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "morir",
+    "word": "MORIR",
+    "clue": "De sentido opuesto a «nacer».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "reír",
+    "word": "REÍR",
+    "clue": "De sentido opuesto a «llorar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "llorar",
+    "word": "LLORAR",
+    "clue": "De sentido opuesto a «reír».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "ganar",
+    "word": "GANAR",
+    "clue": "De sentido opuesto a «perder».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "perder",
+    "word": "PERDER",
+    "clue": "De sentido opuesto a «ganar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "dar",
+    "word": "DAR",
+    "clue": "De sentido opuesto a «recibir».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "recibir",
+    "word": "RECIBIR",
+    "clue": "De sentido opuesto a «dar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "comprar",
+    "word": "COMPRAR",
+    "clue": "De sentido opuesto a «vender».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "vender",
+    "word": "VENDER",
+    "clue": "De sentido opuesto a «comprar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "amar",
+    "word": "AMAR",
+    "clue": "De sentido opuesto a «odiar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "odiar",
+    "word": "ODIAR",
+    "clue": "De sentido opuesto a «amar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "encender",
+    "word": "ENCENDER",
+    "clue": "De sentido opuesto a «apagar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "apagar",
+    "word": "APAGAR",
+    "clue": "De sentido opuesto a «encender».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "llenar",
+    "word": "LLENAR",
+    "clue": "De sentido opuesto a «vaciar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "vaciar",
+    "word": "VACIAR",
+    "clue": "De sentido opuesto a «llenar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "poner",
+    "word": "PONER",
+    "clue": "De sentido opuesto a «quitar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "quitar",
+    "word": "QUITAR",
+    "clue": "De sentido opuesto a «poner».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "unir",
+    "word": "UNIR",
+    "clue": "De sentido opuesto a «separar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "separar",
+    "word": "SEPARAR",
+    "clue": "De sentido opuesto a «unir».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "construir",
+    "word": "CONSTRUIR",
+    "clue": "De sentido opuesto a «destruir».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "destruir",
+    "word": "DESTRUIR",
+    "clue": "De sentido opuesto a «construir».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "crear",
+    "word": "CREAR",
+    "clue": "De sentido opuesto a «deshacer».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "deshacer",
+    "word": "DESHACER",
+    "clue": "De sentido opuesto a «crear».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "recordar",
+    "word": "RECORDAR",
+    "clue": "De sentido opuesto a «olvidar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "olvidar",
+    "word": "OLVIDAR",
+    "clue": "De sentido opuesto a «recordar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "aceptar",
+    "word": "ACEPTAR",
+    "clue": "De sentido opuesto a «rechazar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "rechazar",
+    "word": "RECHAZAR",
+    "clue": "De sentido opuesto a «aceptar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "permitir",
+    "word": "PERMITIR",
+    "clue": "De sentido opuesto a «prohibir».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "prohibir",
+    "word": "PROHIBIR",
+    "clue": "De sentido opuesto a «permitir».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "atacar",
+    "word": "ATACAR",
+    "clue": "De sentido opuesto a «defender».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "defender",
+    "word": "DEFENDER",
+    "clue": "De sentido opuesto a «atacar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "avanzar",
+    "word": "AVANZAR",
+    "clue": "De sentido opuesto a «retroceder».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "retroceder",
+    "word": "RETROCEDER",
+    "clue": "De sentido opuesto a «avanzar».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "aumentar",
+    "word": "AUMENTAR",
+    "clue": "De sentido opuesto a «disminuir».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "disminuir",
+    "word": "DISMINUIR",
+    "clue": "De sentido opuesto a «aumentar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "crecer",
+    "word": "CRECER",
+    "clue": "De sentido opuesto a «menguar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "menguar",
+    "word": "MENGUAR",
+    "clue": "De sentido opuesto a «crecer».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "sumar",
+    "word": "SUMAR",
+    "clue": "De sentido opuesto a «restar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "restar",
+    "word": "RESTAR",
+    "clue": "De sentido opuesto a «sumar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "multiplicar",
+    "word": "MULTIPLICAR",
+    "clue": "De sentido opuesto a «dividir».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "dividir",
+    "word": "DIVIDIR",
+    "clue": "De sentido opuesto a «multiplicar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "añadir",
+    "word": "AÑADIR",
+    "clue": "De sentido opuesto a «suprimir».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "suprimir",
+    "word": "SUPRIMIR",
+    "clue": "De sentido opuesto a «añadir».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "aparecer",
+    "word": "APARECER",
+    "clue": "De sentido opuesto a «desaparecer».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "desaparecer",
+    "word": "DESAPARECER",
+    "clue": "De sentido opuesto a «aparecer».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "acercar",
+    "word": "ACERCAR",
+    "clue": "De sentido opuesto a «alejar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "alejar",
+    "word": "ALEJAR",
+    "clue": "De sentido opuesto a «acercar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "empujar",
+    "word": "EMPUJAR",
+    "clue": "De sentido opuesto a «tirar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "tirar",
+    "word": "TIRAR",
+    "clue": "De sentido opuesto a «empujar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "recoger",
+    "word": "RECOGER",
+    "clue": "De sentido opuesto a «soltar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "soltar",
+    "word": "SOLTAR",
+    "clue": "De sentido opuesto a «recoger».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "atar",
+    "word": "ATAR",
+    "clue": "De sentido opuesto a «desatar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "desatar",
+    "word": "DESATAR",
+    "clue": "De sentido opuesto a «atar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "vestir",
+    "word": "VESTIR",
+    "clue": "De sentido opuesto a «desvestir».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "desvestir",
+    "word": "DESVESTIR",
+    "clue": "De sentido opuesto a «vestir».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "montar",
+    "word": "MONTAR",
+    "clue": "De sentido opuesto a «desmontar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "desmontar",
+    "word": "DESMONTAR",
+    "clue": "De sentido opuesto a «montar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "armar",
+    "word": "ARMAR",
+    "clue": "De sentido opuesto a «desarmar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "desarmar",
+    "word": "DESARMAR",
+    "clue": "De sentido opuesto a «armar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "ordenar",
+    "word": "ORDENAR",
+    "clue": "De sentido opuesto a «desordenar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "desordenar",
+    "word": "DESORDENAR",
+    "clue": "De sentido opuesto a «ordenar».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "tapar",
+    "word": "TAPAR",
+    "clue": "De sentido opuesto a «destapar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "destapar",
+    "word": "DESTAPAR",
+    "clue": "De sentido opuesto a «tapar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "guardar",
+    "word": "GUARDAR",
+    "clue": "De sentido opuesto a «sacar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "sacar",
+    "word": "SACAR",
+    "clue": "De sentido opuesto a «guardar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "esconder",
+    "word": "ESCONDER",
+    "clue": "De sentido opuesto a «mostrar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "mostrar",
+    "word": "MOSTRAR",
+    "clue": "De sentido opuesto a «esconder».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "aprobar",
+    "word": "APROBAR",
+    "clue": "De sentido opuesto a «suspender».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "suspender",
+    "word": "SUSPENDER",
+    "clue": "De sentido opuesto a «aprobar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "acertar",
+    "word": "ACERTAR",
+    "clue": "De sentido opuesto a «fallar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "fallar",
+    "word": "FALLAR",
+    "clue": "De sentido opuesto a «acertar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "preguntar",
+    "word": "PREGUNTAR",
+    "clue": "De sentido opuesto a «responder».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "responder",
+    "word": "RESPONDER",
+    "clue": "De sentido opuesto a «preguntar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "hablar",
+    "word": "HABLAR",
+    "clue": "De sentido opuesto a «callar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "callar",
+    "word": "CALLAR",
+    "clue": "De sentido opuesto a «hablar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "trabajar",
+    "word": "TRABAJAR",
+    "clue": "De sentido opuesto a «descansar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "descansar",
+    "word": "DESCANSAR",
+    "clue": "De sentido opuesto a «trabajar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "dormir",
+    "word": "DORMIR",
+    "clue": "De sentido opuesto a «despertar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "despertar",
+    "word": "DESPERTAR",
+    "clue": "De sentido opuesto a «dormir».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "correr",
+    "word": "CORRER",
+    "clue": "De sentido opuesto a «parar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "parar",
+    "word": "PARAR",
+    "clue": "De sentido opuesto a «correr».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "ahorrar",
+    "word": "AHORRAR",
+    "clue": "De sentido opuesto a «malgastar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "malgastar",
+    "word": "MALGASTAR",
+    "clue": "De sentido opuesto a «ahorrar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "encarecer",
+    "word": "ENCARECER",
+    "clue": "De sentido opuesto a «abaratar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "abaratar",
+    "word": "ABARATAR",
+    "clue": "De sentido opuesto a «encarecer».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "mejorar",
+    "word": "MEJORAR",
+    "clue": "De sentido opuesto a «empeorar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "empeorar",
+    "word": "EMPEORAR",
+    "clue": "De sentido opuesto a «mejorar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "alegrar",
+    "word": "ALEGRAR",
+    "clue": "De sentido opuesto a «entristecer».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "entristecer",
+    "word": "ENTRISTECER",
+    "clue": "De sentido opuesto a «alegrar».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "enfriar",
+    "word": "ENFRIAR",
+    "clue": "De sentido opuesto a «calentar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "calentar",
+    "word": "CALENTAR",
+    "clue": "De sentido opuesto a «enfriar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "mojar",
+    "word": "MOJAR",
+    "clue": "De sentido opuesto a «secar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "secar",
+    "word": "SECAR",
+    "clue": "De sentido opuesto a «mojar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "limpiar",
+    "word": "LIMPIAR",
+    "clue": "De sentido opuesto a «ensuciar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "ensuciar",
+    "word": "ENSUCIAR",
+    "clue": "De sentido opuesto a «limpiar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "endurecer",
+    "word": "ENDURECER",
+    "clue": "De sentido opuesto a «ablandar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "ablandar",
+    "word": "ABLANDAR",
+    "clue": "De sentido opuesto a «endurecer».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "alargar",
+    "word": "ALARGAR",
+    "clue": "De sentido opuesto a «acortar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "acortar",
+    "word": "ACORTAR",
+    "clue": "De sentido opuesto a «alargar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "ampliar",
+    "word": "AMPLIAR",
+    "clue": "De sentido opuesto a «reducir».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "reducir",
+    "word": "REDUCIR",
+    "clue": "De sentido opuesto a «ampliar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "engordar",
+    "word": "ENGORDAR",
+    "clue": "De sentido opuesto a «adelgazar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "adelgazar",
+    "word": "ADELGAZAR",
+    "clue": "De sentido opuesto a «engordar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "apretar",
+    "word": "APRETAR",
+    "clue": "De sentido opuesto a «aflojar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "aflojar",
+    "word": "AFLOJAR",
+    "clue": "De sentido opuesto a «apretar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "conectar",
+    "word": "CONECTAR",
+    "clue": "De sentido opuesto a «desconectar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "desconectar",
+    "word": "DESCONECTAR",
+    "clue": "De sentido opuesto a «conectar».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "cargar",
+    "word": "CARGAR",
+    "clue": "De sentido opuesto a «descargar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "descargar",
+    "word": "DESCARGAR",
+    "clue": "De sentido opuesto a «cargar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "instalar",
+    "word": "INSTALAR",
+    "clue": "De sentido opuesto a «desinstalar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "desinstalar",
+    "word": "DESINSTALAR",
+    "clue": "De sentido opuesto a «instalar».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "bloquear",
+    "word": "BLOQUEAR",
+    "clue": "De sentido opuesto a «desbloquear».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "desbloquear",
+    "word": "DESBLOQUEAR",
+    "clue": "De sentido opuesto a «bloquear».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "incluir",
+    "word": "INCLUIR",
+    "clue": "De sentido opuesto a «excluir».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "excluir",
+    "word": "EXCLUIR",
+    "clue": "De sentido opuesto a «incluir».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "obedecer",
+    "word": "OBEDECER",
+    "clue": "De sentido opuesto a «desobedecer».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "desobedecer",
+    "word": "DESOBEDECER",
+    "clue": "De sentido opuesto a «obedecer».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "confiar",
+    "word": "CONFIAR",
+    "clue": "De sentido opuesto a «desconfiar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "desconfiar",
+    "word": "DESCONFIAR",
+    "clue": "De sentido opuesto a «confiar».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "creer",
+    "word": "CREER",
+    "clue": "De sentido opuesto a «dudar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "dudar",
+    "word": "DUDAR",
+    "clue": "De sentido opuesto a «creer».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "negar",
+    "word": "NEGAR",
+    "clue": "De sentido opuesto a «afirmar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "afirmar",
+    "word": "AFIRMAR",
+    "clue": "De sentido opuesto a «negar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "premiar",
+    "word": "PREMIAR",
+    "clue": "De sentido opuesto a «castigar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "castigar",
+    "word": "CASTIGAR",
+    "clue": "De sentido opuesto a «premiar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "elogiar",
+    "word": "ELOGIAR",
+    "clue": "De sentido opuesto a «criticar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "criticar",
+    "word": "CRITICAR",
+    "clue": "De sentido opuesto a «elogiar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "proteger",
+    "word": "PROTEGER",
+    "clue": "De sentido opuesto a «desamparar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "desamparar",
+    "word": "DESAMPARAR",
+    "clue": "De sentido opuesto a «proteger».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "vencer",
+    "word": "VENCER",
+    "clue": "De sentido opuesto a «sucumbir».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "sucumbir",
+    "word": "SUCUMBIR",
+    "clue": "De sentido opuesto a «vencer».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "flexible",
+    "word": "FLEXIBLE",
+    "clue": "De sentido opuesto a «rígido».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "rígido",
+    "word": "RÍGIDO",
+    "clue": "De sentido opuesto a «flexible».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "opaco",
+    "word": "OPACO",
+    "clue": "De sentido opuesto a «transparente».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "transparente",
+    "word": "TRANSPARENTE",
+    "clue": "De sentido opuesto a «opaco».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "espeso",
+    "word": "ESPESO",
+    "clue": "De sentido opuesto a «fluido».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "fluido",
+    "word": "FLUIDO",
+    "clue": "De sentido opuesto a «espeso».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "agudo",
+    "word": "AGUDO",
+    "clue": "De sentido opuesto a «grave».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "grave",
+    "word": "GRAVE",
+    "clue": "De sentido opuesto a «agudo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "áspero",
+    "word": "ÁSPERO",
+    "clue": "De sentido opuesto a «suave».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "suave",
+    "word": "SUAVE",
+    "clue": "De sentido opuesto a «áspero».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "fértil",
+    "word": "FÉRTIL",
+    "clue": "De sentido opuesto a «estéril».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "estéril",
+    "word": "ESTÉRIL",
+    "clue": "De sentido opuesto a «fértil».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "resistente",
+    "word": "RESISTENTE",
+    "clue": "De sentido opuesto a «frágil».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "frágil",
+    "word": "FRÁGIL",
+    "clue": "De sentido opuesto a «resistente».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "estable",
+    "word": "ESTABLE",
+    "clue": "De sentido opuesto a «inestable».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "inestable",
+    "word": "INESTABLE",
+    "clue": "De sentido opuesto a «estable».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "eterno",
+    "word": "ETERNO",
+    "clue": "De sentido opuesto a «efímero».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "efímero",
+    "word": "EFÍMERO",
+    "clue": "De sentido opuesto a «eterno».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "permanente",
+    "word": "PERMANENTE",
+    "clue": "De sentido opuesto a «temporal».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "temporal",
+    "word": "TEMPORAL",
+    "clue": "De sentido opuesto a «permanente».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "frecuente",
+    "word": "FRECUENTE",
+    "clue": "De sentido opuesto a «infrecuente».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "infrecuente",
+    "word": "INFRECUENTE",
+    "clue": "De sentido opuesto a «frecuente».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "habitual",
+    "word": "HABITUAL",
+    "clue": "De sentido opuesto a «insólito».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "insólito",
+    "word": "INSÓLITO",
+    "clue": "De sentido opuesto a «habitual».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "conocido",
+    "word": "CONOCIDO",
+    "clue": "De sentido opuesto a «desconocido».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "desconocido",
+    "word": "DESCONOCIDO",
+    "clue": "De sentido opuesto a «conocido».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "seguro",
+    "word": "SEGURO",
+    "clue": "De sentido opuesto a «inseguro».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "inseguro",
+    "word": "INSEGURO",
+    "clue": "De sentido opuesto a «seguro».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "fiable",
+    "word": "FIABLE",
+    "clue": "De sentido opuesto a «dudoso».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "dudoso",
+    "word": "DUDOSO",
+    "clue": "De sentido opuesto a «fiable».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "peligroso",
+    "word": "PELIGROSO",
+    "clue": "De sentido opuesto a «inofensivo».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "inofensivo",
+    "word": "INOFENSIVO",
+    "clue": "De sentido opuesto a «peligroso».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "dañino",
+    "word": "DAÑINO",
+    "clue": "De sentido opuesto a «beneficioso».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "beneficioso",
+    "word": "BENEFICIOSO",
+    "clue": "De sentido opuesto a «dañino».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "apto",
+    "word": "APTO",
+    "clue": "De sentido opuesto a «inepto».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "inepto",
+    "word": "INEPTO",
+    "clue": "De sentido opuesto a «apto».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "capaz",
+    "word": "CAPAZ",
+    "clue": "De sentido opuesto a «incapaz».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "incapaz",
+    "word": "INCAPAZ",
+    "clue": "De sentido opuesto a «capaz».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "hábil",
+    "word": "HÁBIL",
+    "clue": "De sentido opuesto a «torpe».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "torpe",
+    "word": "TORPE",
+    "clue": "De sentido opuesto a «hábil».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "experto",
+    "word": "EXPERTO",
+    "clue": "De sentido opuesto a «novato».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "novato",
+    "word": "NOVATO",
+    "clue": "De sentido opuesto a «experto».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "culto",
+    "word": "CULTO",
+    "clue": "De sentido opuesto a «inculto».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "inculto",
+    "word": "INCULTO",
+    "clue": "De sentido opuesto a «culto».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "educado",
+    "word": "EDUCADO",
+    "clue": "De sentido opuesto a «maleducado».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "maleducado",
+    "word": "MALEDUCADO",
+    "clue": "De sentido opuesto a «educado».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "honesto",
+    "word": "HONESTO",
+    "clue": "De sentido opuesto a «deshonesto».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "deshonesto",
+    "word": "DESHONESTO",
+    "clue": "De sentido opuesto a «honesto».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "fiel",
+    "word": "FIEL",
+    "clue": "De sentido opuesto a «infiel».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "infiel",
+    "word": "INFIEL",
+    "clue": "De sentido opuesto a «fiel».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "leal",
+    "word": "LEAL",
+    "clue": "De sentido opuesto a «desleal».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "desleal",
+    "word": "DESLEAL",
+    "clue": "De sentido opuesto a «leal».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "cortés",
+    "word": "CORTÉS",
+    "clue": "De sentido opuesto a «descortés».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "descortés",
+    "word": "DESCORTÉS",
+    "clue": "De sentido opuesto a «cortés».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "discreto",
+    "word": "DISCRETO",
+    "clue": "De sentido opuesto a «indiscreto».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "indiscreto",
+    "word": "INDISCRETO",
+    "clue": "De sentido opuesto a «discreto».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "responsable",
+    "word": "RESPONSABLE",
+    "clue": "De sentido opuesto a «irresponsable».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "irresponsable",
+    "word": "IRRESPONSABLE",
+    "clue": "De sentido opuesto a «responsable».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "inocente",
+    "word": "INOCENTE",
+    "clue": "De sentido opuesto a «culpable».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "culpable",
+    "word": "CULPABLE",
+    "clue": "De sentido opuesto a «inocente».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "atrevido",
+    "word": "ATREVIDO",
+    "clue": "De sentido opuesto a «tímido».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "tímido",
+    "word": "TÍMIDO",
+    "clue": "De sentido opuesto a «atrevido».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "sereno",
+    "word": "SERENO",
+    "clue": "De sentido opuesto a «inquieto».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "inquieto",
+    "word": "INQUIETO",
+    "clue": "De sentido opuesto a «sereno».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "contento",
+    "word": "CONTENTO",
+    "clue": "De sentido opuesto a «descontento».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "descontento",
+    "word": "DESCONTENTO",
+    "clue": "De sentido opuesto a «contento».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "cómodo",
+    "word": "CÓMODO",
+    "clue": "De sentido opuesto a «incómodo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "incómodo",
+    "word": "INCÓMODO",
+    "clue": "De sentido opuesto a «cómodo».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "satisfecho",
+    "word": "SATISFECHO",
+    "clue": "De sentido opuesto a «insatisfecho».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "insatisfecho",
+    "word": "INSATISFECHO",
+    "clue": "De sentido opuesto a «satisfecho».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "dispuesto",
+    "word": "DISPUESTO",
+    "clue": "De sentido opuesto a «reacio».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "reacio",
+    "word": "REACIO",
+    "clue": "De sentido opuesto a «dispuesto».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "despierto",
+    "word": "DESPIERTO",
+    "clue": "De sentido opuesto a «dormido».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "dormido",
+    "word": "DORMIDO",
+    "clue": "De sentido opuesto a «despierto».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "ocupado",
+    "word": "OCUPADO",
+    "clue": "De sentido opuesto a «libre».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "libre",
+    "word": "LIBRE",
+    "clue": "De sentido opuesto a «ocupado».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "unido",
+    "word": "UNIDO",
+    "clue": "De sentido opuesto a «dividido».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "dividido",
+    "word": "DIVIDIDO",
+    "clue": "De sentido opuesto a «unido».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "disponible",
+    "word": "DISPONIBLE",
+    "clue": "De sentido opuesto a «agotado».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "agotado",
+    "word": "AGOTADO",
+    "clue": "De sentido opuesto a «disponible».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "obligatorio",
+    "word": "OBLIGATORIO",
+    "clue": "De sentido opuesto a «opcional».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "opcional",
+    "word": "OPCIONAL",
+    "clue": "De sentido opuesto a «obligatorio».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "nacional",
+    "word": "NACIONAL",
+    "clue": "De sentido opuesto a «extranjero».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "extranjero",
+    "word": "EXTRANJERO",
+    "clue": "De sentido opuesto a «nacional».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "local",
+    "word": "LOCAL",
+    "clue": "De sentido opuesto a «global».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "global",
+    "word": "GLOBAL",
+    "clue": "De sentido opuesto a «local».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "rural",
+    "word": "RURAL",
+    "clue": "De sentido opuesto a «urbano».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "urbano",
+    "word": "URBANO",
+    "clue": "De sentido opuesto a «rural».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "oriental",
+    "word": "ORIENTAL",
+    "clue": "De sentido opuesto a «occidental».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "occidental",
+    "word": "OCCIDENTAL",
+    "clue": "De sentido opuesto a «oriental».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "septentrional",
+    "word": "SEPTENTRIONAL",
+    "clue": "De sentido opuesto a «meridional».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "meridional",
+    "word": "MERIDIONAL",
+    "clue": "De sentido opuesto a «septentrional».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "vertical",
+    "word": "VERTICAL",
+    "clue": "De sentido opuesto a «horizontal».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "horizontal",
+    "word": "HORIZONTAL",
+    "clue": "De sentido opuesto a «vertical».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "central",
+    "word": "CENTRAL",
+    "clue": "De sentido opuesto a «periférico».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "periférico",
+    "word": "PERIFÉRICO",
+    "clue": "De sentido opuesto a «central».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "interno",
+    "word": "INTERNO",
+    "clue": "De sentido opuesto a «externo».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "externo",
+    "word": "EXTERNO",
+    "clue": "De sentido opuesto a «interno».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "derecho",
+    "word": "DERECHO",
+    "clue": "De sentido opuesto a «izquierdo».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "izquierdo",
+    "word": "IZQUIERDO",
+    "clue": "De sentido opuesto a «derecho».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "cóncavo",
+    "word": "CÓNCAVO",
+    "clue": "De sentido opuesto a «convexo».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "convexo",
+    "word": "CONVEXO",
+    "clue": "De sentido opuesto a «cóncavo».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "singular",
+    "word": "SINGULAR",
+    "clue": "De sentido opuesto a «plural».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "plural",
+    "word": "PLURAL",
+    "clue": "De sentido opuesto a «singular».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "masculino",
+    "word": "MASCULINO",
+    "clue": "De sentido opuesto a «femenino».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "femenino",
+    "word": "FEMENINO",
+    "clue": "De sentido opuesto a «masculino».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "concreto",
+    "word": "CONCRETO",
+    "clue": "De sentido opuesto a «abstracto».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "abstracto",
+    "word": "ABSTRACTO",
+    "clue": "De sentido opuesto a «concreto».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "material",
+    "word": "MATERIAL",
+    "clue": "De sentido opuesto a «inmaterial».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "inmaterial",
+    "word": "INMATERIAL",
+    "clue": "De sentido opuesto a «material».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "racional",
+    "word": "RACIONAL",
+    "clue": "De sentido opuesto a «irracional».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "irracional",
+    "word": "IRRACIONAL",
+    "clue": "De sentido opuesto a «racional».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "lógico",
+    "word": "LÓGICO",
+    "clue": "De sentido opuesto a «ilógico».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "ilógico",
+    "word": "ILÓGICO",
+    "clue": "De sentido opuesto a «lógico».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "regular",
+    "word": "REGULAR",
+    "clue": "De sentido opuesto a «irregular».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "irregular",
+    "word": "IRREGULAR",
+    "clue": "De sentido opuesto a «regular».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "exacto",
+    "word": "EXACTO",
+    "clue": "De sentido opuesto a «inexacto».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "inexacto",
+    "word": "INEXACTO",
+    "clue": "De sentido opuesto a «exacto».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "preciso",
+    "word": "PRECISO",
+    "clue": "De sentido opuesto a «impreciso».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "impreciso",
+    "word": "IMPRECISO",
+    "clue": "De sentido opuesto a «preciso».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "completo",
+    "word": "COMPLETO",
+    "clue": "De sentido opuesto a «incompleto».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "incompleto",
+    "word": "INCOMPLETO",
+    "clue": "De sentido opuesto a «completo».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "limitado",
+    "word": "LIMITADO",
+    "clue": "De sentido opuesto a «ilimitado».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "ilimitado",
+    "word": "ILIMITADO",
+    "clue": "De sentido opuesto a «limitado».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "finito",
+    "word": "FINITO",
+    "clue": "De sentido opuesto a «infinito».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "infinito",
+    "word": "INFINITO",
+    "clue": "De sentido opuesto a «finito».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "válido",
+    "word": "VÁLIDO",
+    "clue": "De sentido opuesto a «inválido».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "inválido",
+    "word": "INVÁLIDO",
+    "clue": "De sentido opuesto a «válido».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "favorable",
+    "word": "FAVORABLE",
+    "clue": "De sentido opuesto a «desfavorable».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "desfavorable",
+    "word": "DESFAVORABLE",
+    "clue": "De sentido opuesto a «favorable».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "parcial",
+    "word": "PARCIAL",
+    "clue": "De sentido opuesto a «total».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "total",
+    "word": "TOTAL",
+    "clue": "De sentido opuesto a «parcial».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "directo",
+    "word": "DIRECTO",
+    "clue": "De sentido opuesto a «indirecto».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "indirecto",
+    "word": "INDIRECTO",
+    "clue": "De sentido opuesto a «directo».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "voluntario",
+    "word": "VOLUNTARIO",
+    "clue": "De sentido opuesto a «involuntario».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "involuntario",
+    "word": "INVOLUNTARIO",
+    "clue": "De sentido opuesto a «voluntario».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "consciente",
+    "word": "CONSCIENTE",
+    "clue": "De sentido opuesto a «inconsciente».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "inconsciente",
+    "word": "INCONSCIENTE",
+    "clue": "De sentido opuesto a «consciente».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "necesario",
+    "word": "NECESARIO",
+    "clue": "De sentido opuesto a «innecesario».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "innecesario",
+    "word": "INNECESARIO",
+    "clue": "De sentido opuesto a «necesario».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "esencial",
+    "word": "ESENCIAL",
+    "clue": "De sentido opuesto a «superfluo».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "superfluo",
+    "word": "SUPERFLUO",
+    "clue": "De sentido opuesto a «esencial».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "casa",
+    "word": "CASA",
+    "clue": "Sinónimo de «vivienda».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "vivienda",
+    "word": "VIVIENDA",
+    "clue": "Sinónimo de «casa».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "hogar",
+    "word": "HOGAR",
+    "clue": "Sinónimo de «morada».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "morada",
+    "word": "MORADA",
+    "clue": "Sinónimo de «hogar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "habitación",
+    "word": "HABITACIÓN",
+    "clue": "Sinónimo de «cuarto».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "cuarto",
+    "word": "CUARTO",
+    "clue": "Sinónimo de «habitación».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "dormitorio",
+    "word": "DORMITORIO",
+    "clue": "Sinónimo de «alcoba».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "alcoba",
+    "word": "ALCOBA",
+    "clue": "Sinónimo de «dormitorio».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "puerta",
+    "word": "PUERTA",
+    "clue": "Sinónimo de «portal».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "camino",
+    "word": "CAMINO",
+    "clue": "Sinónimo de «senda».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "senda",
+    "word": "SENDA",
+    "clue": "Sinónimo de «camino».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "sendero",
+    "word": "SENDERO",
+    "clue": "Sinónimo de «vereda».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "vereda",
+    "word": "VEREDA",
+    "clue": "Sinónimo de «sendero».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "coche",
+    "word": "COCHE",
+    "clue": "Sinónimo de «automóvil».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "automóvil",
+    "word": "AUTOMÓVIL",
+    "clue": "Sinónimo de «coche».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "barco",
+    "word": "BARCO",
+    "clue": "Sinónimo de «buque».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "buque",
+    "word": "BUQUE",
+    "clue": "Sinónimo de «barco».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "avión",
+    "word": "AVIÓN",
+    "clue": "Sinónimo de «aeroplano».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "aeroplano",
+    "word": "AEROPLANO",
+    "clue": "Sinónimo de «avión».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "dinero",
+    "word": "DINERO",
+    "clue": "Sinónimo de «plata».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "empleo",
+    "word": "EMPLEO",
+    "clue": "Sinónimo de «trabajo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "trabajo",
+    "word": "TRABAJO",
+    "clue": "Sinónimo de «empleo».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "oficio",
+    "word": "OFICIO",
+    "clue": "Sinónimo de «profesión».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "profesión",
+    "word": "PROFESIÓN",
+    "clue": "Sinónimo de «oficio».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "maestro",
+    "word": "MAESTRO",
+    "clue": "Sinónimo de «profesor».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "profesor",
+    "word": "PROFESOR",
+    "clue": "Sinónimo de «maestro».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "alumno",
+    "word": "ALUMNO",
+    "clue": "Sinónimo de «estudiante».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "estudiante",
+    "word": "ESTUDIANTE",
+    "clue": "Sinónimo de «alumno».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "médico",
+    "word": "MÉDICO",
+    "clue": "Sinónimo de «doctor».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "doctor",
+    "word": "DOCTOR",
+    "clue": "Sinónimo de «médico».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "abogado",
+    "word": "ABOGADO",
+    "clue": "Sinónimo de «letrado».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "letrado",
+    "word": "LETRADO",
+    "clue": "Sinónimo de «abogado».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "cura",
+    "word": "CURA",
+    "clue": "Sinónimo de «sacerdote».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "sacerdote",
+    "word": "SACERDOTE",
+    "clue": "Sinónimo de «cura».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "rey",
+    "word": "REY",
+    "clue": "Sinónimo de «monarca».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "monarca",
+    "word": "MONARCA",
+    "clue": "Sinónimo de «rey».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "jefe",
+    "word": "JEFE",
+    "clue": "Sinónimo de «superior».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "niño",
+    "word": "NIÑO",
+    "clue": "Sinónimo de «chico».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "chico",
+    "word": "CHICO",
+    "clue": "Sinónimo de «niño».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "bebé",
+    "word": "BEBÉ",
+    "clue": "Sinónimo de «lactante».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "lactante",
+    "word": "LACTANTE",
+    "clue": "Sinónimo de «bebé».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "mujer",
+    "word": "MUJER",
+    "clue": "Sinónimo de «dama».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "dama",
+    "word": "DAMA",
+    "clue": "Sinónimo de «mujer».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "hombre",
+    "word": "HOMBRE",
+    "clue": "Sinónimo de «varón».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "varón",
+    "word": "VARÓN",
+    "clue": "Sinónimo de «hombre».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "marido",
+    "word": "MARIDO",
+    "clue": "Sinónimo de «esposo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "esposo",
+    "word": "ESPOSO",
+    "clue": "Sinónimo de «marido».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "compañero",
+    "word": "COMPAÑERO",
+    "clue": "Sinónimo de «camarada».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "camarada",
+    "word": "CAMARADA",
+    "clue": "Sinónimo de «compañero».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "gente",
+    "word": "GENTE",
+    "clue": "Sinónimo de «personas».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "personas",
+    "word": "PERSONAS",
+    "clue": "Sinónimo de «gente».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "multitud",
+    "word": "MULTITUD",
+    "clue": "Sinónimo de «muchedumbre».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "muchedumbre",
+    "word": "MUCHEDUMBRE",
+    "clue": "Sinónimo de «multitud».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "pueblo",
+    "word": "PUEBLO",
+    "clue": "Sinónimo de «aldea».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "aldea",
+    "word": "ALDEA",
+    "clue": "Sinónimo de «pueblo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "ciudad",
+    "word": "CIUDAD",
+    "clue": "Sinónimo de «urbe».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "urbe",
+    "word": "URBE",
+    "clue": "Sinónimo de «ciudad».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "país",
+    "word": "PAÍS",
+    "clue": "Sinónimo de «nación».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "nación",
+    "word": "NACIÓN",
+    "clue": "Sinónimo de «país».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "idioma",
+    "word": "IDIOMA",
+    "clue": "Sinónimo de «lengua».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "lengua",
+    "word": "LENGUA",
+    "clue": "Sinónimo de «idioma».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "palabra",
+    "word": "PALABRA",
+    "clue": "Sinónimo de «vocablo».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "vocablo",
+    "word": "VOCABLO",
+    "clue": "Sinónimo de «palabra».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "frase",
+    "word": "FRASE",
+    "clue": "Sinónimo de «oración».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "oración",
+    "word": "ORACIÓN",
+    "clue": "Sinónimo de «frase».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "charla",
+    "word": "CHARLA",
+    "clue": "Sinónimo de «conversación».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "conversación",
+    "word": "CONVERSACIÓN",
+    "clue": "Sinónimo de «charla».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "relato",
+    "word": "RELATO",
+    "clue": "Sinónimo de «narración».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "narración",
+    "word": "NARRACIÓN",
+    "clue": "Sinónimo de «relato».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "cuento",
+    "word": "CUENTO",
+    "clue": "Sinónimo de «historia».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "historia",
+    "word": "HISTORIA",
+    "clue": "Sinónimo de «cuento».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "noticia",
+    "word": "NOTICIA",
+    "clue": "Sinónimo de «información».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "información",
+    "word": "INFORMACIÓN",
+    "clue": "Sinónimo de «noticia».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "escrito",
+    "word": "ESCRITO",
+    "clue": "Sinónimo de «texto».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "texto",
+    "word": "TEXTO",
+    "clue": "Sinónimo de «escrito».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "carta",
+    "word": "CARTA",
+    "clue": "Sinónimo de «misiva».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "misiva",
+    "word": "MISIVA",
+    "clue": "Sinónimo de «carta».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "dibujo",
+    "word": "DIBUJO",
+    "clue": "Sinónimo de «ilustración».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "ilustración",
+    "word": "ILUSTRACIÓN",
+    "clue": "Sinónimo de «dibujo».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "foto",
+    "word": "FOTO",
+    "clue": "Sinónimo de «fotografía».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "fotografía",
+    "word": "FOTOGRAFÍA",
+    "clue": "Sinónimo de «foto».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "rostro",
+    "word": "ROSTRO",
+    "clue": "Sinónimo de «cara».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "cara",
+    "word": "CARA",
+    "clue": "Sinónimo de «rostro».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "pelo",
+    "word": "PELO",
+    "clue": "Sinónimo de «cabello».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "cabello",
+    "word": "CABELLO",
+    "clue": "Sinónimo de «pelo».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "vientre",
+    "word": "VIENTRE",
+    "clue": "Sinónimo de «barriga».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "barriga",
+    "word": "BARRIGA",
+    "clue": "Sinónimo de «vientre».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "espalda",
+    "word": "ESPALDA",
+    "clue": "Sinónimo de «dorso».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "dorso",
+    "word": "DORSO",
+    "clue": "Sinónimo de «espalda».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "cuerpo",
+    "word": "CUERPO",
+    "clue": "Sinónimo de «organismo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "organismo",
+    "word": "ORGANISMO",
+    "clue": "Sinónimo de «cuerpo».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "perfume",
+    "word": "PERFUME",
+    "clue": "Sinónimo de «fragancia».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "fragancia",
+    "word": "FRAGANCIA",
+    "clue": "Sinónimo de «perfume».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "olor",
+    "word": "OLOR",
+    "clue": "Sinónimo de «aroma».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "aroma",
+    "word": "AROMA",
+    "clue": "Sinónimo de «olor».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "comida",
+    "word": "COMIDA",
+    "clue": "Sinónimo de «alimento».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "alimento",
+    "word": "ALIMENTO",
+    "clue": "Sinónimo de «comida».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "regalo",
+    "word": "REGALO",
+    "clue": "Sinónimo de «obsequio».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "obsequio",
+    "word": "OBSEQUIO",
+    "clue": "Sinónimo de «regalo».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "fiesta",
+    "word": "FIESTA",
+    "clue": "Sinónimo de «celebración».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "celebración",
+    "word": "CELEBRACIÓN",
+    "clue": "Sinónimo de «fiesta».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "baile",
+    "word": "BAILE",
+    "clue": "Sinónimo de «danza».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "danza",
+    "word": "DANZA",
+    "clue": "Sinónimo de «baile».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "canción",
+    "word": "CANCIÓN",
+    "clue": "Sinónimo de «canto».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "canto",
+    "word": "CANTO",
+    "clue": "Sinónimo de «canción».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "sonido",
+    "word": "SONIDO",
+    "clue": "Sinónimo de «son».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "son",
+    "word": "SON",
+    "clue": "Sinónimo de «sonido».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "estruendo",
+    "word": "ESTRUENDO",
+    "clue": "Sinónimo de «ruido».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "grito",
+    "word": "GRITO",
+    "clue": "Sinónimo de «alarido».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "alarido",
+    "word": "ALARIDO",
+    "clue": "Sinónimo de «grito».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "pelea",
+    "word": "PELEA",
+    "clue": "Sinónimo de «riña».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "riña",
+    "word": "RIÑA",
+    "clue": "Sinónimo de «pelea».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "batalla",
+    "word": "BATALLA",
+    "clue": "Sinónimo de «combate».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "combate",
+    "word": "COMBATE",
+    "clue": "Sinónimo de «batalla».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "ejército",
+    "word": "EJÉRCITO",
+    "clue": "Sinónimo de «tropa».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "tropa",
+    "word": "TROPA",
+    "clue": "Sinónimo de «ejército».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "cárcel",
+    "word": "CÁRCEL",
+    "clue": "Sinónimo de «prisión».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "prisión",
+    "word": "PRISIÓN",
+    "clue": "Sinónimo de «cárcel».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "deceso",
+    "word": "DECESO",
+    "clue": "Sinónimo de «muerte».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "miedo",
+    "word": "MIEDO",
+    "clue": "Sinónimo de «temor».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "temor",
+    "word": "TEMOR",
+    "clue": "Sinónimo de «miedo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "terror",
+    "word": "TERROR",
+    "clue": "Sinónimo de «pavor».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "pavor",
+    "word": "PAVOR",
+    "clue": "Sinónimo de «terror».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "enojo",
+    "word": "ENOJO",
+    "clue": "Sinónimo de «enfado».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "enfado",
+    "word": "ENFADO",
+    "clue": "Sinónimo de «enojo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "rabia",
+    "word": "RABIA",
+    "clue": "Sinónimo de «ira».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "ira",
+    "word": "IRA",
+    "clue": "Sinónimo de «rabia».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "pena",
+    "word": "PENA",
+    "clue": "Sinónimo de «pesar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "pesar",
+    "word": "PESAR",
+    "clue": "Sinónimo de «pena».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "felicidad",
+    "word": "FELICIDAD",
+    "clue": "Sinónimo de «dicha».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "dicha",
+    "word": "DICHA",
+    "clue": "Sinónimo de «felicidad».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "cariño",
+    "word": "CARIÑO",
+    "clue": "Sinónimo de «afecto».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "afecto",
+    "word": "AFECTO",
+    "clue": "Sinónimo de «cariño».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "deseo",
+    "word": "DESEO",
+    "clue": "Sinónimo de «anhelo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "anhelo",
+    "word": "ANHELO",
+    "clue": "Sinónimo de «deseo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "sueño",
+    "word": "SUEÑO",
+    "clue": "Sinónimo de «ensueño».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "ensueño",
+    "word": "ENSUEÑO",
+    "clue": "Sinónimo de «sueño».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "cansancio",
+    "word": "CANSANCIO",
+    "clue": "Sinónimo de «fatiga».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "fatiga",
+    "word": "FATIGA",
+    "clue": "Sinónimo de «cansancio».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "descanso",
+    "word": "DESCANSO",
+    "clue": "Sinónimo de «reposo».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "reposo",
+    "word": "REPOSO",
+    "clue": "Sinónimo de «descanso».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "ayuda",
+    "word": "AYUDA",
+    "clue": "Sinónimo de «auxilio».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "auxilio",
+    "word": "AUXILIO",
+    "clue": "Sinónimo de «ayuda».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "apoyo",
+    "word": "APOYO",
+    "clue": "Sinónimo de «respaldo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "respaldo",
+    "word": "RESPALDO",
+    "clue": "Sinónimo de «apoyo».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "consejo",
+    "word": "CONSEJO",
+    "clue": "Sinónimo de «recomendación».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "recomendación",
+    "word": "RECOMENDACIÓN",
+    "clue": "Sinónimo de «consejo».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "objetivo",
+    "word": "OBJETIVO",
+    "clue": "Sinónimo de «meta».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "meta",
+    "word": "META",
+    "clue": "Sinónimo de «objetivo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "razón",
+    "word": "RAZÓN",
+    "clue": "Sinónimo de «motivo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "motivo",
+    "word": "MOTIVO",
+    "clue": "Sinónimo de «razón».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "idea",
+    "word": "IDEA",
+    "clue": "Sinónimo de «pensamiento».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "pensamiento",
+    "word": "PENSAMIENTO",
+    "clue": "Sinónimo de «idea».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "dificultad",
+    "word": "DIFICULTAD",
+    "clue": "Sinónimo de «obstáculo».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "obstáculo",
+    "word": "OBSTÁCULO",
+    "clue": "Sinónimo de «dificultad».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "fallo",
+    "word": "FALLO",
+    "clue": "Sinónimo de «equivocación».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "equivocación",
+    "word": "EQUIVOCACIÓN",
+    "clue": "Sinónimo de «fallo».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "engaño",
+    "word": "ENGAÑO",
+    "clue": "Sinónimo de «fraude».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "fraude",
+    "word": "FRAUDE",
+    "clue": "Sinónimo de «engaño».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "misterio",
+    "word": "MISTERIO",
+    "clue": "Sinónimo de «enigma».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "enigma",
+    "word": "ENIGMA",
+    "clue": "Sinónimo de «misterio».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "duda",
+    "word": "DUDA",
+    "clue": "Sinónimo de «incertidumbre».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "incertidumbre",
+    "word": "INCERTIDUMBRE",
+    "clue": "Sinónimo de «duda».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "certeza",
+    "word": "CERTEZA",
+    "clue": "Sinónimo de «seguridad».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "seguridad",
+    "word": "SEGURIDAD",
+    "clue": "Sinónimo de «certeza».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "norma",
+    "word": "NORMA",
+    "clue": "Sinónimo de «regla».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "costumbre",
+    "word": "COSTUMBRE",
+    "clue": "Sinónimo de «hábito».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "hábito",
+    "word": "HÁBITO",
+    "clue": "Sinónimo de «costumbre».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "rapidez",
+    "word": "RAPIDEZ",
+    "clue": "Sinónimo de «velocidad».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "instante",
+    "word": "INSTANTE",
+    "clue": "Sinónimo de «momento».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "momento",
+    "word": "MOMENTO",
+    "clue": "Sinónimo de «instante».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "época",
+    "word": "ÉPOCA",
+    "clue": "Sinónimo de «era».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "era",
+    "word": "ERA",
+    "clue": "Sinónimo de «época».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "origen",
+    "word": "ORIGEN",
+    "clue": "Sinónimo de «principio».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "desenlace",
+    "word": "DESENLACE",
+    "clue": "Sinónimo de «final».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "precio",
+    "word": "PRECIO",
+    "clue": "Sinónimo de «coste».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "coste",
+    "word": "COSTE",
+    "clue": "Sinónimo de «precio».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "fortuna",
+    "word": "FORTUNA",
+    "clue": "Sinónimo de «riqueza».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "negocio",
+    "word": "NEGOCIO",
+    "clue": "Sinónimo de «comercio».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "comercio",
+    "word": "COMERCIO",
+    "clue": "Sinónimo de «negocio».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "dueño",
+    "word": "DUEÑO",
+    "clue": "Sinónimo de «propietario».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "propietario",
+    "word": "PROPIETARIO",
+    "clue": "Sinónimo de «dueño».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "boleto",
+    "word": "BOLETO",
+    "clue": "Sinónimo de «billete».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "billete",
+    "word": "BILLETE",
+    "clue": "Sinónimo de «boleto».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "maleta",
+    "word": "MALETA",
+    "clue": "Sinónimo de «valija».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "valija",
+    "word": "VALIJA",
+    "clue": "Sinónimo de «maleta».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "ropa",
+    "word": "ROPA",
+    "clue": "Sinónimo de «vestimenta».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "vestimenta",
+    "word": "VESTIMENTA",
+    "clue": "Sinónimo de «ropa».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "joya",
+    "word": "JOYA",
+    "clue": "Sinónimo de «alhaja».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "alhaja",
+    "word": "ALHAJA",
+    "clue": "Sinónimo de «joya».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "gafas",
+    "word": "GAFAS",
+    "clue": "Sinónimo de «anteojos».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "anteojos",
+    "word": "ANTEOJOS",
+    "clue": "Sinónimo de «gafas».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "basura",
+    "word": "BASURA",
+    "clue": "Sinónimo de «desperdicios».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "desperdicios",
+    "word": "DESPERDICIOS",
+    "clue": "Sinónimo de «basura».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "hueco",
+    "word": "HUECO",
+    "clue": "Sinónimo de «agujero».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "agujero",
+    "word": "AGUJERO",
+    "clue": "Sinónimo de «hueco».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "piedra",
+    "word": "PIEDRA",
+    "clue": "Sinónimo de «roca».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "roca",
+    "word": "ROCA",
+    "clue": "Sinónimo de «piedra».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "cima",
+    "word": "CIMA",
+    "clue": "Sinónimo de «cumbre».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "cumbre",
+    "word": "CUMBRE",
+    "clue": "Sinónimo de «cima».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "bosque",
+    "word": "BOSQUE",
+    "clue": "Sinónimo de «arboleda».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "arboleda",
+    "word": "ARBOLEDA",
+    "clue": "Sinónimo de «bosque».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "orilla",
+    "word": "ORILLA",
+    "clue": "Sinónimo de «ribera».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "ribera",
+    "word": "RIBERA",
+    "clue": "Sinónimo de «orilla».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "mar",
+    "word": "MAR",
+    "clue": "Sinónimo de «piélago».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "piélago",
+    "word": "PIÉLAGO",
+    "clue": "Sinónimo de «mar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "lluvia",
+    "word": "LLUVIA",
+    "clue": "Sinónimo de «precipitación».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "precipitación",
+    "word": "PRECIPITACIÓN",
+    "clue": "Sinónimo de «lluvia».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "niebla",
+    "word": "NIEBLA",
+    "clue": "Sinónimo de «neblina».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "neblina",
+    "word": "NEBLINA",
+    "clue": "Sinónimo de «niebla».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "fuego",
+    "word": "FUEGO",
+    "clue": "Sinónimo de «lumbre».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "lumbre",
+    "word": "LUMBRE",
+    "clue": "Sinónimo de «fuego».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "andar",
+    "word": "ANDAR",
+    "clue": "Sinónimo de «caminar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "caminar",
+    "word": "CAMINAR",
+    "clue": "Sinónimo de «andar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "marchar",
+    "word": "MARCHAR",
+    "clue": "Sinónimo de «partir».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "saltar",
+    "word": "SALTAR",
+    "clue": "Sinónimo de «brincar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "brincar",
+    "word": "BRINCAR",
+    "clue": "Sinónimo de «saltar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "mirar",
+    "word": "MIRAR",
+    "clue": "Sinónimo de «observar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "observar",
+    "word": "OBSERVAR",
+    "clue": "Sinónimo de «mirar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "ver",
+    "word": "VER",
+    "clue": "Sinónimo de «percibir».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "percibir",
+    "word": "PERCIBIR",
+    "clue": "Sinónimo de «ver».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "conversar",
+    "word": "CONVERSAR",
+    "clue": "Sinónimo de «hablar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "decir",
+    "word": "DECIR",
+    "clue": "Sinónimo de «expresar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "expresar",
+    "word": "EXPRESAR",
+    "clue": "Sinónimo de «decir».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "contar",
+    "word": "CONTAR",
+    "clue": "Sinónimo de «narrar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "narrar",
+    "word": "NARRAR",
+    "clue": "Sinónimo de «contar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "explicar",
+    "word": "EXPLICAR",
+    "clue": "Sinónimo de «aclarar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "aclarar",
+    "word": "ACLARAR",
+    "clue": "Sinónimo de «explicar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "interrogar",
+    "word": "INTERROGAR",
+    "clue": "Sinónimo de «preguntar».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "contestar",
+    "word": "CONTESTAR",
+    "clue": "Sinónimo de «responder».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "gritar",
+    "word": "GRITAR",
+    "clue": "Sinónimo de «chillar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "chillar",
+    "word": "CHILLAR",
+    "clue": "Sinónimo de «gritar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "llamar",
+    "word": "LLAMAR",
+    "clue": "Sinónimo de «telefonear».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "telefonear",
+    "word": "TELEFONEAR",
+    "clue": "Sinónimo de «llamar».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "pedir",
+    "word": "PEDIR",
+    "clue": "Sinónimo de «solicitar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "solicitar",
+    "word": "SOLICITAR",
+    "clue": "Sinónimo de «pedir».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "rogar",
+    "word": "ROGAR",
+    "clue": "Sinónimo de «suplicar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "suplicar",
+    "word": "SUPLICAR",
+    "clue": "Sinónimo de «rogar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "mandar",
+    "word": "MANDAR",
+    "clue": "Sinónimo de «ordenar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "enviar",
+    "word": "ENVIAR",
+    "clue": "Sinónimo de «remitir».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "remitir",
+    "word": "REMITIR",
+    "clue": "Sinónimo de «enviar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "acoger",
+    "word": "ACOGER",
+    "clue": "Sinónimo de «recibir».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "entregar",
+    "word": "ENTREGAR",
+    "clue": "Sinónimo de «dar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "regalar",
+    "word": "REGALAR",
+    "clue": "Sinónimo de «obsequiar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "obsequiar",
+    "word": "OBSEQUIAR",
+    "clue": "Sinónimo de «regalar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "tomar",
+    "word": "TOMAR",
+    "clue": "Sinónimo de «coger».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "coger",
+    "word": "COGER",
+    "clue": "Sinónimo de «tomar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "agarrar",
+    "word": "AGARRAR",
+    "clue": "Sinónimo de «asir».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "asir",
+    "word": "ASIR",
+    "clue": "Sinónimo de «agarrar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "dejar",
+    "word": "DEJAR",
+    "clue": "Sinónimo de «abandonar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "abandonar",
+    "word": "ABANDONAR",
+    "clue": "Sinónimo de «dejar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "encontrar",
+    "word": "ENCONTRAR",
+    "clue": "Sinónimo de «hallar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "hallar",
+    "word": "HALLAR",
+    "clue": "Sinónimo de «encontrar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "buscar",
+    "word": "BUSCAR",
+    "clue": "Sinónimo de «rastrear».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "rastrear",
+    "word": "RASTREAR",
+    "clue": "Sinónimo de «buscar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "elegir",
+    "word": "ELEGIR",
+    "clue": "Sinónimo de «escoger».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "escoger",
+    "word": "ESCOGER",
+    "clue": "Sinónimo de «elegir».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "pensar",
+    "word": "PENSAR",
+    "clue": "Sinónimo de «reflexionar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "reflexionar",
+    "word": "REFLEXIONAR",
+    "clue": "Sinónimo de «pensar».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "saber",
+    "word": "SABER",
+    "clue": "Sinónimo de «conocer».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "conocer",
+    "word": "CONOCER",
+    "clue": "Sinónimo de «saber».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "comprender",
+    "word": "COMPRENDER",
+    "clue": "Sinónimo de «entender».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "entender",
+    "word": "ENTENDER",
+    "clue": "Sinónimo de «comprender».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "enseñar",
+    "word": "ENSEÑAR",
+    "clue": "Sinónimo de «instruir».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "instruir",
+    "word": "INSTRUIR",
+    "clue": "Sinónimo de «enseñar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "ayudar",
+    "word": "AYUDAR",
+    "clue": "Sinónimo de «auxiliar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "auxiliar",
+    "word": "AUXILIAR",
+    "clue": "Sinónimo de «ayudar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "cuidar",
+    "word": "CUIDAR",
+    "clue": "Sinónimo de «atender».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "atender",
+    "word": "ATENDER",
+    "clue": "Sinónimo de «cuidar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "curar",
+    "word": "CURAR",
+    "clue": "Sinónimo de «sanar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "sanar",
+    "word": "SANAR",
+    "clue": "Sinónimo de «curar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "querer",
+    "word": "QUERER",
+    "clue": "Sinónimo de «amar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "adorar",
+    "word": "ADORAR",
+    "clue": "Sinónimo de «venerar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "venerar",
+    "word": "VENERAR",
+    "clue": "Sinónimo de «adorar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "aborrecer",
+    "word": "ABORRECER",
+    "clue": "Sinónimo de «odiar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "gustar",
+    "word": "GUSTAR",
+    "clue": "Sinónimo de «agradar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "agradar",
+    "word": "AGRADAR",
+    "clue": "Sinónimo de «gustar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "asustar",
+    "word": "ASUSTAR",
+    "clue": "Sinónimo de «atemorizar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "atemorizar",
+    "word": "ATEMORIZAR",
+    "clue": "Sinónimo de «asustar».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "sorprender",
+    "word": "SORPRENDER",
+    "clue": "Sinónimo de «asombrar».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "asombrar",
+    "word": "ASOMBRAR",
+    "clue": "Sinónimo de «sorprender».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "enfadar",
+    "word": "ENFADAR",
+    "clue": "Sinónimo de «enojar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "enojar",
+    "word": "ENOJAR",
+    "clue": "Sinónimo de «enfadar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "fastidiar",
+    "word": "FASTIDIAR",
+    "clue": "Sinónimo de «molestar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "molestar",
+    "word": "MOLESTAR",
+    "clue": "Sinónimo de «fastidiar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "sollozar",
+    "word": "SOLLOZAR",
+    "clue": "Sinónimo de «llorar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "reposar",
+    "word": "REPOSAR",
+    "clue": "Sinónimo de «descansar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "vivir",
+    "word": "VIVIR",
+    "clue": "Sinónimo de «residir».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "residir",
+    "word": "RESIDIR",
+    "clue": "Sinónimo de «vivir».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "fallecer",
+    "word": "FALLECER",
+    "clue": "Sinónimo de «morir».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "matar",
+    "word": "MATAR",
+    "clue": "Sinónimo de «asesinar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "asesinar",
+    "word": "ASESINAR",
+    "clue": "Sinónimo de «matar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "comer",
+    "word": "COMER",
+    "clue": "Sinónimo de «ingerir».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "ingerir",
+    "word": "INGERIR",
+    "clue": "Sinónimo de «comer».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "hacer",
+    "word": "HACER",
+    "clue": "Sinónimo de «realizar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "realizar",
+    "word": "REALIZAR",
+    "clue": "Sinónimo de «hacer».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "fabricar",
+    "word": "FABRICAR",
+    "clue": "Sinónimo de «elaborar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "elaborar",
+    "word": "ELABORAR",
+    "clue": "Sinónimo de «fabricar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "producir",
+    "word": "PRODUCIR",
+    "clue": "Sinónimo de «crear».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "comenzar",
+    "word": "COMENZAR",
+    "clue": "Sinónimo de «empezar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "acabar",
+    "word": "ACABAR",
+    "clue": "Sinónimo de «finalizar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "finalizar",
+    "word": "FINALIZAR",
+    "clue": "Sinónimo de «acabar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "seguir",
+    "word": "SEGUIR",
+    "clue": "Sinónimo de «continuar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "continuar",
+    "word": "CONTINUAR",
+    "clue": "Sinónimo de «seguir».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "detener",
+    "word": "DETENER",
+    "clue": "Sinónimo de «parar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "concluir",
+    "word": "CONCLUIR",
+    "clue": "Sinónimo de «terminar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "cambiar",
+    "word": "CAMBIAR",
+    "clue": "Sinónimo de «modificar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "modificar",
+    "word": "MODIFICAR",
+    "clue": "Sinónimo de «cambiar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "arreglar",
+    "word": "ARREGLAR",
+    "clue": "Sinónimo de «reparar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "reparar",
+    "word": "REPARAR",
+    "clue": "Sinónimo de «arreglar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "romper",
+    "word": "ROMPER",
+    "clue": "Sinónimo de «quebrar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "quebrar",
+    "word": "QUEBRAR",
+    "clue": "Sinónimo de «romper».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "demoler",
+    "word": "DEMOLER",
+    "clue": "Sinónimo de «destruir».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "retirar",
+    "word": "RETIRAR",
+    "clue": "Sinónimo de «quitar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "borrar",
+    "word": "BORRAR",
+    "clue": "Sinónimo de «eliminar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "eliminar",
+    "word": "ELIMINAR",
+    "clue": "Sinónimo de «borrar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "agregar",
+    "word": "AGREGAR",
+    "clue": "Sinónimo de «añadir».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "juntar",
+    "word": "JUNTAR",
+    "clue": "Sinónimo de «reunir».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "reunir",
+    "word": "REUNIR",
+    "clue": "Sinónimo de «juntar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "repartir",
+    "word": "REPARTIR",
+    "clue": "Sinónimo de «dividir».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "incrementar",
+    "word": "INCREMENTAR",
+    "clue": "Sinónimo de «aumentar».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "mover",
+    "word": "MOVER",
+    "clue": "Sinónimo de «desplazar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "desplazar",
+    "word": "DESPLAZAR",
+    "clue": "Sinónimo de «mover».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "llevar",
+    "word": "LLEVAR",
+    "clue": "Sinónimo de «transportar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "transportar",
+    "word": "TRANSPORTAR",
+    "clue": "Sinónimo de «llevar».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "regresar",
+    "word": "REGRESAR",
+    "clue": "Sinónimo de «volver».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "volver",
+    "word": "VOLVER",
+    "clue": "Sinónimo de «regresar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "huir",
+    "word": "HUIR",
+    "clue": "Sinónimo de «escapar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "escapar",
+    "word": "ESCAPAR",
+    "clue": "Sinónimo de «huir».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "conseguir",
+    "word": "CONSEGUIR",
+    "clue": "Sinónimo de «lograr».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "lograr",
+    "word": "LOGRAR",
+    "clue": "Sinónimo de «conseguir».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "alcanzar",
+    "word": "ALCANZAR",
+    "clue": "Sinónimo de «obtener».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "obtener",
+    "word": "OBTENER",
+    "clue": "Sinónimo de «alcanzar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "pagar",
+    "word": "PAGAR",
+    "clue": "Sinónimo de «abonar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "abonar",
+    "word": "ABONAR",
+    "clue": "Sinónimo de «pagar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "gastar",
+    "word": "GASTAR",
+    "clue": "Sinónimo de «consumir».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "consumir",
+    "word": "CONSUMIR",
+    "clue": "Sinónimo de «gastar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "adquirir",
+    "word": "ADQUIRIR",
+    "clue": "Sinónimo de «comprar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "usar",
+    "word": "USAR",
+    "clue": "Sinónimo de «utilizar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "utilizar",
+    "word": "UTILIZAR",
+    "clue": "Sinónimo de «usar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "necesitar",
+    "word": "NECESITAR",
+    "clue": "Sinónimo de «precisar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "precisar",
+    "word": "PRECISAR",
+    "clue": "Sinónimo de «necesitar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "intentar",
+    "word": "INTENTAR",
+    "clue": "Sinónimo de «probar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "probar",
+    "word": "PROBAR",
+    "clue": "Sinónimo de «intentar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "autorizar",
+    "word": "AUTORIZAR",
+    "clue": "Sinónimo de «permitir».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "denegar",
+    "word": "DENEGAR",
+    "clue": "Sinónimo de «negar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "impedir",
+    "word": "IMPEDIR",
+    "clue": "Sinónimo de «evitar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "evitar",
+    "word": "EVITAR",
+    "clue": "Sinónimo de «impedir».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "ocultar",
+    "word": "OCULTAR",
+    "clue": "Sinónimo de «esconder».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "exhibir",
+    "word": "EXHIBIR",
+    "clue": "Sinónimo de «mostrar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "rememorar",
+    "word": "REMEMORAR",
+    "clue": "Sinónimo de «recordar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "inventar",
+    "word": "INVENTAR",
+    "clue": "Sinónimo de «idear».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "idear",
+    "word": "IDEAR",
+    "clue": "Sinónimo de «inventar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "firmar",
+    "word": "FIRMAR",
+    "clue": "Sinónimo de «rubricar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "rubricar",
+    "word": "RUBRICAR",
+    "clue": "Sinónimo de «firmar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "pintar",
+    "word": "PINTAR",
+    "clue": "Sinónimo de «colorear».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "colorear",
+    "word": "COLOREAR",
+    "clue": "Sinónimo de «pintar».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "bailar",
+    "word": "BAILAR",
+    "clue": "Sinónimo de «danzar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "danzar",
+    "word": "DANZAR",
+    "clue": "Sinónimo de «bailar».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "bonito",
+    "word": "BONITO",
+    "clue": "Sinónimo de «hermoso».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "hermoso",
+    "word": "HERMOSO",
+    "clue": "Sinónimo de «bonito».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "bello",
+    "word": "BELLO",
+    "clue": "Sinónimo de «lindo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "lindo",
+    "word": "LINDO",
+    "clue": "Sinónimo de «bello».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "enorme",
+    "word": "ENORME",
+    "clue": "Sinónimo de «gigante».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "gigante",
+    "word": "GIGANTE",
+    "clue": "Sinónimo de «enorme».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "inmenso",
+    "word": "INMENSO",
+    "clue": "Sinónimo de «colosal».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "colosal",
+    "word": "COLOSAL",
+    "clue": "Sinónimo de «inmenso».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "diminuto",
+    "word": "DIMINUTO",
+    "clue": "Sinónimo de «minúsculo».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "minúsculo",
+    "word": "MINÚSCULO",
+    "clue": "Sinónimo de «diminuto».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "chiquito",
+    "word": "CHIQUITO",
+    "clue": "Sinónimo de «pequeño».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "veloz",
+    "word": "VELOZ",
+    "clue": "Sinónimo de «rápido».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "pausado",
+    "word": "PAUSADO",
+    "clue": "Sinónimo de «lento».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "sencillo",
+    "word": "SENCILLO",
+    "clue": "Sinónimo de «fácil».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "complicado",
+    "word": "COMPLICADO",
+    "clue": "Sinónimo de «difícil».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "jovial",
+    "word": "JOVIAL",
+    "clue": "Sinónimo de «alegre».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "afligido",
+    "word": "AFLIGIDO",
+    "clue": "Sinónimo de «triste».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "furioso",
+    "word": "FURIOSO",
+    "clue": "Sinónimo de «enfadado».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "enfadado",
+    "word": "ENFADADO",
+    "clue": "Sinónimo de «furioso».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "calmado",
+    "word": "CALMADO",
+    "clue": "Sinónimo de «tranquilo».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "asustado",
+    "word": "ASUSTADO",
+    "clue": "Sinónimo de «atemorizado».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "atemorizado",
+    "word": "ATEMORIZADO",
+    "clue": "Sinónimo de «asustado».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "cansado",
+    "word": "CANSADO",
+    "clue": "Sinónimo de «fatigado».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "fatigado",
+    "word": "FATIGADO",
+    "clue": "Sinónimo de «cansado».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "exhausto",
+    "word": "EXHAUSTO",
+    "clue": "Sinónimo de «agotado».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "doliente",
+    "word": "DOLIENTE",
+    "clue": "Sinónimo de «enfermo».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "saludable",
+    "word": "SALUDABLE",
+    "clue": "Sinónimo de «sano».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "obeso",
+    "word": "OBESO",
+    "clue": "Sinónimo de «gordo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "flaco",
+    "word": "FLACO",
+    "clue": "Sinónimo de «delgado».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "vigoroso",
+    "word": "VIGOROSO",
+    "clue": "Sinónimo de «fuerte».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "flojo",
+    "word": "FLOJO",
+    "clue": "Sinónimo de «débil».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "audaz",
+    "word": "AUDAZ",
+    "clue": "Sinónimo de «valiente».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "inteligente",
+    "word": "INTELIGENTE",
+    "clue": "Sinónimo de «listo».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "necio",
+    "word": "NECIO",
+    "clue": "Sinónimo de «tonto».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "afable",
+    "word": "AFABLE",
+    "clue": "Sinónimo de «amable».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "simpático",
+    "word": "SIMPÁTICO",
+    "clue": "Sinónimo de «agradable».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "agradable",
+    "word": "AGRADABLE",
+    "clue": "Sinónimo de «simpático».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "bondadoso",
+    "word": "BONDADOSO",
+    "clue": "Sinónimo de «bueno».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "malvado",
+    "word": "MALVADO",
+    "clue": "Sinónimo de «malo».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "franco",
+    "word": "FRANCO",
+    "clue": "Sinónimo de «sincero».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "honrado",
+    "word": "HONRADO",
+    "clue": "Sinónimo de «honesto».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "avaro",
+    "word": "AVARO",
+    "clue": "Sinónimo de «tacaño».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "orgulloso",
+    "word": "ORGULLOSO",
+    "clue": "Sinónimo de «altivo».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "altivo",
+    "word": "ALTIVO",
+    "clue": "Sinónimo de «orgulloso».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "vergonzoso",
+    "word": "VERGONZOSO",
+    "clue": "Sinónimo de «tímido».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "extraño",
+    "word": "EXTRAÑO",
+    "clue": "Sinónimo de «raro».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "famoso",
+    "word": "FAMOSO",
+    "clue": "Sinónimo de «célebre».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "célebre",
+    "word": "CÉLEBRE",
+    "clue": "Sinónimo de «famoso».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "importante",
+    "word": "IMPORTANTE",
+    "clue": "Sinónimo de «relevante».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "relevante",
+    "word": "RELEVANTE",
+    "clue": "Sinónimo de «importante».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "principal",
+    "word": "PRINCIPAL",
+    "clue": "Sinónimo de «fundamental».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "fundamental",
+    "word": "FUNDAMENTAL",
+    "clue": "Sinónimo de «principal».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "imprescindible",
+    "word": "IMPRESCINDIBLE",
+    "clue": "Sinónimo de «necesario».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "evidente",
+    "word": "EVIDENTE",
+    "clue": "Sinónimo de «claro».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "cierto",
+    "word": "CIERTO",
+    "clue": "Sinónimo de «verdadero».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "engañoso",
+    "word": "ENGAÑOSO",
+    "clue": "Sinónimo de «falso».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "actual",
+    "word": "ACTUAL",
+    "clue": "Sinónimo de «moderno».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "novedoso",
+    "word": "NOVEDOSO",
+    "clue": "Sinónimo de «nuevo».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "sombrío",
+    "word": "SOMBRÍO",
+    "clue": "Sinónimo de «oscuro».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "brillante",
+    "word": "BRILLANTE",
+    "clue": "Sinónimo de «luminoso».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "luminoso",
+    "word": "LUMINOSO",
+    "clue": "Sinónimo de «brillante».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "gélido",
+    "word": "GÉLIDO",
+    "clue": "Sinónimo de «frío».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "ardiente",
+    "word": "ARDIENTE",
+    "clue": "Sinónimo de «caliente».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "adinerado",
+    "word": "ADINERADO",
+    "clue": "Sinónimo de «rico».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "necesitado",
+    "word": "NECESITADO",
+    "clue": "Sinónimo de «pobre».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "económico",
+    "word": "ECONÓMICO",
+    "clue": "Sinónimo de «barato».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "delicioso",
+    "word": "DELICIOSO",
+    "clue": "Sinónimo de «exquisito».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "exquisito",
+    "word": "EXQUISITO",
+    "clue": "Sinónimo de «delicioso».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "desocupado",
+    "word": "DESOCUPADO",
+    "clue": "Sinónimo de «vacío».",
+    "category": "Cultura general",
+    "difficulty": 3
+  },
+  {
+    "id": "distante",
+    "word": "DISTANTE",
+    "clue": "Sinónimo de «lejano».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "próximo",
+    "word": "PRÓXIMO",
+    "clue": "Sinónimo de «cercano».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "postrero",
+    "word": "POSTRERO",
+    "clue": "Sinónimo de «último».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "único",
+    "word": "ÚNICO",
+    "clue": "Sinónimo de «solo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "solo",
+    "word": "SOLO",
+    "clue": "Sinónimo de «único».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "diverso",
+    "word": "DIVERSO",
+    "clue": "Sinónimo de «diferente».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "asiduo",
+    "word": "ASIDUO",
+    "clue": "Sinónimo de «frecuente».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "breve",
+    "word": "BREVE",
+    "clue": "Sinónimo de «corto».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "extenso",
+    "word": "EXTENSO",
+    "clue": "Sinónimo de «largo».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "angosto",
+    "word": "ANGOSTO",
+    "clue": "Sinónimo de «estrecho».",
+    "category": "Cultura general",
+    "difficulty": 2
+  },
+  {
+    "id": "amplio",
+    "word": "AMPLIO",
+    "clue": "Sinónimo de «ancho».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "hondo",
+    "word": "HONDO",
+    "clue": "Sinónimo de «profundo».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "plano",
+    "word": "PLANO",
+    "clue": "Sinónimo de «llano».",
+    "category": "Cultura general",
+    "difficulty": 1
+  },
+  {
+    "id": "llano",
+    "word": "LLANO",
+    "clue": "Sinónimo de «plano».",
+    "category": "Cultura general",
+    "difficulty": 1
+  }
+]

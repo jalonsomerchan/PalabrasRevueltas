@@ -1,0 +1,310 @@
+[
+  {
+    "id": "teclado",
+    "word": "TECLADO",
+    "clue": "Panel de teclas para escribir en el ordenador.",
+    "category": "Tecnología",
+    "difficulty": 2
+  },
+  {
+    "id": "ratón",
+    "word": "RATÓN",
+    "clue": "Dispositivo que se mueve sobre una superficie para controlar el puntero.",
+    "category": "Tecnología",
+    "difficulty": 1
+  },
+  {
+    "id": "pantalla",
+    "word": "PANTALLA",
+    "clue": "Superficie donde aparecen imágenes y textos electrónicos.",
+    "category": "Tecnología",
+    "difficulty": 2
+  },
+  {
+    "id": "impresora",
+    "word": "IMPRESORA",
+    "clue": "Periférico que pasa documentos digitales a papel.",
+    "category": "Tecnología",
+    "difficulty": 2
+  },
+  {
+    "id": "escáner",
+    "word": "ESCÁNER",
+    "clue": "Dispositivo que digitaliza documentos de papel.",
+    "category": "Tecnología",
+    "difficulty": 2
+  },
+  {
+    "id": "altavoz",
+    "word": "ALTAVOZ",
+    "clue": "Convierte señales eléctricas en sonido audible.",
+    "category": "Tecnología",
+    "difficulty": 2
+  },
+  {
+    "id": "micrófono",
+    "word": "MICRÓFONO",
+    "clue": "Convierte la voz en una señal eléctrica.",
+    "category": "Tecnología",
+    "difficulty": 2
+  },
+  {
+    "id": "auriculares",
+    "word": "AURICULARES",
+    "clue": "Pequeños dispositivos que se colocan en los oídos para escuchar audio.",
+    "category": "Tecnología",
+    "difficulty": 3
+  },
+  {
+    "id": "cámara",
+    "word": "CÁMARA",
+    "clue": "Aparato que captura fotos o vídeos.",
+    "category": "Tecnología",
+    "difficulty": 1
+  },
+  {
+    "id": "batería",
+    "word": "BATERÍA",
+    "clue": "Almacena energía para usar el móvil sin enchufe.",
+    "category": "Tecnología",
+    "difficulty": 2
+  },
+  {
+    "id": "cargador",
+    "word": "CARGADOR",
+    "clue": "Accesorio que repone la energía de la batería.",
+    "category": "Tecnología",
+    "difficulty": 2
+  },
+  {
+    "id": "cable",
+    "word": "CABLE",
+    "clue": "Conjunto de hilos aislados que conduce energía o datos.",
+    "category": "Tecnología",
+    "difficulty": 1
+  },
+  {
+    "id": "enchufe",
+    "word": "ENCHUFE",
+    "clue": "Conexión de pared para alimentar aparatos eléctricos.",
+    "category": "Tecnología",
+    "difficulty": 2
+  },
+  {
+    "id": "antena",
+    "word": "ANTENA",
+    "clue": "Dispositivo que emite o recibe ondas de radio.",
+    "category": "Tecnología",
+    "difficulty": 1
+  },
+  {
+    "id": "satélite",
+    "word": "SATÉLITE",
+    "clue": "Aparato puesto en órbita para comunicaciones u observación.",
+    "category": "Tecnología",
+    "difficulty": 2
+  },
+  {
+    "id": "dron",
+    "word": "DRON",
+    "clue": "Aeronave sin piloto a bordo que puede manejarse a distancia.",
+    "category": "Tecnología",
+    "difficulty": 1
+  },
+  {
+    "id": "robot",
+    "word": "ROBOT",
+    "clue": "Máquina programable capaz de realizar tareas físicas automáticamente.",
+    "category": "Tecnología",
+    "difficulty": 1
+  },
+  {
+    "id": "sensor",
+    "word": "SENSOR",
+    "clue": "Componente que detecta cambios como luz o temperatura.",
+    "category": "Tecnología",
+    "difficulty": 1
+  },
+  {
+    "id": "chip",
+    "word": "CHIP",
+    "clue": "Pequeña pieza de semiconductor con circuitos integrados.",
+    "category": "Tecnología",
+    "difficulty": 1
+  },
+  {
+    "id": "procesador",
+    "word": "PROCESADOR",
+    "clue": "Componente que ejecuta las instrucciones de los programas.",
+    "category": "Tecnología",
+    "difficulty": 3
+  },
+  {
+    "id": "memoria",
+    "word": "MEMORIA",
+    "clue": "Recurso del ordenador donde se guardan datos para su uso.",
+    "category": "Tecnología",
+    "difficulty": 2
+  },
+  {
+    "id": "píxel",
+    "word": "PÍXEL",
+    "clue": "Cada uno de los puntos de color de una imagen digital.",
+    "category": "Tecnología",
+    "difficulty": 1
+  },
+  {
+    "id": "byte",
+    "word": "BYTE",
+    "clue": "Unidad de información formada habitualmente por ocho bits.",
+    "category": "Tecnología",
+    "difficulty": 1
+  },
+  {
+    "id": "bit",
+    "word": "BIT",
+    "clue": "Unidad binaria que puede valer cero o uno.",
+    "category": "Tecnología",
+    "difficulty": 1
+  },
+  {
+    "id": "archivo",
+    "word": "ARCHIVO",
+    "clue": "Conjunto de datos guardado con un nombre y una extensión.",
+    "category": "Tecnología",
+    "difficulty": 2
+  },
+  {
+    "id": "carpeta",
+    "word": "CARPETA",
+    "clue": "Contenedor digital que agrupa documentos.",
+    "category": "Tecnología",
+    "difficulty": 2
+  },
+  {
+    "id": "icono",
+    "word": "ICONO",
+    "clue": "Imagen pequeña que representa una función o aplicación.",
+    "category": "Tecnología",
+    "difficulty": 1
+  },
+  {
+    "id": "cursor",
+    "word": "CURSOR",
+    "clue": "Marca que indica dónde se insertará el siguiente carácter.",
+    "category": "Tecnología",
+    "difficulty": 1
+  },
+  {
+    "id": "ventana",
+    "word": "VENTANA",
+    "clue": "Área delimitada de la pantalla en la que se muestra un programa.",
+    "category": "Tecnología",
+    "difficulty": 2
+  },
+  {
+    "id": "enlace",
+    "word": "ENLACE",
+    "clue": "Texto o imagen que lleva a otra página al pulsarlo.",
+    "category": "Tecnología",
+    "difficulty": 1
+  },
+  {
+    "id": "navegador",
+    "word": "NAVEGADOR",
+    "clue": "Programa que permite visitar páginas web.",
+    "category": "Tecnología",
+    "difficulty": 2
+  },
+  {
+    "id": "buscador",
+    "word": "BUSCADOR",
+    "clue": "Servicio que encuentra páginas a partir de palabras clave.",
+    "category": "Tecnología",
+    "difficulty": 2
+  },
+  {
+    "id": "internet",
+    "word": "INTERNET",
+    "clue": "Red mundial que interconecta redes de ordenadores.",
+    "category": "Tecnología",
+    "difficulty": 2
+  },
+  {
+    "id": "servidor",
+    "word": "SERVIDOR",
+    "clue": "Equipo que responde a peticiones de otros equipos en una red.",
+    "category": "Tecnología",
+    "difficulty": 2
+  },
+  {
+    "id": "contraseña",
+    "word": "CONTRASEÑA",
+    "clue": "Secuencia secreta para acceder a una cuenta.",
+    "category": "Tecnología",
+    "difficulty": 3
+  },
+  {
+    "id": "usuario",
+    "word": "USUARIO",
+    "clue": "Persona que utiliza un sistema informático.",
+    "category": "Tecnología",
+    "difficulty": 2
+  },
+  {
+    "id": "algoritmo",
+    "word": "ALGORITMO",
+    "clue": "Secuencia finita de instrucciones para resolver un problema.",
+    "category": "Tecnología",
+    "difficulty": 2
+  },
+  {
+    "id": "programa",
+    "word": "PROGRAMA",
+    "clue": "Conjunto de instrucciones que ejecuta un ordenador.",
+    "category": "Tecnología",
+    "difficulty": 2
+  },
+  {
+    "id": "aplicación",
+    "word": "APLICACIÓN",
+    "clue": "Programa que instalas en el móvil para una tarea concreta.",
+    "category": "Tecnología",
+    "difficulty": 3
+  },
+  {
+    "id": "actualización",
+    "word": "ACTUALIZACIÓN",
+    "clue": "Versión nueva que incorpora cambios o corrige errores.",
+    "category": "Tecnología",
+    "difficulty": 3
+  },
+  {
+    "id": "reiniciar",
+    "word": "REINICIAR",
+    "clue": "Apagar y volver a arrancar un sistema.",
+    "category": "Tecnología",
+    "difficulty": 2
+  },
+  {
+    "id": "descarga",
+    "word": "DESCARGA",
+    "clue": "Transferencia de un fichero remoto al dispositivo local.",
+    "category": "Tecnología",
+    "difficulty": 2
+  },
+  {
+    "id": "wifi",
+    "word": "WIFI",
+    "clue": "Tecnología de red local inalámbrica usada en hogares.",
+    "category": "Tecnología",
+    "difficulty": 1
+  },
+  {
+    "id": "tableta",
+    "word": "TABLETA",
+    "clue": "Dispositivo táctil portátil más grande que un teléfono y sin teclado fijo.",
+    "category": "Tecnología",
+    "difficulty": 2
+  }
+]

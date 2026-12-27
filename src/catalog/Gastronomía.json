@@ -1,0 +1,422 @@
+[
+  {
+    "id": "paella",
+    "word": "PAELLA",
+    "clue": "Plato de arroz valenciano que se cocina en un recipiente ancho y bajo.",
+    "category": "Gastronomía",
+    "difficulty": 1
+  },
+  {
+    "id": "gazpacho",
+    "word": "GAZPACHO",
+    "clue": "Sopa fría andaluza de tomate, pepino y otras hortalizas.",
+    "category": "Gastronomía",
+    "difficulty": 2
+  },
+  {
+    "id": "salmorejo",
+    "word": "SALMOREJO",
+    "clue": "Crema fría cordobesa de tomate y pan que suele llevar huevo y jamón por encima.",
+    "category": "Gastronomía",
+    "difficulty": 2
+  },
+  {
+    "id": "tortilla",
+    "word": "TORTILLA",
+    "clue": "Preparación de huevo batido cuajado en sartén, a menudo con patatas.",
+    "category": "Gastronomía",
+    "difficulty": 2
+  },
+  {
+    "id": "croqueta",
+    "word": "CROQUETA",
+    "clue": "Porción de masa de bechamel empanada y frita.",
+    "category": "Gastronomía",
+    "difficulty": 2
+  },
+  {
+    "id": "empanada",
+    "word": "EMPANADA",
+    "clue": "Masa rellena que se hornea cerrada y es típica de Galicia.",
+    "category": "Gastronomía",
+    "difficulty": 2
+  },
+  {
+    "id": "churro",
+    "word": "CHURRO",
+    "clue": "Masa frita estriada que se suele mojar en chocolate.",
+    "category": "Gastronomía",
+    "difficulty": 1
+  },
+  {
+    "id": "flan",
+    "word": "FLAN",
+    "clue": "Postre de huevo y leche cuajado en un molde con caramelo.",
+    "category": "Gastronomía",
+    "difficulty": 1
+  },
+  {
+    "id": "helado",
+    "word": "HELADO",
+    "clue": "Postre cremoso que se sirve congelado en bola o cucurucho.",
+    "category": "Gastronomía",
+    "difficulty": 1
+  },
+  {
+    "id": "turrón",
+    "word": "TURRÓN",
+    "clue": "Dulce navideño de almendra y miel típico de Jijona.",
+    "category": "Gastronomía",
+    "difficulty": 1
+  },
+  {
+    "id": "mazapán",
+    "word": "MAZAPÁN",
+    "clue": "Pasta dulce de almendra molida y azúcar típica de Toledo.",
+    "category": "Gastronomía",
+    "difficulty": 2
+  },
+  {
+    "id": "natillas",
+    "word": "NATILLAS",
+    "clue": "Postre cremoso de leche y yemas que suele llevar canela y una galleta.",
+    "category": "Gastronomía",
+    "difficulty": 2
+  },
+  {
+    "id": "merengue",
+    "word": "MERENGUE",
+    "clue": "Espuma dulce de claras batidas con azúcar.",
+    "category": "Gastronomía",
+    "difficulty": 2
+  },
+  {
+    "id": "yogur",
+    "word": "YOGUR",
+    "clue": "Producto lácteo fermentado por bacterias, de textura cremosa.",
+    "category": "Gastronomía",
+    "difficulty": 1
+  },
+  {
+    "id": "queso",
+    "word": "QUESO",
+    "clue": "Alimento obtenido al coagular leche y separar el suero.",
+    "category": "Gastronomía",
+    "difficulty": 1
+  },
+  {
+    "id": "mantequilla",
+    "word": "MANTEQUILLA",
+    "clue": "Grasa láctea obtenida al batir nata.",
+    "category": "Gastronomía",
+    "difficulty": 3
+  },
+  {
+    "id": "pan",
+    "word": "PAN",
+    "clue": "Alimento de harina y agua que se hornea en barras o hogazas.",
+    "category": "Gastronomía",
+    "difficulty": 1
+  },
+  {
+    "id": "harina",
+    "word": "HARINA",
+    "clue": "Polvo que se obtiene al moler cereales.",
+    "category": "Gastronomía",
+    "difficulty": 1
+  },
+  {
+    "id": "levadura",
+    "word": "LEVADURA",
+    "clue": "Microorganismo que hace subir la masa del pan.",
+    "category": "Gastronomía",
+    "difficulty": 2
+  },
+  {
+    "id": "aceite",
+    "word": "ACEITE",
+    "clue": "Grasa líquida que se extrae de la aceituna.",
+    "category": "Gastronomía",
+    "difficulty": 1
+  },
+  {
+    "id": "vinagre",
+    "word": "VINAGRE",
+    "clue": "Condimento ácido que puede obtenerse del vino.",
+    "category": "Gastronomía",
+    "difficulty": 2
+  },
+  {
+    "id": "sal",
+    "word": "SAL",
+    "clue": "Condimento en cristales extraído del mar o de minas.",
+    "category": "Gastronomía",
+    "difficulty": 1
+  },
+  {
+    "id": "pimienta",
+    "word": "PIMIENTA",
+    "clue": "Especia picante en granos que se muelen sobre la comida.",
+    "category": "Gastronomía",
+    "difficulty": 2
+  },
+  {
+    "id": "canela",
+    "word": "CANELA",
+    "clue": "Corteza aromática que se vende en rama o molida.",
+    "category": "Gastronomía",
+    "difficulty": 1
+  },
+  {
+    "id": "azafrán",
+    "word": "AZAFRÁN",
+    "clue": "Especia de hebras rojas que da color dorado al arroz.",
+    "category": "Gastronomía",
+    "difficulty": 2
+  },
+  {
+    "id": "orégano",
+    "word": "ORÉGANO",
+    "clue": "Hierba aromática habitual sobre la pizza.",
+    "category": "Gastronomía",
+    "difficulty": 2
+  },
+  {
+    "id": "albahaca",
+    "word": "ALBAHACA",
+    "clue": "Hoja aromática que da al pesto su color verde.",
+    "category": "Gastronomía",
+    "difficulty": 2
+  },
+  {
+    "id": "perejil",
+    "word": "PEREJIL",
+    "clue": "Hierba verde que se suele picar junto con ajo.",
+    "category": "Gastronomía",
+    "difficulty": 2
+  },
+  {
+    "id": "ajo",
+    "word": "AJO",
+    "clue": "Bulbo formado por dientes de sabor intenso.",
+    "category": "Gastronomía",
+    "difficulty": 1
+  },
+  {
+    "id": "cebolla",
+    "word": "CEBOLLA",
+    "clue": "Bulbo de capas concéntricas que hace llorar al cortarlo.",
+    "category": "Gastronomía",
+    "difficulty": 2
+  },
+  {
+    "id": "zanahoria",
+    "word": "ZANAHORIA",
+    "clue": "Raíz comestible anaranjada y cónica.",
+    "category": "Gastronomía",
+    "difficulty": 2
+  },
+  {
+    "id": "patata",
+    "word": "PATATA",
+    "clue": "Tubérculo andino que se fríe en bastones.",
+    "category": "Gastronomía",
+    "difficulty": 1
+  },
+  {
+    "id": "lechuga",
+    "word": "LECHUGA",
+    "clue": "Hortaliza de hojas que suele ser la base de las ensaladas.",
+    "category": "Gastronomía",
+    "difficulty": 2
+  },
+  {
+    "id": "tomate",
+    "word": "TOMATE",
+    "clue": "Fruto rojo y jugoso con el que se prepara el kétchup.",
+    "category": "Gastronomía",
+    "difficulty": 1
+  },
+  {
+    "id": "pepino",
+    "word": "PEPINO",
+    "clue": "Hortaliza alargada de piel verde y pulpa acuosa que se come cruda.",
+    "category": "Gastronomía",
+    "difficulty": 1
+  },
+  {
+    "id": "berenjena",
+    "word": "BERENJENA",
+    "clue": "Hortaliza de piel generalmente morada y carne esponjosa.",
+    "category": "Gastronomía",
+    "difficulty": 2
+  },
+  {
+    "id": "calabaza",
+    "word": "CALABAZA",
+    "clue": "Fruto grande de corteza dura que se talla en Halloween.",
+    "category": "Gastronomía",
+    "difficulty": 2
+  },
+  {
+    "id": "garbanzo",
+    "word": "GARBANZO",
+    "clue": "Legumbre redonda con un pequeño pico, base del hummus.",
+    "category": "Gastronomía",
+    "difficulty": 2
+  },
+  {
+    "id": "lenteja",
+    "word": "LENTEJA",
+    "clue": "Legumbre pequeña y aplanada con forma de disco.",
+    "category": "Gastronomía",
+    "difficulty": 2
+  },
+  {
+    "id": "arroz",
+    "word": "ARROZ",
+    "clue": "Cereal de grano blanco que se cultiva en campos inundados.",
+    "category": "Gastronomía",
+    "difficulty": 1
+  },
+  {
+    "id": "maíz",
+    "word": "MAÍZ",
+    "clue": "Cereal de mazorcas con el que se hacen palomitas.",
+    "category": "Gastronomía",
+    "difficulty": 1
+  },
+  {
+    "id": "plátano",
+    "word": "PLÁTANO",
+    "clue": "Fruta curva de piel amarilla que se pela en tiras.",
+    "category": "Gastronomía",
+    "difficulty": 2
+  },
+  {
+    "id": "manzana",
+    "word": "MANZANA",
+    "clue": "Fruta del árbol con cuyo zumo se elabora la sidra.",
+    "category": "Gastronomía",
+    "difficulty": 2
+  },
+  {
+    "id": "pera",
+    "word": "PERA",
+    "clue": "Fruta de cuello estrecho y base redondeada, como la variedad conferencia.",
+    "category": "Gastronomía",
+    "difficulty": 1
+  },
+  {
+    "id": "naranja",
+    "word": "NARANJA",
+    "clue": "Cítrico que da nombre al color entre rojo y amarillo.",
+    "category": "Gastronomía",
+    "difficulty": 2
+  },
+  {
+    "id": "limón",
+    "word": "LIMÓN",
+    "clue": "Cítrico amarillo de zumo muy ácido.",
+    "category": "Gastronomía",
+    "difficulty": 1
+  },
+  {
+    "id": "sandía",
+    "word": "SANDÍA",
+    "clue": "Fruta de corteza verde y pulpa roja muy acuosa.",
+    "category": "Gastronomía",
+    "difficulty": 1
+  },
+  {
+    "id": "uva",
+    "word": "UVA",
+    "clue": "Fruto de la vid.",
+    "category": "Gastronomía",
+    "difficulty": 1
+  },
+  {
+    "id": "fresa",
+    "word": "FRESA",
+    "clue": "Fruta roja con pequeños puntos en el exterior y hojas en la parte superior.",
+    "category": "Gastronomía",
+    "difficulty": 1
+  },
+  {
+    "id": "piña",
+    "word": "PIÑA",
+    "clue": "Fruta tropical de corteza escamosa y corona de hojas.",
+    "category": "Gastronomía",
+    "difficulty": 1
+  },
+  {
+    "id": "coco",
+    "word": "COCO",
+    "clue": "Fruto tropical de cáscara fibrosa con agua en su interior.",
+    "category": "Gastronomía",
+    "difficulty": 1
+  },
+  {
+    "id": "aguacate",
+    "word": "AGUACATE",
+    "clue": "Fruto de pulpa verde y gran hueso que se usa en el guacamole.",
+    "category": "Gastronomía",
+    "difficulty": 2
+  },
+  {
+    "id": "café",
+    "word": "CAFÉ",
+    "clue": "Bebida estimulante preparada con granos tostados y molidos.",
+    "category": "Gastronomía",
+    "difficulty": 1
+  },
+  {
+    "id": "chocolate",
+    "word": "CHOCOLATE",
+    "clue": "Producto de cacao que se vende en tabletas.",
+    "category": "Gastronomía",
+    "difficulty": 2
+  },
+  {
+    "id": "miel",
+    "word": "MIEL",
+    "clue": "Sustancia dulce que elaboran las abejas.",
+    "category": "Gastronomía",
+    "difficulty": 1
+  },
+  {
+    "id": "jamón",
+    "word": "JAMÓN",
+    "clue": "Pata trasera de cerdo curada.",
+    "category": "Gastronomía",
+    "difficulty": 1
+  },
+  {
+    "id": "chorizo",
+    "word": "CHORIZO",
+    "clue": "Embutido de cerdo condimentado con pimentón.",
+    "category": "Gastronomía",
+    "difficulty": 2
+  },
+  {
+    "id": "sushi",
+    "word": "SUSHI",
+    "clue": "Preparación japonesa de arroz avinagrado que puede llevar pescado crudo.",
+    "category": "Gastronomía",
+    "difficulty": 1
+  },
+  {
+    "id": "pizza",
+    "word": "PIZZA",
+    "clue": "Disco de masa italiano que se hornea con tomate y queso.",
+    "category": "Gastronomía",
+    "difficulty": 1
+  },
+  {
+    "id": "lasaña",
+    "word": "LASAÑA",
+    "clue": "Plato de capas de pasta con relleno y bechamel.",
+    "category": "Gastronomía",
+    "difficulty": 1
+  }
+]
