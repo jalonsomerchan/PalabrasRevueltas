@@ -2,6 +2,8 @@ import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
 export default defineConfig({
+  // The custom domain serves the app from the origin root.
+  base: '/',
   build: {
     rolldownOptions: {
       output: {

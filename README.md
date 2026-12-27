@@ -40,6 +40,12 @@ Ejecuta `npm run lint`, `npm test`, `npm run build` y `npm run preview -- --host
 
 Publica el contenido de dist en la raíz de un sitio HTTPS. Tras la primera carga y la instalación del service worker, se puede recargar sin conexión. El manifiesto permite instalar desde el navegador. Workbox precarga catálogo, interfaz, iconos y fuentes. Las versiones nuevas esperan a que se cierren las pestañas de la versión anterior. El perfil se almacena separado de la caché.
 
+## Despliegue en GitHub Pages
+
+El workflow `.github/workflows/deploy.yml` compila y publica `dist` al hacer push a `main` o al ejecutarlo manualmente. En GitHub, configura **Settings → Pages → Build and deployment → Source: GitHub Actions**. El dominio `palabrasrevueltas.alon.one` está declarado en `public/CNAME` y se copia al artefacto publicado.
+
+En el DNS de `alon.one`, crea un registro CNAME para `palabrasrevueltas` que apunte a `jalonsomerchan.github.io`. Cuando Pages muestre el dominio como verificado, activa **Enforce HTTPS**. Añade `palabrasrevueltas.alon.one` como dominio autorizado en Firebase Authentication para permitir el inicio de sesión con Google.
+
 ## Reto diario
 
 El calendario independiente de `src/daily.json` cubre del 27/12/2026 al 27/12/2027 inclusive. Para ampliarlo, añade fechas locales AAAA-MM-DD con siete objetos distintos que contengan el identificador `id` del catálogo y la definición `clue`. Las entradas pueden volver en fechas distintas. Si cambias una pista del catálogo, actualiza sus apariciones en el calendario.
