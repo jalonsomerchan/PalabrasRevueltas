@@ -1,3 +1,4 @@
+import { track } from "./analytics";
 import { useAlon } from './alon'
 import { Rankings } from './Rankings'
 import { dailyRound, dailyResult, localDay, days } from './daily'
@@ -163,6 +164,7 @@ export default function App() {
     const next = saved?.ids.length
       ? saved
       : start(p.done, timed ? p.duration : 0)
+    if (!saved?.ids.length) { track('game_start', { mode: 'normal' }); track(timed ? 'mode_normal' : 'mode_endless', { mode: 'normal' }) }
     set('')
     setR(timed ? { ...next, owner: cloud.owner } : next)
     setHit(false)
@@ -177,12 +179,15 @@ export default function App() {
       return
     }
     if (!days[day]) return
+    track('game_start', { mode: 'daily' }); track('mode_daily', { mode: 'daily' })
     const next = { ...dailyRound(day), owner: cloud.owner }
     update({ daily: next })
     setR(next)
     if (p.sound) beep(540)
   }
   function finish(next: Round) {
+    track('game_end', { mode: next.day ? 'daily' : 'normal', score: next.score });
+    if (next.day) track('challenge_complete', { mode: 'daily', score: next.score })
     cloud.submit(next)
     if (next.day) {
       update({
@@ -235,6 +240,7 @@ export default function App() {
     const right = correct(next)
     setR(next)
     if (right) {
+      track('word_solved', { mode: next.day ? 'daily' : 'normal' })
       if (next.day) {
         const queued = advance(next, true)
         if (queued.ids.length) {
@@ -505,7 +511,8 @@ export default function App() {
                 </button>
               </>
             )}
-            {panel === 'reset' && (
+            {panel === 'settings' && <p style={{fontSize: "0.8rem", lineHeight: 1.4}}>Analítica de juego: contamos aperturas, acciones y resultados agregados, además del tipo de dispositivo y navegador. No guardamos tu IP, User-Agent completo ni identificadores en la analítica, ni usamos cookies de medición. Respetamos DNT y GPC del navegador.</p>}
+{panel === 'reset' && (
               <>
                 <h2>¿Borrar progreso?</h2>
                 <p>

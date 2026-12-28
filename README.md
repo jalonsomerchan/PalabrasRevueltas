@@ -59,3 +59,7 @@ El trofeo de portada permite entrar con Google mediante Firebase Auth. La config
 Al participar se registra o actualiza el alias compartido de Jugoteca. Solo se envían resultados de partidas cronometradas iniciadas después de activar la participación en este dispositivo. El juego libre, los ajustes y el progreso del catálogo siguen siendo locales. La cola de eventos se separa por cuenta y conserva el UUID en reintentos. Cerrar sesión no retira el alias. Retirarse de Jugoteca oculta al jugador en sus rankings y descarta sus envíos pendientes en este navegador. Borrar el progreso local no borra los eventos del servidor.
 
 Jugoteca 1.7.0 utiliza POST /jugoteca/v1/me/events y GET /jugoteca/v1/rankings/palabras-revueltas con day=AAAA-MM-DD o duration=60, 90, 120 o 180. La tabla incluye hasta 50 jugadores y la posición propia. Para el reto cuenta el primer evento recibido por fecha y cuenta. Desempata el menor tiempo. Para contrarreloj cuenta el máximo por duración. Los resultados son declarados por el cliente, sin verificación de las jugadas por el servidor.
+
+## Analítica agregada
+
+Analítica de juego: contamos aperturas, acciones y resultados agregados, además del tipo de dispositivo y navegador. No guardamos tu IP, User-Agent completo ni identificadores en la analítica, ni usamos cookies de medición. Respetamos DNT y GPC del navegador. Los eventos solo se envían desde el dominio HTTPS oficial; la red o el bloqueador de privacidad nunca impiden jugar. No se mide a personas únicas.
